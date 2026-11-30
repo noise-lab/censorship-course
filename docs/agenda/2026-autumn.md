@@ -608,3 +608,16 @@ Two 80-minute meetings per week, Tuesdays and Thursdays. Notes are reconstructed
     * **No class Tuesday November 24** (Thanksgiving week). The next meeting is **Tuesday December 1**: two student presentations, the reading-response discussion on VPNs and Tor, and new material on what to do about information controls. Start promptly at 3:30
     * **Thursday December 3, project presentations as videos.** Each group posts a teaser video of about five minutes (seven is fine; not fifteen) on YouTube and puts the link in its GitHub repository; the class watches them together. Results are welcome but not required: think of it as an ad for the project, what you are doing and what you have found so far. Project write-ups are due in finals week, exact date to be pinned down; the instructor will write all of this up on Slack and in the syllabus
     * A department video about the course is being made; students willing to say a few words about their experience were invited to volunteer
+
+### Meeting 17 (Tue Dec 1)
+
+*Plan; replaced with the record after class.*
+
+- Reading-response discussion (week 9, VPNs and Tor): who owns the free VPNs and whether anyone regulates them; state-approved VPNs and whether no VPN is safer than an approved one; VPN providers as a point of concentration; how Tor users get deanonymized (website fingerprinting, being the only Tor user on a network); how people under censorship learn about circumvention tools at all
+- Taking back control beyond the network (book chapter 6, the sections after circumvention): the tools of the last two meetings defeat network controls, not a platform's ranking, a court's order, or a price
+    - Countering platform controls: auditing from the outside, data access, transparency reports and the Digital Services Act, appeals and where they cannot reach, exit (competition, interoperability, federation)
+    - Countering legal controls: making legal demands visible (Lumen), exceptions (fair use, safe harbors, anti-SLAPP), contesting a takedown, litigation and advocacy, archiving
+    - Countering economic controls: regulating zero rating, demonetization (notice, appeal, diversify), payment and infrastructure cutoffs, competition law
+    - Who can act in each case: the individual, a collective, an institution
+- Student presentations 9 (personalization and filter bubbles, carried over from Nov 19) and 10 (a current event)
+- Housekeeping: Thursday's extended session (Sasha Havlicek at 3:00, project videos at 3:30); project papers due Fri Dec 11
