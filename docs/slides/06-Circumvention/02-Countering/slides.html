@@ -152,6 +152,11 @@
     .reveal .capture p, .reveal .caption { font-size: 0.55em; color: #555; margin-top: 0.2em; }
     .reveal section.divider-list ul { text-align: left; display: inline-block; }
   </style>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll('.reveal a[href^="http"]').forEach(function (a) { a.target = "_blank"; a.rel = "noopener"; });
+    });
+  </script>
 </head>
 <body class="quarto-light">
   <div class="reveal">
