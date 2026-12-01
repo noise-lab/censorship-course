@@ -577,8 +577,7 @@ work in this course**.
   mere **terms-of-service violations**
 - ***Van Buren v. United States* (2021):** Supreme Court read "exceeds
   authorized access" **narrowly** — relief for security researchers
-- Yet chilling persists: ~**40%** of security researchers avoid some
-  vulnerability work for fear of legal threats; **>20%** have been threatened
+- Yet chilling persists: about **half** of 110 vulnerability researchers feared legal action, about half of those changed or dropped a project, and **22%** had been threatened (Gamero-Garrido et al., CCS 2017)
 
 ::: {.notes}
 This is the bridge to Ch. 5 (our own measurement chapter). The CFAA's "exceeds
@@ -589,7 +588,7 @@ researchers who scrape or probe systems to audit them. Sandvig v. Barr (D.D.C.
 First Amendment grounds; the court said TOS violations alone are not CFAA crimes.
 Van Buren (SCOTUS 2021) then narrowed "exceeds authorized access" so that misusing
 access you legitimately have is not automatically a federal crime. Even so, the
-ambiguity chills work: the ~40% avoid / >20% threatened figures (book §4.1) show
+ambiguity chills work: the survey figures (half feared legal action, 22% threatened; Gamero-Garrido et al., CCS 2017; book §4.1) show
 the law need not convict anyone to suppress accountability research. Tie forward:
 this is exactly the legal terrain our Ch. 5 censorship-measurement methods live
 in. Book §4.1 "Computer Fraud and Abuse Act."
