@@ -2,8 +2,8 @@
 
 Deck for the second Ch. 6 lecture. Its narration becomes the text of book Ch. 6, "Taking
 Back Control," which is organized by kind of control, one section per kind, mirroring the
-earlier chapters: §6.2 getting around technical controls (the circumvention lecture), §6.3
-countering platform controls, §6.4 countering legal controls, §6.5 countering economic
+earlier chapters: §6.1 getting around technical controls (the circumvention lecture), §6.2
+countering platform controls, §6.3 countering legal controls, §6.4 countering economic
 controls. The deck answers a reviewer's question: Ch. 6's tools defeat Ch. 2's network
 controls, so what counters the platform, legal, and economic controls of Ch. 3 and Ch. 4?
 
@@ -96,7 +96,7 @@ Slide list (38 slides: title, 5 dividers of which one carries content, 32 conten
   scattered across lever slides, plus Divino Group v. Google (paid-prioritization deck).
 - Matrix transposed: four control rows, lever columns.
 - Closing "Next" divider removed; the read-along pointer is on the Takeaways slide.
-- Section numbers updated: legal is §6.4 and economic is §6.5 (the old deck said §6.4 for both).
+- Section numbers updated: legal is §6.3 and economic is §6.4 (the old deck said §6.3 for both).
 
 ### Pictures (10 Graphviz diagrams, 2 captures; 12 of 32 content slides)
 
@@ -182,7 +182,7 @@ limits slides (15, 25, 34), and the takeaways.
   - These could be a "design mandate" lever in the platform section.
 - **Collective action by creators.** Unions and coalitions (for example, YouTubers Union) as a demonetization counter. Not verified; would strengthen the economic section's "collective" column.
 - **Non-EU counters.** The deck's levers skew European. India (TRAI) is the one non-EU institutional lever; Brazil or other jurisdictions would help the discussion's Q1.
-- **A technical-section "who can act" and "limits" pair**, if the book's §6.2 is to follow the same skeleton: the circumvention deck's "Who Pays for Circumvention?" and "The Whole Chapter in One Picture" are the raw material.
+- **A technical-section "who can act" and "limits" pair**, if the book's §6.1 is to follow the same skeleton: the circumvention deck's "Who Pays for Circumvention?" and "The Whole Chapter in One Picture" are the raw material.
 
 ## Next-year refresh notes
 - **ACE figures:** a third report focused on scams was announced for Nov 2026. Swap the case slide when it is out.
