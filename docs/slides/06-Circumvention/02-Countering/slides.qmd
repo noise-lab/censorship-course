@@ -720,11 +720,11 @@ A **payment rail** is the chain that moves money from a buyer to a creator; **in
 
 ::: {.columns}
 ::: {.column width="55%"}
-- **What started it (Apr 2025)**: *No Mercy*, a game built around rape and incest, went on sale on Steam; press and ministers in the UK, Australia, and Canada objected; Valve pulled it
-- **July 2025**: the Australian advocacy group **Collective Shout** turns that into a campaign: an open letter to **Visa, Mastercard, PayPal**, and the processors, listing hundreds of adult games and demanding they stop serving Steam and itch.io
-- **Steam** (Jul 16) adds a rule: content is removable if it breaks **payment-processor** rules; **itch.io** (Jul 24) de-indexes its whole adult catalog, over **7,000** listings; **20,000+** titles across both stores, most nothing like the trigger
-- **Aug 2025**: Mastercard says it placed no restriction; **Valve** says the demand came through its processors citing "risk to the Mastercard brand"
-- **Who acted**: a collective, through the payment chain; no institution had a rule to apply. Nothing was illegal or blocked; the way to pay was gone
+- **What started it (Apr 2025)**: *No Mercy*, a game built around rape and incest, goes on sale on Steam; UK, Australian, and Canadian ministers object; Valve pulls it
+- **July 2025**: **Collective Shout**, an Australian advocacy group, writes to **Visa, Mastercard, PayPal**, and the processors: stop serving Steam and itch.io while they carry hundreds of listed adult games
+- **Steam** (Jul 16) adds a **payment-processor** rule; **itch.io** (Jul 24) de-indexes its whole adult catalog; **20,000+** titles across both, most nothing like the trigger
+- **Aug 2025**: Mastercard says it placed no restriction; **Valve** says its processors cited "risk to the Mastercard brand"
+- **Who acted**: a collective, through the payment chain; no rule, no appeal. Nothing was illegal or blocked; the way to pay was gone
 :::
 ::: {.column width="45%"}
 ::: {.capture}
