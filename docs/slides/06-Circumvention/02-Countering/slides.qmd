@@ -530,9 +530,10 @@ platform control, or another control?
 
 **But the archive is a legal target too:**
 
-- **Hachette v. Internet Archive**: 2d Cir. ruled **against** controlled digital lending
-  (**Sept 4, 2024**); no cert petition
-- **UMG v. Internet Archive** (Great 78): **$621M** claimed; settled **Sept 15, 2025**
+| Case | What it was about | Year | Which way it pushed |
+|---|---|---|---|
+| **Hachette v. Internet Archive** | Four publishers sued over "controlled digital lending": the Archive scanned books it owned and lent one digital copy per physical copy | 2d Cir. **Sept 4, 2024** | Ruled **against** the Archive: not fair use; the lending program ended; no cert petition |
+| **UMG v. Internet Archive** (Great 78 Project) | Record labels sued over the Archive's digitized 78-rpm records, claiming **$621M** | settled **Sept 15, 2025** | A damages claim large enough to close the Archive, settled on undisclosed terms |
 
 ::: {.notes}
 • Archiving counters removal by a government or a platform after the fact. It does nothing for downranking or the chill.<br>• The irony to draw out: one non-profit holds much of the record, and copyright suits threatened its existence.<br>• Ask: who should archive platform content that platforms delete, and who decides what is kept?
@@ -686,30 +687,15 @@ digraph zr {
 
 ## Lever: Find Another Way to Get Paid or Hosted (Cutoffs)
 
-```{dot}
-//| fig-width: 12.4
-//| fig-height: 2.8
-digraph rails {
-  rankdir=LR; bgcolor="transparent"; nodesep=0.22; ranksep=0.45;
-  node [shape=box, style="filled,rounded", fontname="Helvetica", fontsize=18,
-        color="#555555", penwidth=1.4, margin="0.14,0.08", fillcolor="#cfe3f5"];
-  edge [color="#555555", penwidth=1.5, fontname="Helvetica", fontsize=15];
-  cn [label="Card network\nor campaign", fillcolor="#f8d7c4"];
-  pr [label="Processor,\nacquiring bank"];
-  st [label="Store or host"];
-  cr [label="Creator:\nlegal content,\nno way to be paid", fillcolor="#f8d7c4"];
-  cn -> pr -> st -> cr;
-  l1 [label="Published infrastructure\npolicies (which rules apply)", fillcolor="#d9efd3"];
-  l2 [label="Alternative processors;\nself-hosting", fillcolor="#d9efd3"];
-  l3 [label="Advocacy; regulation of\ncritical services", fillcolor="#d9efd3"];
-  l1 -> pr [style=dashed, arrowhead=none]; l2 -> st [style=dashed, arrowhead=none]; l3 -> cn [style=dashed, arrowhead=none];
-}
-```
+A **payment rail** is the chain that moves money from a buyer to a creator; **infrastructure** is the chain that keeps a site reachable. A cutoff anywhere in either chain is a control, and each layer down is harder to route around and less accountable.
 
-- A **payment rail** is the chain that moves money from a buyer to a creator: the card network (Visa, Mastercard), the processor, the store. **Infrastructure** is the chain that keeps a site up: registrar, host, content delivery network (CDN). A cutoff anywhere in either chain is a control.
-- One decision at a payment network propagates to every store that uses it; each layer down the stack is harder to route around and less accountable
-- **Cloudflare** dropped **Kiwi Farms** (**Sept 3, 2022**); the **Daily Stormer** (2017) lost registrar, host, and CDN in sequence
-- The counters: published policies, a second processor or a different store, hosting one's own, and the question whether a card network or a DDoS-protection provider (distributed denial of service) should carry common-carrier duties
+| Layer | Who | Example cutoff | The counter |
+|---|---|---|---|
+| Card network | Visa, Mastercard | July 2025 pressure on game stores (next case) | Advocacy; proposals to give networks duties to serve and to give reasons |
+| Payment processor | Stripe, PayPal, acquiring banks | Processors drop adult or "high-risk" merchants | A second processor; published policies saying which rules apply |
+| Store or host | Steam, itch.io, app stores, web hosts | Daily Stormer lost its host (2017) | Another store; hosting one's own |
+| Registrar | GoDaddy, Google Domains | Daily Stormer lost its domain (2017) | Another registrar or top-level domain |
+| Content delivery network (CDN) and DDoS protection | Cloudflare, Akamai | Cloudflare dropped Kiwi Farms (Sept 3, 2022) | Few alternatives; the open question is common-carrier duties |
 
 ::: {.notes}
 • These controls stack: one decision at a payment network propagates to every store that uses it.<br>• The dashed lines are where each counter attaches: policy at the processor, alternatives at the store, regulation at the network.<br>• Ask: should a card network be held to common-carrier duties? Should a DDoS-protection provider?<br>• Book: Ch. 4, payment-processor restrictions and domain/hosting censorship.
@@ -717,9 +703,9 @@ digraph rails {
 
 ## Lever: Competition Law as a Counter
 
-- **Gatekeeper duties**: the EU **DMA** required **WhatsApp** to open third-party chats (BirdyChat, Haiket, Nov 2025); interoperability lowers the cost of leaving
-- **Net-neutrality rules as a price rule**: the EU Regulation (2015/2120) as applied by the CJEU; India's TRAI order; the US has no federal rule after **Jan 2025**
-- **Critical-service regulation**: the open proposal is to treat payment networks and infrastructure providers the way carriers are treated, with duties to serve and to give reasons
+- **Gatekeeper duties**: the EU **DMA** made **WhatsApp** open third-party chats (Nov 2025); interoperability lowers the cost of leaving
+- **Net-neutrality rules as a price rule**: the EU regulation as applied by the CJEU; India's TRAI order; no US federal rule after **Jan 2025**
+- **Critical-service regulation**: the open proposal to give payment networks and infrastructure providers carrier-like duties to serve and to give reasons
 - **What the lever depends on**: a legislature or regulator willing to act, and a court that upholds it (Moody protects a platform's curation; Divino Group found no law for a creator's evidence)
 
 ::: {.notes}
