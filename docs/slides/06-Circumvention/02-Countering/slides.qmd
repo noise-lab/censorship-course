@@ -625,8 +625,8 @@ The control is a **price difference** most people will not pay to escape: readin
 **The collective**
 
 - Creators test which titles and topics trigger demonetization
-- Creators sue together (**Divino Group v. Google**)
-- Collective action also runs the other way: the **Collective Shout** letter to the card networks imposed a control
+- Creators sue together (**Divino Group v. Google**: LGBTQ YouTubers sued over demonetization and restriction of their videos; dismissed, YouTube is a private actor)
+- Collective action also runs the other way: **Collective Shout**, an Australian advocacy group, wrote to the card networks in July 2025 and got adult games pulled from two stores (case slide)
 :::
 ::: {.column width="33%"}
 **The institution**
@@ -640,7 +640,7 @@ The control is a **price difference** most people will not pay to escape: readin
 **For each lever, ask:** who pulls it, who pays for it, and **who does it leave out?**
 
 ::: {.notes}
-• Same three actors. Point out the middle column's second-to-last bullet: a collective imposed the July 2025 payment-rail control, and the same kind of actor is what pushes back.<br>• Book: §6.5, "who can act."
+• **Divino Group v. Google** (N.D. Cal., filed 2019, dismissed with prejudice July 2023): a group of LGBTQ creators said YouTube demonetized, age-restricted, and demoted their videos because of words like "gay" and "transgender" in titles, while comparable videos by others were untouched, and offered their own A/B evidence. The First Amendment claim failed because YouTube is a private company, not the state (the Ninth Circuit had already said so in Prager University v. Google, 2020); the contract and consumer-protection claims failed because YouTube's terms promise no monetization. Relevance: the clearest attempt to turn evidence of biased demonetization into a legal claim, and the court found no law to apply; that is the "no legal home" limit on the last slide.<br>• **Collective Shout** is an Australian campaign group against the sexualization of women and girls. In July 2025 it published an open letter to Visa, Mastercard, PayPal, and the payment processors demanding they stop serving Steam and itch.io while the stores carried a list of sexual-violence games (the "No Mercy" game was the trigger). Within weeks both stores changed their rules and removed or de-indexed thousands of adult titles, most of them nothing like the trigger. Relevance: a collective, not a government or a court, imposed a control, using the payment chain as the lever; the same actor type that elsewhere in this deck contests controls. Point out the middle column's second-to-last bullet: a collective imposed the July 2025 payment-rail control, and the same kind of actor is what pushes back.<br>• Book: §6.5, "who can act."
 :::
 
 ## Lever: Regulate the Price (Zero Rating)
@@ -660,11 +660,12 @@ digraph zr {
 }
 ```
 
+- **What the rulings did**: the EU's net-neutrality regulation (2015/2120) says operators must treat traffic equally; the Court of Justice of the EU (CJEU) read that as a **price rule**: an operator may not make some apps free or faster than the rest of the Internet. **Telenor** (Hungary, 2020): packages where chosen apps did not count against the cap and kept full speed after it. **Vodafone Pass and Telekom StreamOn** (Germany, 2021): "zero-tariff" add-ons with tethering, roaming, and speed limits; the add-on itself was held unlawful. **Telekom România** (2025): reaffirmed for an offer with extra restrictions
 - **Measurement lever**: usage before and after a promotion (**Cell C / WhatsApp**: cellular usage roughly tripled; **MTN / Twitter**: usage stayed higher after the window) and asking users why
 - **The counterfactual**: in high-cost markets, zero rating may be the only access; India banned it anyway
 
 ::: {.notes}
-• Callback to the paid-prioritization lecture and the MySpeedTest studies in Kenya and South Africa.<br>• Careful with the EU claim: commentators read the 2021 rulings as making zero rating incompatible with the Regulation; the 2025 ruling reaffirmed that an offer with an extra restriction violates it without saying every zero-rating offer is banned.<br>• Ask: is a ban the right counter, or a requirement that zero rating be open to any service in a class?<br>• Book: Ch. 4 §4.4; §6.5.
+• Say what zero rating is first: a mobile plan where certain apps (WhatsApp, Facebook, a music service) do not count against the data cap, so the rest of the Internet costs more to read. It is a price control on the reader, imposed by the operator and the favored platform together.<br>• The three EU cases, in order. Telenor Magyarország (CJEU, Sept 15, 2020): a Hungarian operator sold packages in which selected apps did not count against the cap and, once the cap was reached, kept running at full speed while everything else was throttled; the Court held this breaks the Open Internet Regulation's equal-treatment rule, because the operator was favoring traffic on commercial grounds, not technical ones. Vodafone and Telekom Deutschland (Sept 2, 2021, three joined cases): German "Vodafone Pass" and "StreamOn" add-ons made partner apps free but did not apply abroad, over tethering, or at full video speed; the Court went further and held the zero-tariff option itself incompatible with the regulation, so the restrictions attached to it fall too. Telekom România (July 10, 2025): the Court reaffirmed the line for an offer that paired zero rating with an additional restriction. Relevance: a court turned a neutrality rule into a price rule, so the economic control "some apps cost less to read" is unlawful on EU networks; India's regulator did the same by rule in 2016; the US has no rule at all after the Sixth Circuit struck the FCC's order in January 2025.<br>• Callback to the paid-prioritization lecture and the MySpeedTest studies in Kenya and South Africa.<br>• Careful with the EU claim: commentators read the 2021 rulings as making zero rating incompatible with the Regulation; the 2025 ruling reaffirmed that an offer with an extra restriction violates it without saying every zero-rating offer is banned.<br>• Ask: is a ban the right counter, or a requirement that zero rating be open to any service in a class?<br>• Book: Ch. 4 §4.4; §6.5.
 :::
 
 ## Lever: Notice, Appeal, Diversify (Demonetization)
@@ -759,7 +760,7 @@ TechCrunch, Aug 3, 2025: Mastercard's denial and Valve's account. Captured Nov 1
 - **Jurisdiction**: the price rules that exist are Indian and European; the US has none
 
 ::: {.notes}
-• The thinnest column of the matrix, and this slide says why.<br>• Pair the first two bullets: the law has no place to put even good evidence of biased demonetization.<br>• Book: §6.5 limits.
+• The thinnest column of the matrix, and this slide says why.<br>• Pair the first two bullets: the law has no place to put even good evidence of biased demonetization. Divino Group is the proof: LGBTQ creators with A/B evidence of demonetization by keyword lost on every claim, because YouTube is private (no First Amendment) and its terms promise no revenue (no contract claim).<br>• Book: §6.5 limits.
 :::
 
 # Putting It Together {.center}
