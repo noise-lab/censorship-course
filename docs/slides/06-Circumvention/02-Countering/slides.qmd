@@ -424,8 +424,8 @@ digraph dmca {
 ::: {.column width="33%"}
 **The institution**
 
-- A court (**Lenz**, **Sandvig v. Barr**, **Moody**)
-- The Copyright Office, through triennial **§1201 exemptions**
+- A court: **Lenz** (rights holders must consider fair use before a takedown), **Sandvig v. Barr** (research that breaks a site's terms is not a crime), **Moody** (a platform's curation is its own speech)
+- The Copyright Office, through triennial **§1201 exemptions** to the DMCA's anti-circumvention rule
 - A legislature, through **safe harbors** and **anti-SLAPP** statutes, or in the other direction (FOSTA-SESTA)
 :::
 :::
@@ -433,7 +433,7 @@ digraph dmca {
 **For each lever, ask:** who pulls it, who pays for it, and **who does it leave out?**
 
 ::: {.notes}
-• Same three actors. The institutional column cuts both ways here: legislatures wrote the safe harbor and the anti-SLAPP statutes, and also FOSTA-SESTA.<br>• The collective column is where most successful contests have come from; the individual column is where most of the chill lands.<br>• Book: §6.4, "who can act."
+• Same three actors. The institutional column cuts both ways here: legislatures wrote the safe harbor and the anti-SLAPP statutes, and also FOSTA-SESTA.<br>• The institution references, one line each. **Lenz v. Universal** (9th Cir. 2015): Stephanie Lenz posted a 29-second video of her toddler dancing to a Prince song; Universal sent a DMCA takedown; the court held a rights holder must consider fair use before sending a notice, and can be liable if it does not. **Sandvig v. Barr** (D.D.C. 2020): Christian Sandvig and other researchers wanted to create fake accounts to audit housing and job sites for discrimination, which the sites' terms forbid; the court held that violating terms of service is not a crime under the Computer Fraud and Abuse Act, so audits are not hacking. **Moody v. NetChoice** (Supreme Court 2024): Florida and Texas passed laws forbidding large platforms from removing political content; the Court held that a platform's choices about what to show are its own protected expression, and sent the cases back. **§1201** is the DMCA's anti-circumvention provision; the Copyright Office can grant three-year exemptions (next slides). **Safe harbors** are DMCA §512 and CDA §230, which shield hosts from liability for users' speech; **anti-SLAPP** statutes let a defendant get a lawsuit filed to silence them dismissed early with fees. **FOSTA-SESTA** (2018) is the counterexample: a legislature narrowing §230, after which Craigslist closed its personals section.<br>• The collective column is where most successful contests have come from; the individual column is where most of the chill lands.<br>• Book: §6.4, "who can act."
 :::
 
 ## Lever: Make Legal Demands Visible
@@ -496,22 +496,23 @@ digraph ytdl {
 }
 ```
 
-- The Recording Industry Association of America (**RIAA**) used the anti-circumvention provision, not an ordinary takedown
-- **What made it work:** a famous project, lawyers on call, a host willing to push back
-- **Who does not get that:** a creator with one video and a Content ID claim, which sits outside the DMCA counter-notice process
+- [**youtube-dl**](https://github.com/ytdl-org/youtube-dl) is a free command-line program that downloads videos from YouTube and other sites; journalists, archivists, and researchers use it to save evidence
+- **Oct 23, 2020:** the Recording Industry Association of America (**RIAA**) told GitHub the code **circumvents YouTube's "rolling cipher"** (DMCA §1201, the anti-circumvention rule) and pointed at test cases naming copyrighted songs; GitHub took the repository down, and thousands of copies appeared
+- **Nov 16, 2020:** after the Electronic Frontier Foundation (EFF) wrote for the developers that the cipher is no real lock and the tool copies nothing, GitHub **reinstated** it, added a legal and technical review before any §1201 takedown, and set up a **$1M developer defense fund**
+- **What made it work:** a famous project, lawyers on call, a host willing to push back. **Who does not get that:** a creator with one video and a Content ID claim, which sits outside the DMCA counter-notice process
 
 ::: {.notes}
-• The class guessed wrong on who sent this notice (most did not guess the RIAA). Use that.<br>• Counter-notice plus advocacy can win, but it needs resources the median poster lacks.<br>• Content ID sits outside the DMCA counter-notice process (book Ch. 4).
+• Tell it as a story. youtube-dl is a small open-source program, a few thousand lines of Python, that fetches the video file behind a YouTube page; reporters use it to keep a copy of a video before it disappears, archivists to preserve, researchers to build datasets. In October 2020 the RIAA, the record labels' trade group, sent GitHub a notice. It was not a normal copyright takedown (youtube-dl contains no music); it invoked §1201, the DMCA's rule against circumventing a technological protection measure, claiming the program defeats YouTube's "rolling cipher," a small piece of JavaScript that scrambles the video URL, and it cited the project's test suite, which referenced a few copyrighted songs. GitHub complied and removed the repository; within a day the code was mirrored thousands of times, including into GitHub's own DMCA repository as a protest. The EFF wrote to GitHub on the developers' behalf: the cipher is not an effective access control (any browser runs it), the tool makes no copies itself, and the tests were replaced. GitHub reinstated the project on November 16, changed its process so a §1201 claim gets technical and legal review before anything comes down, and put a million dollars into a fund to defend developers against bad takedowns. The class guessed wrong on who sent this notice (most did not guess the RIAA). Use that.<br>• Counter-notice plus advocacy can win, but it needs resources the median poster lacks.<br>• Content ID sits outside the DMCA counter-notice process (book Ch. 4).
 :::
 
 ## Lever: Litigation and Advocacy Cut Both Ways
 
-| Case / campaign | Year | Which way it pushed |
-|---|---|---|
-| **Stop SESTA** (EFF and others) | 2018 | Lost; FOSTA-SESTA passed, Craigslist closed personals |
-| **Moody v. NetChoice** | 2024 | Platforms' curation is **protected expression**; Florida and Texas must-carry laws sent back |
-| **Murthy v. Missouri** | 2024 | Jawboning claims dismissed on **standing** |
-| **Australia under-16 ban** | Dec 10, 2025 | Regulation that **removes** access for a class of speakers |
+| Case / campaign | What it was about | Year | Which way it pushed |
+|---|---|---|---|
+| **Stop SESTA** (EFF and others) | A campaign against a bill stripping §230 immunity for sex-trafficking-related content, on the ground that hosts would over-remove | 2018 | Lost; FOSTA-SESTA passed, Craigslist closed personals |
+| **Moody v. NetChoice** | Florida and Texas laws forbade large platforms from removing political content; the platforms' trade group sued | 2024 | Platforms' curation is **protected expression**; the laws sent back |
+| **Murthy v. Missouri** | Two states and five users said federal officials coerced platforms into removing COVID and election posts | 2024 | Dismissed on **standing**: no proof a future injury traced to the government |
+| **Australia under-16 ban** | A law making platforms keep under-16s off social media, enforced by fines | Dec 10, 2025 | Regulation that **removes** access for a class of speakers |
 
 **Discussion:** a law that forbids a platform from moderating, is that a counter to
 platform control, or another control?
@@ -539,9 +540,11 @@ platform control, or another control?
 
 ## Case: Security Research Under §1201
 
+**§1201** is the Digital Millennium Copyright Act's anti-circumvention rule (17 U.S.C. §1201): it is unlawful to **break a technical lock** (DRM, a cipher, a password gate) on a copyrighted work, or to share a tool that does, **even if what you do afterward would be legal** (research, repair, fair use). Every three years the Copyright Office can grant **exemptions** for specific uses; they expire and must be re-argued.
+
 ```{dot}
 //| fig-width: 12.4
-//| fig-height: 2.4
+//| fig-height: 2.0
 digraph felten {
   rankdir=LR; bgcolor="transparent"; nodesep=0.25; ranksep=0.45;
   node [shape=box, style="filled,rounded", fontname="Helvetica", fontsize=19,
@@ -562,7 +565,7 @@ digraph felten {
 - **Residual chill**: about **40%** of security researchers still avoid some research for legal reasons
 
 ::: {.notes}
-• The worked case for the legal section: it runs from one threatened paper to a standing carve-out, and it shows the carve-out's cost (re-argue every three years; the next rulemaking is due in 2027).<br>• The survey figure is the measure of what the exemption does not fix.<br>• Book: Ch. 4 (Felten and SDMI, §1201); §6.4 case.
+• What §1201 is, before the case: in 1998 the DMCA added a rule aimed at DVD rippers: breaking a technical protection measure on a copyrighted work, or trafficking in a tool for it, is itself a violation, separate from whether any copyright was infringed. That is why it reaches security researchers (who break locks to study them), repair shops, and youtube-dl: the question is not whether you copied anything, only whether you got past a lock. Congress knew this was too broad, so it told the Librarian of Congress, advised by the Copyright Office, to hold a rulemaking every three years in which anyone can argue for an exemption for a class of uses; an exemption lasts three years and must be argued again. Security research has had one since 2015.<br>• The worked case for the legal section: it runs from one threatened paper to a standing carve-out, and it shows the carve-out's cost (re-argue every three years; the next rulemaking is due in 2027).<br>• The survey figure is the measure of what the exemption does not fix.<br>• Book: Ch. 4 (Felten and SDMI, §1201); §6.4 case.
 :::
 
 ## Limits of Countering Legal Controls
@@ -597,12 +600,12 @@ digraph ec {
   c [label="Payment and infrastructure cutoffs\ncard network, processor, app store,\nregistrar, host, CDN", fillcolor="#f2d9a8"];
   zr [label="Taxes the reader:\nconsumption bends toward\nthe blessed set", fillcolor="#f8d7c4"];
   dr [label="Taxes the speaker:\ncreators learn which topics\nlose the money", fillcolor="#f8d7c4"];
-  cr [label="Removes the rail:\nlegal content with\nno checkout", fillcolor="#f8d7c4"];
+  cr [label="Removes the way to get paid:\nlegal content that\nnobody can buy", fillcolor="#f8d7c4"];
   z -> zr; d -> dr; c -> cr;
 }
 ```
 
-The control is a **price difference** most people will not pay to escape. None of it is a block, and in the US none of it is state action, so none of it is reviewable as censorship. (CDN: content delivery network.)
+The control is a **price difference** most people will not pay to escape: reading costs more outside the zero-rated set, speaking earns less once demonetized, and a payment cutoff leaves legal content that nobody can buy. None of it is a block, and in the US none of it is state action, so none of it is reviewable as censorship. (CDN: content delivery network.)
 
 ::: {.notes}
 • Recap of the economic half of Ch. 4 in one picture: the reader's side, the speaker's side, and the rails underneath.<br>• The sentence at the bottom is why this section's levers are the thinnest: the law has few places to put the evidence.<br>• Book: Ch. 4 §4.4; §6.5 opens with this recap.
@@ -680,11 +683,11 @@ digraph zr {
 • Book Ch. 4, "Demonetization and Infrastructure Censorship": demonetization removes the economic basis for speech without removing the speech.<br>• The levers here are weaker than for removal: there is no right to monetization, only to an explanation (and only in the EU).<br>• Ask: is demonetization censorship if the video stays up?
 :::
 
-## Lever: Alternative Rails and Self-Hosting (Cutoffs)
+## Lever: Find Another Way to Get Paid or Hosted (Cutoffs)
 
 ```{dot}
 //| fig-width: 12.4
-//| fig-height: 3.2
+//| fig-height: 2.8
 digraph rails {
   rankdir=LR; bgcolor="transparent"; nodesep=0.22; ranksep=0.45;
   node [shape=box, style="filled,rounded", fontname="Helvetica", fontsize=18,
@@ -693,7 +696,7 @@ digraph rails {
   cn [label="Card network\nor campaign", fillcolor="#f8d7c4"];
   pr [label="Processor,\nacquiring bank"];
   st [label="Store or host"];
-  cr [label="Creator:\nlegal content,\nno checkout", fillcolor="#f8d7c4"];
+  cr [label="Creator:\nlegal content,\nno way to be paid", fillcolor="#f8d7c4"];
   cn -> pr -> st -> cr;
   l1 [label="Published infrastructure\npolicies (which rules apply)", fillcolor="#d9efd3"];
   l2 [label="Alternative processors;\nself-hosting", fillcolor="#d9efd3"];
@@ -702,9 +705,10 @@ digraph rails {
 }
 ```
 
+- A **payment rail** is the chain that moves money from a buyer to a creator: the card network (Visa, Mastercard), the processor, the store. **Infrastructure** is the chain that keeps a site up: registrar, host, content delivery network (CDN). A cutoff anywhere in either chain is a control.
 - One decision at a payment network propagates to every store that uses it; each layer down the stack is harder to route around and less accountable
 - **Cloudflare** dropped **Kiwi Farms** (**Sept 3, 2022**); the **Daily Stormer** (2017) lost registrar, host, and CDN in sequence
-- The counters: published policies, a second processor, hosting one's own, and the question whether a card network or a DDoS-protection provider (distributed denial of service) should carry common-carrier duties
+- The counters: published policies, a second processor or a different store, hosting one's own, and the question whether a card network or a DDoS-protection provider (distributed denial of service) should carry common-carrier duties
 
 ::: {.notes}
 • These controls stack: one decision at a payment network propagates to every store that uses it.<br>• The dashed lines are where each counter attaches: policy at the processor, alternatives at the store, regulation at the network.<br>• Ask: should a card network be held to common-carrier duties? Should a DDoS-protection provider?<br>• Book: Ch. 4, payment-processor restrictions and domain/hosting censorship.
@@ -721,7 +725,7 @@ digraph rails {
 • The economic column's institutional lever. Competition law does not say what a platform may carry; it changes the cost of leaving and the number of rails.<br>• The DMA interoperability case is the one concrete delivered example; the rest are proposals or price rules.<br>• Ask: a few companies control each rail; is more competition the counter, or a duty to serve?<br>• Book: §6.5.
 :::
 
-## Case: Payment Rails Curate a Game Store
+## Case: Card Networks Curate a Game Store
 
 ::: {.columns}
 ::: {.column width="55%"}
@@ -749,7 +753,7 @@ TechCrunch, Aug 3, 2025: Mastercard's denial and Valve's account. Captured Nov 1
 - **Nobody owes a creator an advertiser.** There is no right to monetization; the EU right is to an explanation
 - **The evidence has no legal home**: **Divino Group v. Google** was dismissed with prejudice (July 2023); YouTube is a private actor and the First Amendment does not apply
 - **Not state action, so not reviewable**: a card network or a CDN can terminate without reasons
-- **Few rails**: a handful of companies control each layer; when they align there is no alternative processor to switch to
+- **Few rails**: a handful of companies control each layer of payments and hosting; when they align there is no alternative processor to switch to
 - **Hard to see**: the unmade video leaves no trace; platforms publish removal counts, not demonetization counts
 - **The counterfactual**: where data is expensive, a ban on zero rating can mean no access at all
 - **Jurisdiction**: the price rules that exist are Indian and European; the US has none

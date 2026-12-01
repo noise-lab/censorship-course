@@ -1082,14 +1082,14 @@ Nick Feamster · University of Chicago
 </div><div class="column" style="width:33%;">
 <p><strong>The institution</strong></p>
 <ul>
-<li>A court (<strong>Lenz</strong>, <strong>Sandvig v. Barr</strong>, <strong>Moody</strong>)</li>
-<li>The Copyright Office, through triennial <strong>§1201 exemptions</strong></li>
+<li>A court: <strong>Lenz</strong> (rights holders must consider fair use before a takedown), <strong>Sandvig v. Barr</strong> (research that breaks a site’s terms is not a crime), <strong>Moody</strong> (a platform’s curation is its own speech)</li>
+<li>The Copyright Office, through triennial <strong>§1201 exemptions</strong> to the DMCA’s anti-circumvention rule</li>
 <li>A legislature, through <strong>safe harbors</strong> and <strong>anti-SLAPP</strong> statutes, or in the other direction (FOSTA-SESTA)</li>
 </ul>
 </div></div>
 <p><strong>For each lever, ask:</strong> who pulls it, who pays for it, and <strong>who does it leave out?</strong></p>
 <aside class="notes">
-<p>• Same three actors. The institutional column cuts both ways here: legislatures wrote the safe harbor and the anti-SLAPP statutes, and also FOSTA-SESTA.<br>• The collective column is where most successful contests have come from; the individual column is where most of the chill lands.<br>• Book: §6.4, “who can act.”</p>
+<p>• Same three actors. The institutional column cuts both ways here: legislatures wrote the safe harbor and the anti-SLAPP statutes, and also FOSTA-SESTA.<br>• The institution references, one line each. <strong>Lenz v. Universal</strong> (9th Cir. 2015): Stephanie Lenz posted a 29-second video of her toddler dancing to a Prince song; Universal sent a DMCA takedown; the court held a rights holder must consider fair use before sending a notice, and can be liable if it does not. <strong>Sandvig v. Barr</strong> (D.D.C. 2020): Christian Sandvig and other researchers wanted to create fake accounts to audit housing and job sites for discrimination, which the sites’ terms forbid; the court held that violating terms of service is not a crime under the Computer Fraud and Abuse Act, so audits are not hacking. <strong>Moody v. NetChoice</strong> (Supreme Court 2024): Florida and Texas passed laws forbidding large platforms from removing political content; the Court held that a platform’s choices about what to show are its own protected expression, and sent the cases back. <strong>§1201</strong> is the DMCA’s anti-circumvention provision; the Copyright Office can grant three-year exemptions (next slides). <strong>Safe harbors</strong> are DMCA §512 and CDA §230, which shield hosts from liability for users’ speech; <strong>anti-SLAPP</strong> statutes let a defendant get a lawsuit filed to silence them dismissed early with fees. <strong>FOSTA-SESTA</strong> (2018) is the counterexample: a legislature narrowing §230, after which Craigslist closed its personals section.<br>• The collective column is where most successful contests have come from; the individual column is where most of the chill lands.<br>• Book: §6.4, “who can act.”</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -1305,12 +1305,13 @@ Nick Feamster · University of Chicago
 </div>
 </div>
 <ul>
-<li>The Recording Industry Association of America (<strong>RIAA</strong>) used the anti-circumvention provision, not an ordinary takedown</li>
-<li><strong>What made it work:</strong> a famous project, lawyers on call, a host willing to push back</li>
-<li><strong>Who does not get that:</strong> a creator with one video and a Content ID claim, which sits outside the DMCA counter-notice process</li>
+<li><a href="https://github.com/ytdl-org/youtube-dl"><strong>youtube-dl</strong></a> is a free command-line program that downloads videos from YouTube and other sites; journalists, archivists, and researchers use it to save evidence</li>
+<li><strong>Oct 23, 2020:</strong> the Recording Industry Association of America (<strong>RIAA</strong>) told GitHub the code <strong>circumvents YouTube’s “rolling cipher”</strong> (DMCA §1201, the anti-circumvention rule) and pointed at test cases naming copyrighted songs; GitHub took the repository down, and thousands of copies appeared</li>
+<li><strong>Nov 16, 2020:</strong> after the Electronic Frontier Foundation (EFF) wrote for the developers that the cipher is no real lock and the tool copies nothing, GitHub <strong>reinstated</strong> it, added a legal and technical review before any §1201 takedown, and set up a <strong>$1M developer defense fund</strong></li>
+<li><strong>What made it work:</strong> a famous project, lawyers on call, a host willing to push back. <strong>Who does not get that:</strong> a creator with one video and a Content ID claim, which sits outside the DMCA counter-notice process</li>
 </ul>
 <aside class="notes">
-<p>• The class guessed wrong on who sent this notice (most did not guess the RIAA). Use that.<br>• Counter-notice plus advocacy can win, but it needs resources the median poster lacks.<br>• Content ID sits outside the DMCA counter-notice process (book Ch. 4).</p>
+<p>• Tell it as a story. youtube-dl is a small open-source program, a few thousand lines of Python, that fetches the video file behind a YouTube page; reporters use it to keep a copy of a video before it disappears, archivists to preserve, researchers to build datasets. In October 2020 the RIAA, the record labels’ trade group, sent GitHub a notice. It was not a normal copyright takedown (youtube-dl contains no music); it invoked §1201, the DMCA’s rule against circumventing a technological protection measure, claiming the program defeats YouTube’s “rolling cipher,” a small piece of JavaScript that scrambles the video URL, and it cited the project’s test suite, which referenced a few copyrighted songs. GitHub complied and removed the repository; within a day the code was mirrored thousands of times, including into GitHub’s own DMCA repository as a protest. The EFF wrote to GitHub on the developers’ behalf: the cipher is not an effective access control (any browser runs it), the tool makes no copies itself, and the tests were replaced. GitHub reinstated the project on November 16, changed its process so a §1201 claim gets technical and legal review before anything comes down, and put a million dollars into a fund to defend developers against bad takedowns. The class guessed wrong on who sent this notice (most did not guess the RIAA). Use that.<br>• Counter-notice plus advocacy can win, but it needs resources the median poster lacks.<br>• Content ID sits outside the DMCA counter-notice process (book Ch. 4).</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -1327,13 +1328,15 @@ Nick Feamster · University of Chicago
 <h2>Lever: Litigation and Advocacy Cut Both Ways</h2>
 <table class="caption-top">
 <colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
 </colgroup>
 <thead>
 <tr class="header">
 <th>Case / campaign</th>
+<th>What it was about</th>
 <th>Year</th>
 <th>Which way it pushed</th>
 </tr>
@@ -1341,21 +1344,25 @@ Nick Feamster · University of Chicago
 <tbody>
 <tr class="odd">
 <td><strong>Stop SESTA</strong> (EFF and others)</td>
+<td>A campaign against a bill stripping §230 immunity for sex-trafficking-related content, on the ground that hosts would over-remove</td>
 <td>2018</td>
 <td>Lost; FOSTA-SESTA passed, Craigslist closed personals</td>
 </tr>
 <tr class="even">
 <td><strong>Moody v. NetChoice</strong></td>
+<td>Florida and Texas laws forbade large platforms from removing political content; the platforms’ trade group sued</td>
 <td>2024</td>
-<td>Platforms’ curation is <strong>protected expression</strong>; Florida and Texas must-carry laws sent back</td>
+<td>Platforms’ curation is <strong>protected expression</strong>; the laws sent back</td>
 </tr>
 <tr class="odd">
 <td><strong>Murthy v. Missouri</strong></td>
+<td>Two states and five users said federal officials coerced platforms into removing COVID and election posts</td>
 <td>2024</td>
-<td>Jawboning claims dismissed on <strong>standing</strong></td>
+<td>Dismissed on <strong>standing</strong>: no proof a future injury traced to the government</td>
 </tr>
 <tr class="even">
 <td><strong>Australia under-16 ban</strong></td>
+<td>A law making platforms keep under-16s off social media, enforced by fines</td>
 <td>Dec 10, 2025</td>
 <td>Regulation that <strong>removes</strong> access for a class of speakers</td>
 </tr>
@@ -1403,12 +1410,13 @@ Nick Feamster · University of Chicago
 </section>
 <section id="case-security-research-under-1201" class="slide level2">
 <h2>Case: Security Research Under §1201</h2>
-<div class="cell" data-fig-width="12.4" data-fig-height="2.4" data-layout-align="default">
+<p><strong>§1201</strong> is the Digital Millennium Copyright Act’s anti-circumvention rule (17 U.S.C. §1201): it is unlawful to <strong>break a technical lock</strong> (DRM, a cipher, a password gate) on a copyrighted work, or to share a tool that does, <strong>even if what you do afterward would be legal</strong> (research, repair, fair use). Every three years the Copyright Office can grant <strong>exemptions</strong> for specific uses; they expire and must be re-argued.</p>
+<div class="cell" data-fig-width="12.4" data-fig-height="2" data-layout-align="default">
 <div class="cell-output-display">
 <div>
 <p></p><figure class=""><p></p>
 <div>
-<svg width="1190" height="230" viewbox="0.00 0.00 1339.56 111.20" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
+<svg width="1190" height="192" viewbox="0.00 0.00 1339.56 111.20" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 107.2)">
 <title>felten</title>
 <!-- a -->
@@ -1489,7 +1497,7 @@ Nick Feamster · University of Chicago
 <li><strong>Residual chill</strong>: about <strong>40%</strong> of security researchers still avoid some research for legal reasons</li>
 </ul>
 <aside class="notes">
-<p>• The worked case for the legal section: it runs from one threatened paper to a standing carve-out, and it shows the carve-out’s cost (re-argue every three years; the next rulemaking is due in 2027).<br>• The survey figure is the measure of what the exemption does not fix.<br>• Book: Ch. 4 (Felten and SDMI, §1201); §6.4 case.</p>
+<p>• What §1201 is, before the case: in 1998 the DMCA added a rule aimed at DVD rippers: breaking a technical protection measure on a copyrighted work, or trafficking in a tool for it, is itself a violation, separate from whether any copyright was infringed. That is why it reaches security researchers (who break locks to study them), repair shops, and youtube-dl: the question is not whether you copied anything, only whether you got past a lock. Congress knew this was too broad, so it told the Librarian of Congress, advised by the Copyright Office, to hold a rulemaking every three years in which anyone can argue for an exemption for a class of uses; an exemption lasts three years and must be argued again. Security research has had one since 2015.<br>• The worked case for the legal section: it runs from one threatened paper to a standing carve-out, and it shows the carve-out’s cost (re-argue every three years; the next rulemaking is due in 2027).<br>• The survey figure is the measure of what the exemption does not fix.<br>• Book: Ch. 4 (Felten and SDMI, §1201); §6.4 case.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -1538,7 +1546,7 @@ Nick Feamster · University of Chicago
 <div>
 <p></p><figure class=""><p></p>
 <div>
-<svg width="1190" height="326" viewbox="0.00 0.00 623.88 292.40" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
+<svg width="1190" height="326" viewbox="0.00 0.00 647.11 292.40" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 288.4)">
 <title>ec</title>
 <!-- z -->
@@ -1552,16 +1560,16 @@ Nick Feamster · University of Chicago
 <!-- zr -->
 <g id="node4" class="node">
 <title>zr</title>
-<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M603.93,-80.6C603.93,-80.6 376.76,-80.6 376.76,-80.6 370.76,-80.6 364.76,-74.6 364.76,-68.6 364.76,-68.6 364.76,-11.8 364.76,-11.8 364.76,-5.8 370.76,0.2 376.76,0.2 376.76,0.2 603.93,0.2 603.93,0.2 609.93,0.2 615.93,-5.8 615.93,-11.8 615.93,-11.8 615.93,-68.6 615.93,-68.6 615.93,-74.6 609.93,-80.6 603.93,-80.6"></path>
-<text text-anchor="middle" x="490.34" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">Taxes the reader:</text>
-<text text-anchor="middle" x="490.34" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">consumption bends toward</text>
-<text text-anchor="middle" x="490.34" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">the blessed set</text>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M615.54,-80.6C615.54,-80.6 388.37,-80.6 388.37,-80.6 382.37,-80.6 376.37,-74.6 376.37,-68.6 376.37,-68.6 376.37,-11.8 376.37,-11.8 376.37,-5.8 382.37,0.2 388.37,0.2 388.37,0.2 615.54,0.2 615.54,0.2 621.54,0.2 627.54,-5.8 627.54,-11.8 627.54,-11.8 627.54,-68.6 627.54,-68.6 627.54,-74.6 621.54,-80.6 615.54,-80.6"></path>
+<text text-anchor="middle" x="501.95" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">Taxes the reader:</text>
+<text text-anchor="middle" x="501.95" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">consumption bends toward</text>
+<text text-anchor="middle" x="501.95" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">the blessed set</text>
 </g>
 <!-- z&#45;&gt;zr -->
 <g id="edge1" class="edge">
 <title>z-&gt;zr</title>
-<path fill="none" stroke="#555555" stroke-width="1.5" d="M266.41,-40.2C294.37,-40.2 324.99,-40.2 354.34,-40.2"></path>
-<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="354.66,-43.7 364.66,-40.2 354.66,-36.7 354.66,-43.7"></polygon>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M266.39,-40.2C297.87,-40.2 332.87,-40.2 366.03,-40.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="366.25,-43.7 376.25,-40.2 366.25,-36.7 366.25,-43.7"></polygon>
 </g>
 <!-- d -->
 <g id="node2" class="node">
@@ -1574,16 +1582,16 @@ Nick Feamster · University of Chicago
 <!-- dr -->
 <g id="node5" class="node">
 <title>dr</title>
-<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M602.77,-182.6C602.77,-182.6 377.91,-182.6 377.91,-182.6 371.91,-182.6 365.91,-176.6 365.91,-170.6 365.91,-170.6 365.91,-113.8 365.91,-113.8 365.91,-107.8 371.91,-101.8 377.91,-101.8 377.91,-101.8 602.77,-101.8 602.77,-101.8 608.77,-101.8 614.77,-107.8 614.77,-113.8 614.77,-113.8 614.77,-170.6 614.77,-170.6 614.77,-176.6 608.77,-182.6 602.77,-182.6"></path>
-<text text-anchor="middle" x="490.34" y="-159.3" font-family="Helvetica,sans-Serif" font-size="19.00">Taxes the speaker:</text>
-<text text-anchor="middle" x="490.34" y="-136.5" font-family="Helvetica,sans-Serif" font-size="19.00">creators learn which topics</text>
-<text text-anchor="middle" x="490.34" y="-113.7" font-family="Helvetica,sans-Serif" font-size="19.00">lose the money</text>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M614.38,-182.6C614.38,-182.6 389.52,-182.6 389.52,-182.6 383.52,-182.6 377.52,-176.6 377.52,-170.6 377.52,-170.6 377.52,-113.8 377.52,-113.8 377.52,-107.8 383.52,-101.8 389.52,-101.8 389.52,-101.8 614.38,-101.8 614.38,-101.8 620.38,-101.8 626.38,-107.8 626.38,-113.8 626.38,-113.8 626.38,-170.6 626.38,-170.6 626.38,-176.6 620.38,-182.6 614.38,-182.6"></path>
+<text text-anchor="middle" x="501.95" y="-159.3" font-family="Helvetica,sans-Serif" font-size="19.00">Taxes the speaker:</text>
+<text text-anchor="middle" x="501.95" y="-136.5" font-family="Helvetica,sans-Serif" font-size="19.00">creators learn which topics</text>
+<text text-anchor="middle" x="501.95" y="-113.7" font-family="Helvetica,sans-Serif" font-size="19.00">lose the money</text>
 </g>
 <!-- d&#45;&gt;dr -->
 <g id="edge2" class="edge">
 <title>d-&gt;dr</title>
-<path fill="none" stroke="#555555" stroke-width="1.5" d="M252.24,-142.2C284.2,-142.2 320.87,-142.2 355.66,-142.2"></path>
-<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="355.9,-145.7 365.9,-142.2 355.9,-138.7 355.9,-145.7"></polygon>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M252.32,-142.2C287.52,-142.2 328.59,-142.2 367.1,-142.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="367.35,-145.7 377.35,-142.2 367.35,-138.7 367.35,-145.7"></polygon>
 </g>
 <!-- c -->
 <g id="node3" class="node">
@@ -1596,16 +1604,16 @@ Nick Feamster · University of Chicago
 <!-- cr -->
 <g id="node6" class="node">
 <title>cr</title>
-<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M564.18,-284.6C564.18,-284.6 416.51,-284.6 416.51,-284.6 410.51,-284.6 404.51,-278.6 404.51,-272.6 404.51,-272.6 404.51,-215.8 404.51,-215.8 404.51,-209.8 410.51,-203.8 416.51,-203.8 416.51,-203.8 564.18,-203.8 564.18,-203.8 570.18,-203.8 576.18,-209.8 576.18,-215.8 576.18,-215.8 576.18,-272.6 576.18,-272.6 576.18,-278.6 570.18,-284.6 564.18,-284.6"></path>
-<text text-anchor="middle" x="490.34" y="-261.3" font-family="Helvetica,sans-Serif" font-size="19.00">Removes the rail:</text>
-<text text-anchor="middle" x="490.34" y="-238.5" font-family="Helvetica,sans-Serif" font-size="19.00">legal content with</text>
-<text text-anchor="middle" x="490.34" y="-215.7" font-family="Helvetica,sans-Serif" font-size="19.00">no checkout</text>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M627.26,-284.6C627.26,-284.6 376.65,-284.6 376.65,-284.6 370.65,-284.6 364.65,-278.6 364.65,-272.6 364.65,-272.6 364.65,-215.8 364.65,-215.8 364.65,-209.8 370.65,-203.8 376.65,-203.8 376.65,-203.8 627.26,-203.8 627.26,-203.8 633.26,-203.8 639.26,-209.8 639.26,-215.8 639.26,-215.8 639.26,-272.6 639.26,-272.6 639.26,-278.6 633.26,-284.6 627.26,-284.6"></path>
+<text text-anchor="middle" x="501.95" y="-261.3" font-family="Helvetica,sans-Serif" font-size="19.00">Removes the way to get paid:</text>
+<text text-anchor="middle" x="501.95" y="-238.5" font-family="Helvetica,sans-Serif" font-size="19.00">legal content that</text>
+<text text-anchor="middle" x="501.95" y="-215.7" font-family="Helvetica,sans-Serif" font-size="19.00">nobody can buy</text>
 </g>
 <!-- c&#45;&gt;cr -->
 <g id="edge3" class="edge">
 <title>c-&gt;cr</title>
-<path fill="none" stroke="#555555" stroke-width="1.5" d="M321.79,-244.2C346.56,-244.2 371.46,-244.2 394.2,-244.2"></path>
-<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="394.49,-247.7 404.49,-244.2 394.49,-240.7 394.49,-247.7"></polygon>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M322,-244.2C332.78,-244.2 343.62,-244.2 354.33,-244.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="354.55,-247.7 364.55,-244.2 354.55,-240.7 354.55,-247.7"></polygon>
 </g>
 </g>
 </svg>
@@ -1614,7 +1622,7 @@ Nick Feamster · University of Chicago
 </div>
 </div>
 </div>
-<p>The control is a <strong>price difference</strong> most people will not pay to escape. None of it is a block, and in the US none of it is state action, so none of it is reviewable as censorship. (CDN: content delivery network.)</p>
+<p>The control is a <strong>price difference</strong> most people will not pay to escape: reading costs more outside the zero-rated set, speaking earns less once demonetized, and a payment cutoff leaves legal content that nobody can buy. None of it is a block, and in the US none of it is state action, so none of it is reviewable as censorship. (CDN: content delivery network.)</p>
 <aside class="notes">
 <p>• Recap of the economic half of Ch. 4 in one picture: the reader’s side, the speaker’s side, and the rails underneath.<br>• The sentence at the bottom is why this section’s levers are the thinnest: the law has few places to put the evidence.<br>• Book: Ch. 4 §4.4; §6.5 opens with this recap.</p>
 <style type="text/css">
@@ -1754,14 +1762,14 @@ Nick Feamster · University of Chicago
           display:block!important;
       }</style></aside>
 </section>
-<section id="lever-alternative-rails-and-self-hosting-cutoffs" class="slide level2">
-<h2>Lever: Alternative Rails and Self-Hosting (Cutoffs)</h2>
-<div class="cell" data-fig-width="12.4" data-fig-height="3.2" data-layout-align="default">
+<section id="lever-find-another-way-to-get-paid-or-hosted-cutoffs" class="slide level2">
+<h2>Lever: Find Another Way to Get Paid or Hosted (Cutoffs)</h2>
+<div class="cell" data-fig-width="12.4" data-fig-height="2.8" data-layout-align="default">
 <div class="cell-output-display">
 <div>
 <p></p><figure class=""><p></p>
 <div>
-<svg width="1190" height="307" viewbox="0.00 0.00 1031.40 169.20" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
+<svg width="1190" height="269" viewbox="0.00 0.00 1065.42 169.20" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 165.2)">
 <title>rails</title>
 <!-- cn -->
@@ -1799,15 +1807,15 @@ Nick Feamster · University of Chicago
 <!-- cr -->
 <g id="node4" class="node">
 <title>cr</title>
-<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M1011.44,-135.9C1011.44,-135.9 908.29,-135.9 908.29,-135.9 902.29,-135.9 896.29,-129.9 896.29,-123.9 896.29,-123.9 896.29,-71.3 896.29,-71.3 896.29,-65.3 902.29,-59.3 908.29,-59.3 908.29,-59.3 1011.44,-59.3 1011.44,-59.3 1017.44,-59.3 1023.44,-65.3 1023.44,-71.3 1023.44,-71.3 1023.44,-123.9 1023.44,-123.9 1023.44,-129.9 1017.44,-135.9 1011.44,-135.9"></path>
-<text text-anchor="middle" x="959.86" y="-113.8" font-family="Helvetica,sans-Serif" font-size="18.00">Creator:</text>
-<text text-anchor="middle" x="959.86" y="-92.2" font-family="Helvetica,sans-Serif" font-size="18.00">legal content,</text>
-<text text-anchor="middle" x="959.86" y="-70.6" font-family="Helvetica,sans-Serif" font-size="18.00">no checkout</text>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M1045.47,-135.9C1045.47,-135.9 908.27,-135.9 908.27,-135.9 902.27,-135.9 896.27,-129.9 896.27,-123.9 896.27,-123.9 896.27,-71.3 896.27,-71.3 896.27,-65.3 902.27,-59.3 908.27,-59.3 908.27,-59.3 1045.47,-59.3 1045.47,-59.3 1051.47,-59.3 1057.47,-65.3 1057.47,-71.3 1057.47,-71.3 1057.47,-123.9 1057.47,-123.9 1057.47,-129.9 1051.47,-135.9 1045.47,-135.9"></path>
+<text text-anchor="middle" x="976.87" y="-113.8" font-family="Helvetica,sans-Serif" font-size="18.00">Creator:</text>
+<text text-anchor="middle" x="976.87" y="-92.2" font-family="Helvetica,sans-Serif" font-size="18.00">legal content,</text>
+<text text-anchor="middle" x="976.87" y="-70.6" font-family="Helvetica,sans-Serif" font-size="18.00">no way to be paid</text>
 </g>
 <!-- st&#45;&gt;cr -->
 <g id="edge3" class="edge">
 <title>st-&gt;cr</title>
-<path fill="none" stroke="#555555" stroke-width="1.5" d="M864.64,-97.6C871.59,-97.6 878.74,-97.6 885.83,-97.6"></path>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M864.47,-97.6C871.52,-97.6 878.82,-97.6 886.16,-97.6"></path>
 <polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="886.16,-101.1 896.16,-97.6 886.16,-94.1 886.16,-101.1"></polygon>
 </g>
 <!-- l1 -->
@@ -1854,9 +1862,10 @@ Nick Feamster · University of Chicago
 </div>
 </div>
 <ul>
+<li>A <strong>payment rail</strong> is the chain that moves money from a buyer to a creator: the card network (Visa, Mastercard), the processor, the store. <strong>Infrastructure</strong> is the chain that keeps a site up: registrar, host, content delivery network (CDN). A cutoff anywhere in either chain is a control.</li>
 <li>One decision at a payment network propagates to every store that uses it; each layer down the stack is harder to route around and less accountable</li>
 <li><strong>Cloudflare</strong> dropped <strong>Kiwi Farms</strong> (<strong>Sept 3, 2022</strong>); the <strong>Daily Stormer</strong> (2017) lost registrar, host, and CDN in sequence</li>
-<li>The counters: published policies, a second processor, hosting one’s own, and the question whether a card network or a DDoS-protection provider (distributed denial of service) should carry common-carrier duties</li>
+<li>The counters: published policies, a second processor or a different store, hosting one’s own, and the question whether a card network or a DDoS-protection provider (distributed denial of service) should carry common-carrier duties</li>
 </ul>
 <aside class="notes">
 <p>• These controls stack: one decision at a payment network propagates to every store that uses it.<br>• The dashed lines are where each counter attaches: policy at the processor, alternatives at the store, regulation at the network.<br>• Ask: should a card network be held to common-carrier duties? Should a DDoS-protection provider?<br>• Book: Ch. 4, payment-processor restrictions and domain/hosting censorship.</p>
@@ -1894,8 +1903,8 @@ Nick Feamster · University of Chicago
           display:block!important;
       }</style></aside>
 </section>
-<section id="case-payment-rails-curate-a-game-store" class="slide level2">
-<h2>Case: Payment Rails Curate a Game Store</h2>
+<section id="case-card-networks-curate-a-game-store" class="slide level2">
+<h2>Case: Card Networks Curate a Game Store</h2>
 <div class="columns">
 <div class="column" style="width:55%;">
 <ul>
@@ -1931,7 +1940,7 @@ Nick Feamster · University of Chicago
 <li><strong>Nobody owes a creator an advertiser.</strong> There is no right to monetization; the EU right is to an explanation</li>
 <li><strong>The evidence has no legal home</strong>: <strong>Divino Group v. Google</strong> was dismissed with prejudice (July 2023); YouTube is a private actor and the First Amendment does not apply</li>
 <li><strong>Not state action, so not reviewable</strong>: a card network or a CDN can terminate without reasons</li>
-<li><strong>Few rails</strong>: a handful of companies control each layer; when they align there is no alternative processor to switch to</li>
+<li><strong>Few rails</strong>: a handful of companies control each layer of payments and hosting; when they align there is no alternative processor to switch to</li>
 <li><strong>Hard to see</strong>: the unmade video leaves no trace; platforms publish removal counts, not demonetization counts</li>
 <li><strong>The counterfactual</strong>: where data is expensive, a ban on zero rating can mean no access at all</li>
 <li><strong>Jurisdiction</strong>: the price rules that exist are Indian and European; the US has none</li>
