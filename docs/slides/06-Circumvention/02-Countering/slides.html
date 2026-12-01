@@ -1,0 +1,2470 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script src="slides_files/libs/clipboard/clipboard.min.js"></script>
+<script src="slides_files/libs/quarto-html/tabby.min.js"></script>
+<script src="slides_files/libs/quarto-html/popper.min.js"></script>
+<script src="slides_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="slides_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="slides_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="slides_files/libs/quarto-html/quarto-syntax-highlighting-a06763021a52c43c40a351ac8b799b8f.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.9.36">
+
+  <meta name="author" content="Nick Feamster · University of Chicago">
+  <meta name="dcterms.date" content="2026-12-01">
+  <title>Taking Back Control: Countering Platform, Legal, and Economic Controls</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="slides_files/libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="slides_files/libs/revealjs/dist/reveal.css">
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="slides_files/libs/revealjs/dist/theme/quarto-13cd74cd735a1cba32450d6cb0d40e99.css">
+  <link href="slides_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="slides_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="slides_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="slides_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+  <style>
+    /* No ALL-CAPS anywhere */
+    .reveal h1, .reveal h2, .reveal h3, .reveal h4, .reveal h5, .reveal h6,
+    .reveal .title, .reveal .subtitle,
+    section.title-slide h1, section.title-slide .subtitle {
+      text-transform: none !important;
+      letter-spacing: normal !important;
+    }
+    /* Uniform title sizes (absolute px — unaffected by .smaller) */
+    .reveal h1, .reveal .smaller h1, .reveal section.smaller h1 { font-size: 46px !important; }
+    .reveal h2, .reveal .smaller h2, .reveal section.smaller h2 { font-size: 38px !important; }
+    .reveal h3, .reveal .smaller h3, .reveal section.smaller h3 { font-size: 30px !important; }
+    section.title-slide h1 { font-size: 50px !important; }
+    section.title-slide .subtitle { font-size: 32px !important; }
+    /* Body sizing */
+    .reveal { font-size: 32px; }
+    .reveal .smaller, .reveal section.smaller { font-size: 0.85em; }
+    .reveal .larger, .reveal section.larger { font-size: 1.15em; }
+    .reveal ul, .reveal ol, .reveal p, .reveal blockquote { font-size: 0.88em; }
+    .reveal li { line-height: 1.3; margin-bottom: 0.15em; }
+    .reveal table { font-size: 0.72em; }
+    .reveal pre, .reveal code { font-size: 0.72em; }
+    .reveal .cell-output-display svg, .reveal .cell-output-display img { width: 100% !important; height: auto !important; }
+    .reveal .capture img { border: 1px solid #999; box-shadow: 0 2px 6px rgba(0,0,0,.25); }
+    .reveal .capture p, .reveal .caption { font-size: 0.55em; color: #555; margin-top: 0.2em; }
+    .reveal section.divider-list ul { text-align: left; display: inline-block; }
+  </style>
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">Taking Back Control: Countering Platform, Legal, and Economic Controls</h1>
+  <p class="subtitle">Internet Censorship and Online Speech</p>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+Nick Feamster · University of Chicago 
+</div>
+</div>
+</div>
+
+  <p class="date">2026-12-01</p>
+</section>
+<section id="you-cannot-tunnel-around-a-recommender" class="slide level2 center larger">
+<h2>You Cannot Tunnel Around a Recommender</h2>
+<p>The circumvention lecture covered <strong>VPNs and Tor</strong>, aimed at the <strong>network</strong> controls of Ch. 2.</p>
+<p>The controls of <strong>Ch. 3 and Ch. 4</strong> act somewhere else:</p>
+<ul>
+<li>A <strong>downranked</strong> post</li>
+<li>A <a href="https://support.google.com/youtube/answer/2797370"><strong>Content ID</strong></a> claim, or a takedown notice nobody contests</li>
+<li>A <strong>zero-rated</strong> bundle, a <strong>demonetized</strong> channel, a <strong>cut-off</strong> payment processor</li>
+</ul>
+<p><strong>Discussion:</strong> which of these would a VPN fix?</p>
+<aside class="notes">
+<p>• Open with the question. Cold-call: pick one item and ask whether Tor helps.<br>• The point to draw out: these controls act on the platform, the law, or the price, not on the packet, so there is nothing to route around.<br>• Book: Ch. 6 is organized by kind of control; §6.3 (platform), §6.4 (legal), §6.5 (economic) are written from this lecture.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="four-kinds-of-control-four-kinds-of-counter" class="slide level2">
+<h2>Four Kinds of Control, Four Kinds of Counter</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Control</th>
+<th>What it blocks</th>
+<th>Who imposes it</th>
+<th>What the counter looks like</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Technical</strong> (Ch. 2): blocking, Domain Name System (DNS) and Border Gateway Protocol (BGP) manipulation, throttling</td>
+<td>Packets, lookups, routes</td>
+<td>States and Internet service providers (ISPs), in the network</td>
+<td><strong>Get around it</strong>: virtual private networks (VPNs), Tor; the previous lecture</td>
+</tr>
+<tr class="even">
+<td><strong>Platform</strong> (Ch. 3): removal, downranking, recommendation, hash matching</td>
+<td>A post’s reach inside the service</td>
+<td>The platform, sometimes under state pressure</td>
+<td><strong>See it and contest it</strong>: audit, data access, transparency, appeal, exit</td>
+</tr>
+<tr class="odd">
+<td><strong>Legal</strong> (Ch. 4): takedown notices, liability rules, anti-circumvention law, lawsuits</td>
+<td>Speech before it is posted, by making the host or speaker afraid</td>
+<td>Legislatures, courts, rights holders</td>
+<td><strong>Change the rules</strong>: visible demands, exceptions, contested takedowns, litigation, archives</td>
+</tr>
+<tr class="even">
+<td><strong>Economic</strong> (Ch. 4): zero rating, demonetization, payment and infrastructure cutoffs</td>
+<td>Nothing; it changes the price of reading or the revenue from speaking</td>
+<td>Carriers, advertisers, card networks, infrastructure providers</td>
+<td><strong>Regulate the price</strong>: price rules, notice and appeal, alternative rails, competition law</td>
+</tr>
+</tbody>
+</table>
+<aside class="notes">
+<p>• The chapter follows the book’s own structure: one way of taking back control per kind of control, one section per kind.<br>• Only the first row can be routed around; the other three act on the platform, the law, or the price.<br>• Book: Ch. 6, §6.2 through §6.5.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="who-can-act" class="slide level2">
+<h2>Who Can Act</h2>
+<div class="cell" data-fig-width="12.4" data-fig-height="4.6" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<svg width="1190" height="442" viewbox="0.00 0.00 888.00 325.60" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 321.6)">
+<title>who</title>
+<g id="clust1" class="cluster">
+<title>cluster_i</title>
+<path fill="transparent" stroke="#999999" d="M20,-8C20,-8 272,-8 272,-8 278,-8 284,-14 284,-20 284,-20 284,-290.2 284,-290.2 284,-296.2 278,-302.2 272,-302.2 272,-302.2 20,-302.2 20,-302.2 14,-302.2 8,-296.2 8,-290.2 8,-290.2 8,-20 8,-20 8,-14 14,-8 20,-8"></path>
+<text text-anchor="middle" x="146" y="-278.4" font-family="Helvetica,sans-Serif" font-size="22.00">Individual</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_c</title>
+<path fill="transparent" stroke="#999999" d="M304,-8C304,-8 560,-8 560,-8 566,-8 572,-14 572,-20 572,-20 572,-297.6 572,-297.6 572,-303.6 566,-309.6 560,-309.6 560,-309.6 304,-309.6 304,-309.6 298,-309.6 292,-303.6 292,-297.6 292,-297.6 292,-20 292,-20 292,-14 298,-8 304,-8"></path>
+<text text-anchor="middle" x="432" y="-285.8" font-family="Helvetica,sans-Serif" font-size="22.00">Collective</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_n</title>
+<path fill="transparent" stroke="#999999" d="M592,-8C592,-8 860,-8 860,-8 866,-8 872,-14 872,-20 872,-20 872,-297.6 872,-297.6 872,-303.6 866,-309.6 860,-309.6 860,-309.6 592,-309.6 592,-309.6 586,-309.6 580,-303.6 580,-297.6 580,-297.6 580,-20 580,-20 580,-14 586,-8 592,-8"></path>
+<text text-anchor="middle" x="726" y="-285.8" font-family="Helvetica,sans-Serif" font-size="22.00">Institution</text>
+</g>
+<!-- i1 -->
+<g id="node1" class="node">
+<title>i1</title>
+<path fill="#e8e8e8" stroke="#555555" stroke-width="1.3" d="M263.5,-259.8C263.5,-259.8 28.5,-259.8 28.5,-259.8 22.5,-259.8 16.5,-253.8 16.5,-247.8 16.5,-247.8 16.5,-235.8 16.5,-235.8 16.5,-229.8 22.5,-223.8 28.5,-223.8 28.5,-223.8 263.5,-223.8 263.5,-223.8 269.5,-223.8 275.5,-229.8 275.5,-235.8 275.5,-235.8 275.5,-247.8 275.5,-247.8 275.5,-253.8 269.5,-259.8 263.5,-259.8"></path>
+<text text-anchor="middle" x="146" y="-236.7" font-family="Helvetica,sans-Serif" font-size="17.00">Technical: run a VPN or Tor</text>
+</g>
+<!-- i2 -->
+<g id="node2" class="node">
+<title>i2</title>
+<path fill="#cfe3f5" stroke="#555555" stroke-width="1.3" d="M263.5,-193C263.5,-193 28.5,-193 28.5,-193 22.5,-193 16.5,-187 16.5,-181 16.5,-181 16.5,-169 16.5,-169 16.5,-163 22.5,-157 28.5,-157 28.5,-157 263.5,-157 263.5,-157 269.5,-157 275.5,-163 275.5,-169 275.5,-169 275.5,-181 275.5,-181 275.5,-187 269.5,-193 263.5,-193"></path>
+<text text-anchor="middle" x="146" y="-169.9" font-family="Helvetica,sans-Serif" font-size="17.00">Platform: appeal one decision</text>
+</g>
+<!-- i1&#45;&gt;i2 -->
+<!-- i3 -->
+<g id="node3" class="node">
+<title>i3</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.3" d="M263.5,-126.2C263.5,-126.2 28.5,-126.2 28.5,-126.2 22.5,-126.2 16.5,-120.2 16.5,-114.2 16.5,-114.2 16.5,-102.2 16.5,-102.2 16.5,-96.2 22.5,-90.2 28.5,-90.2 28.5,-90.2 263.5,-90.2 263.5,-90.2 269.5,-90.2 275.5,-96.2 275.5,-102.2 275.5,-102.2 275.5,-114.2 275.5,-114.2 275.5,-120.2 269.5,-126.2 263.5,-126.2"></path>
+<text text-anchor="middle" x="146" y="-103.1" font-family="Helvetica,sans-Serif" font-size="17.00">Legal: send a counter-notice</text>
+</g>
+<!-- i2&#45;&gt;i3 -->
+<!-- i4 -->
+<g id="node4" class="node">
+<title>i4</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.3" d="M263.5,-66.7C263.5,-66.7 28.5,-66.7 28.5,-66.7 22.5,-66.7 16.5,-60.7 16.5,-54.7 16.5,-54.7 16.5,-28.1 16.5,-28.1 16.5,-22.1 22.5,-16.1 28.5,-16.1 28.5,-16.1 263.5,-16.1 263.5,-16.1 269.5,-16.1 275.5,-22.1 275.5,-28.1 275.5,-28.1 275.5,-54.7 275.5,-54.7 275.5,-60.7 269.5,-66.7 263.5,-66.7"></path>
+<text text-anchor="middle" x="146" y="-46.5" font-family="Helvetica,sans-Serif" font-size="17.00">Economic: switch processor,</text>
+<text text-anchor="middle" x="146" y="-26.1" font-family="Helvetica,sans-Serif" font-size="17.00">diversify income</text>
+</g>
+<!-- i3&#45;&gt;i4 -->
+<!-- c1 -->
+<g id="node5" class="node">
+<title>c1</title>
+<path fill="#e8e8e8" stroke="#555555" stroke-width="1.3" d="M552.22,-267.1C552.22,-267.1 311.78,-267.1 311.78,-267.1 305.78,-267.1 299.78,-261.1 299.78,-255.1 299.78,-255.1 299.78,-228.5 299.78,-228.5 299.78,-222.5 305.78,-216.5 311.78,-216.5 311.78,-216.5 552.22,-216.5 552.22,-216.5 558.22,-216.5 564.22,-222.5 564.22,-228.5 564.22,-228.5 564.22,-255.1 564.22,-255.1 564.22,-261.1 558.22,-267.1 552.22,-267.1"></path>
+<text text-anchor="middle" x="432" y="-246.9" font-family="Helvetica,sans-Serif" font-size="17.00">Technical: volunteers run relays,</text>
+<text text-anchor="middle" x="432" y="-226.5" font-family="Helvetica,sans-Serif" font-size="17.00">bridges, Snowflake proxies</text>
+</g>
+<!-- c2 -->
+<g id="node6" class="node">
+<title>c2</title>
+<path fill="#cfe3f5" stroke="#555555" stroke-width="1.3" d="M549.5,-200.3C549.5,-200.3 314.5,-200.3 314.5,-200.3 308.5,-200.3 302.5,-194.3 302.5,-188.3 302.5,-188.3 302.5,-161.7 302.5,-161.7 302.5,-155.7 308.5,-149.7 314.5,-149.7 314.5,-149.7 549.5,-149.7 549.5,-149.7 555.5,-149.7 561.5,-155.7 561.5,-161.7 561.5,-161.7 561.5,-188.3 561.5,-188.3 561.5,-194.3 555.5,-200.3 549.5,-200.3"></path>
+<text text-anchor="middle" x="432" y="-180.1" font-family="Helvetica,sans-Serif" font-size="17.00">Platform: researchers audit</text>
+<text text-anchor="middle" x="432" y="-159.7" font-family="Helvetica,sans-Serif" font-size="17.00">from the outside</text>
+</g>
+<!-- c1&#45;&gt;c2 -->
+<!-- c3 -->
+<g id="node7" class="node">
+<title>c3</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.3" d="M549.5,-133.5C549.5,-133.5 314.5,-133.5 314.5,-133.5 308.5,-133.5 302.5,-127.5 302.5,-121.5 302.5,-121.5 302.5,-94.9 302.5,-94.9 302.5,-88.9 308.5,-82.9 314.5,-82.9 314.5,-82.9 549.5,-82.9 549.5,-82.9 555.5,-82.9 561.5,-88.9 561.5,-94.9 561.5,-94.9 561.5,-121.5 561.5,-121.5 561.5,-127.5 555.5,-133.5 549.5,-133.5"></path>
+<text text-anchor="middle" x="432" y="-113.3" font-family="Helvetica,sans-Serif" font-size="17.00">Legal: Lumen collects notices;</text>
+<text text-anchor="middle" x="432" y="-92.9" font-family="Helvetica,sans-Serif" font-size="17.00">EFF defends</text>
+</g>
+<!-- c2&#45;&gt;c3 -->
+<!-- c4 -->
+<g id="node8" class="node">
+<title>c4</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.3" d="M549.5,-66.7C549.5,-66.7 314.5,-66.7 314.5,-66.7 308.5,-66.7 302.5,-60.7 302.5,-54.7 302.5,-54.7 302.5,-28.1 302.5,-28.1 302.5,-22.1 308.5,-16.1 314.5,-16.1 314.5,-16.1 549.5,-16.1 549.5,-16.1 555.5,-16.1 561.5,-22.1 561.5,-28.1 561.5,-28.1 561.5,-54.7 561.5,-54.7 561.5,-60.7 555.5,-66.7 549.5,-66.7"></path>
+<text text-anchor="middle" x="432" y="-46.5" font-family="Helvetica,sans-Serif" font-size="17.00">Economic: creators test what</text>
+<text text-anchor="middle" x="432" y="-26.1" font-family="Helvetica,sans-Serif" font-size="17.00">triggers demonetization</text>
+</g>
+<!-- c3&#45;&gt;c4 -->
+<!-- n1 -->
+<g id="node9" class="node">
+<title>n1</title>
+<path fill="#e8e8e8" stroke="#555555" stroke-width="1.3" d="M843.5,-267.1C843.5,-267.1 608.5,-267.1 608.5,-267.1 602.5,-267.1 596.5,-261.1 596.5,-255.1 596.5,-255.1 596.5,-228.5 596.5,-228.5 596.5,-222.5 602.5,-216.5 608.5,-216.5 608.5,-216.5 843.5,-216.5 843.5,-216.5 849.5,-216.5 855.5,-222.5 855.5,-228.5 855.5,-228.5 855.5,-255.1 855.5,-255.1 855.5,-261.1 849.5,-267.1 843.5,-267.1"></path>
+<text text-anchor="middle" x="726" y="-246.9" font-family="Helvetica,sans-Serif" font-size="17.00">Technical: an ISP deploys</text>
+<text text-anchor="middle" x="726" y="-226.5" font-family="Helvetica,sans-Serif" font-size="17.00">decoy routing</text>
+</g>
+<!-- n2 -->
+<g id="node10" class="node">
+<title>n2</title>
+<path fill="#cfe3f5" stroke="#555555" stroke-width="1.3" d="M846.67,-200.3C846.67,-200.3 605.33,-200.3 605.33,-200.3 599.33,-200.3 593.33,-194.3 593.33,-188.3 593.33,-188.3 593.33,-161.7 593.33,-161.7 593.33,-155.7 599.33,-149.7 605.33,-149.7 605.33,-149.7 846.67,-149.7 846.67,-149.7 852.67,-149.7 858.67,-155.7 858.67,-161.7 858.67,-161.7 858.67,-188.3 858.67,-188.3 858.67,-194.3 852.67,-200.3 846.67,-200.3"></path>
+<text text-anchor="middle" x="726" y="-180.1" font-family="Helvetica,sans-Serif" font-size="17.00">Platform: regulator compels data</text>
+<text text-anchor="middle" x="726" y="-159.7" font-family="Helvetica,sans-Serif" font-size="17.00">access; platform oversight body</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<!-- n3 -->
+<g id="node11" class="node">
+<title>n3</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.3" d="M851.64,-133.5C851.64,-133.5 600.36,-133.5 600.36,-133.5 594.36,-133.5 588.36,-127.5 588.36,-121.5 588.36,-121.5 588.36,-94.9 588.36,-94.9 588.36,-88.9 594.36,-82.9 600.36,-82.9 600.36,-82.9 851.64,-82.9 851.64,-82.9 857.64,-82.9 863.64,-88.9 863.64,-94.9 863.64,-94.9 863.64,-121.5 863.64,-121.5 863.64,-127.5 857.64,-133.5 851.64,-133.5"></path>
+<text text-anchor="middle" x="726" y="-113.3" font-family="Helvetica,sans-Serif" font-size="17.00">Legal: a court rules; the Copyright</text>
+<text text-anchor="middle" x="726" y="-92.9" font-family="Helvetica,sans-Serif" font-size="17.00">Office grants an exemption</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<!-- n4 -->
+<g id="node12" class="node">
+<title>n4</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.3" d="M843.5,-66.7C843.5,-66.7 608.5,-66.7 608.5,-66.7 602.5,-66.7 596.5,-60.7 596.5,-54.7 596.5,-54.7 596.5,-28.1 596.5,-28.1 596.5,-22.1 602.5,-16.1 608.5,-16.1 608.5,-16.1 843.5,-16.1 843.5,-16.1 849.5,-16.1 855.5,-22.1 855.5,-28.1 855.5,-28.1 855.5,-54.7 855.5,-54.7 855.5,-60.7 849.5,-66.7 843.5,-66.7"></path>
+<text text-anchor="middle" x="726" y="-46.5" font-family="Helvetica,sans-Serif" font-size="17.00">Economic: a regulator bans</text>
+<text text-anchor="middle" x="726" y="-26.1" font-family="Helvetica,sans-Serif" font-size="17.00">differential pricing</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+</g>
+</svg>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>Three kinds of actor recur in every section: the <strong>individual</strong> affected, a <strong>collective</strong> (users, creators, researchers, a community, a civil-society group such as the Electronic Frontier Foundation (EFF)), and an <strong>institution</strong> (a court, a regulator, a platform’s own oversight body).</p>
+<aside class="notes">
+<p>• Each column is an actor, each row a kind of control. Every later section walks the same three actors.<br>• Ask: which cell is cheapest to use, and which one does the most? The individual cells are cheap and weak; the institutional cells are slow and strong.<br>• Book: Ch. 6 intro.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="getting-around-technical-controls-where-we-got-to" class="title-slide slide level1 divider-list center">
+<h1>Getting Around Technical Controls: Where We Got To</h1>
+<ul>
+<li><strong>Covered</strong>: VPNs and proxies (hide the destination); Tor (hide who is talking)</li>
+<li><strong>In the book only (§6.2)</strong>: encrypted DNS hides the lookup, not the destination; decoy routing needs ISP cooperation and has not been deployed at scale</li>
+<li><strong>The bridge</strong>: these tools defeat the <strong>network</strong>. They do nothing to the platform, the court, or the price.</li>
+</ul>
+<aside class="notes">
+<p>• One slide. Name what the circumvention lecture reached and point to the book for the rest.<br>• The bridge sentence is the thesis of the rest of the deck: the remaining controls have to be seen, contested, or changed.<br>• Book: §6.2.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+
+<section>
+<section id="countering-platform-controls" class="title-slide slide level1 center">
+<h1>Countering Platform Controls</h1>
+<p>See it, open it, report it, appeal it, leave (§6.3).</p>
+</section>
+<section id="platform-controls-what-they-look-like" class="slide level2">
+<h2>Platform Controls: What They Look Like</h2>
+<div class="cell" data-fig-width="12.4" data-fig-height="3.6" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<svg width="1190" height="346" viewbox="0.00 0.00 990.00 262.20" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 258.2)">
+<title>pc</title>
+<g id="clust1" class="cluster">
+<title>cluster_p</title>
+<path fill="transparent" stroke="#999999" d="M20,-81.2C20,-81.2 962,-81.2 962,-81.2 968,-81.2 974,-87.2 974,-93.2 974,-93.2 974,-179.2 974,-179.2 974,-185.2 968,-191.2 962,-191.2 962,-191.2 20,-191.2 20,-191.2 14,-191.2 8,-185.2 8,-179.2 8,-179.2 8,-93.2 8,-93.2 8,-87.2 14,-81.2 20,-81.2"></path>
+<text text-anchor="middle" x="491" y="-169.2" font-family="Helvetica,sans-Serif" font-size="20.00">Inside the platform</text>
+</g>
+<!-- s -->
+<g id="node1" class="node">
+<title>s</title>
+<path fill="#e8e8e8" stroke="#555555" stroke-width="1.4" d="M451.85,-254.2C451.85,-254.2 322.15,-254.2 322.15,-254.2 316.15,-254.2 310.15,-248.2 310.15,-242.2 310.15,-242.2 310.15,-228.2 310.15,-228.2 310.15,-222.2 316.15,-216.2 322.15,-216.2 322.15,-216.2 451.85,-216.2 451.85,-216.2 457.85,-216.2 463.85,-222.2 463.85,-228.2 463.85,-228.2 463.85,-242.2 463.85,-242.2 463.85,-248.2 457.85,-254.2 451.85,-254.2"></path>
+<text text-anchor="middle" x="387" y="-229.2" font-family="Helvetica,sans-Serif" font-size="20.00">Speaker posts</text>
+</g>
+<!-- r -->
+<g id="node2" class="node">
+<title>r</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M176.22,-151.2C176.22,-151.2 27.78,-151.2 27.78,-151.2 21.78,-151.2 15.78,-145.2 15.78,-139.2 15.78,-139.2 15.78,-101.2 15.78,-101.2 15.78,-95.2 21.78,-89.2 27.78,-89.2 27.78,-89.2 176.22,-89.2 176.22,-89.2 182.22,-89.2 188.22,-95.2 188.22,-101.2 188.22,-101.2 188.22,-139.2 188.22,-139.2 188.22,-145.2 182.22,-151.2 176.22,-151.2"></path>
+<text text-anchor="middle" x="102" y="-126.2" font-family="Helvetica,sans-Serif" font-size="20.00">Removal</text>
+<text text-anchor="middle" x="102" y="-102.2" font-family="Helvetica,sans-Serif" font-size="20.00">(policy or notice)</text>
+</g>
+<!-- s&#45;&gt;r -->
+<g id="edge1" class="edge">
+<title>s-&gt;r</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M309.74,-223.71C274.86,-217.19 233.77,-206.94 199,-191.2 179.99,-182.6 160.96,-169.96 144.85,-157.79"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="146.76,-154.84 136.71,-151.49 142.47,-160.37 146.76,-154.84"></polygon>
+</g>
+<!-- d -->
+<g id="node3" class="node">
+<title>d</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M411.9,-151.2C411.9,-151.2 222.1,-151.2 222.1,-151.2 216.1,-151.2 210.1,-145.2 210.1,-139.2 210.1,-139.2 210.1,-101.2 210.1,-101.2 210.1,-95.2 216.1,-89.2 222.1,-89.2 222.1,-89.2 411.9,-89.2 411.9,-89.2 417.9,-89.2 423.9,-95.2 423.9,-101.2 423.9,-101.2 423.9,-139.2 423.9,-139.2 423.9,-145.2 417.9,-151.2 411.9,-151.2"></path>
+<text text-anchor="middle" x="317" y="-126.2" font-family="Helvetica,sans-Serif" font-size="20.00">Downranking</text>
+<text text-anchor="middle" x="317" y="-102.2" font-family="Helvetica,sans-Serif" font-size="20.00">(no notice to anyone)</text>
+</g>
+<!-- s&#45;&gt;d -->
+<g id="edge2" class="edge">
+<title>s-&gt;d</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M375.75,-216.04C366.37,-200.9 352.67,-178.78 340.86,-159.72"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="343.83,-157.87 335.59,-151.21 337.88,-161.56 343.83,-157.87"></polygon>
+</g>
+<!-- h -->
+<g id="node4" class="node">
+<title>h</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M686.24,-151.2C686.24,-151.2 457.76,-151.2 457.76,-151.2 451.76,-151.2 445.76,-145.2 445.76,-139.2 445.76,-139.2 445.76,-101.2 445.76,-101.2 445.76,-95.2 451.76,-89.2 457.76,-89.2 457.76,-89.2 686.24,-89.2 686.24,-89.2 692.24,-89.2 698.24,-95.2 698.24,-101.2 698.24,-101.2 698.24,-139.2 698.24,-139.2 698.24,-145.2 692.24,-151.2 686.24,-151.2"></path>
+<text text-anchor="middle" x="572" y="-126.2" font-family="Helvetica,sans-Serif" font-size="20.00">Hash match</text>
+<text text-anchor="middle" x="572" y="-102.2" font-family="Helvetica,sans-Serif" font-size="20.00">(shared across platforms)</text>
+</g>
+<!-- s&#45;&gt;h -->
+<g id="edge3" class="edge">
+<title>s-&gt;h</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M416.72,-216.04C442.86,-200.08 481.67,-176.37 513.95,-156.66"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="516.15,-159.41 522.86,-151.21 512.51,-153.44 516.15,-159.41"></polygon>
+</g>
+<!-- k -->
+<g id="node5" class="node">
+<title>k</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.4" d="M954.11,-151.2C954.11,-151.2 731.89,-151.2 731.89,-151.2 725.89,-151.2 719.89,-145.2 719.89,-139.2 719.89,-139.2 719.89,-101.2 719.89,-101.2 719.89,-95.2 725.89,-89.2 731.89,-89.2 731.89,-89.2 954.11,-89.2 954.11,-89.2 960.11,-89.2 966.11,-95.2 966.11,-101.2 966.11,-101.2 966.11,-139.2 966.11,-139.2 966.11,-145.2 960.11,-151.2 954.11,-151.2"></path>
+<text text-anchor="middle" x="843" y="-126.2" font-family="Helvetica,sans-Serif" font-size="20.00">Recommendation</text>
+<text text-anchor="middle" x="843" y="-102.2" font-family="Helvetica,sans-Serif" font-size="20.00">(decides who sees what)</text>
+</g>
+<!-- s&#45;&gt;k -->
+<g id="edge4" class="edge">
+<title>s-&gt;k</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M464.1,-231.42C530.38,-227.28 627.82,-216.94 709,-191.2 735.62,-182.76 763.25,-169.25 786.46,-156.33"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="788.48,-159.21 795.46,-151.24 785.03,-153.12 788.48,-159.21"></polygon>
+</g>
+<!-- a -->
+<g id="node6" class="node">
+<title>a</title>
+<path fill="#e8e8e8" stroke="#555555" stroke-width="1.4" d="M486.9,-38C486.9,-38 401.1,-38 401.1,-38 395.1,-38 389.1,-32 389.1,-26 389.1,-26 389.1,-12 389.1,-12 389.1,-6 395.1,0 401.1,0 401.1,0 486.9,0 486.9,0 492.9,0 498.9,-6 498.9,-12 498.9,-12 498.9,-26 498.9,-26 498.9,-32 492.9,-38 486.9,-38"></path>
+<text text-anchor="middle" x="444" y="-13" font-family="Helvetica,sans-Serif" font-size="20.00">Audience</text>
+</g>
+<!-- r&#45;&gt;a -->
+<g id="edge5" class="edge">
+<title>r-&gt;a</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,2" d="M175.79,-89.16C183.58,-86.33 191.42,-83.62 199,-81.2 259.17,-61.99 329.21,-45.02 378.96,-33.85"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="379.94,-37.21 388.94,-31.62 378.42,-30.38 379.94,-37.21"></polygon>
+<text text-anchor="middle" x="318.25" y="-58.8" font-family="Helvetica,sans-Serif" font-size="16.00">nothing</text>
+</g>
+<!-- d&#45;&gt;a -->
+<g id="edge6" class="edge">
+<title>d-&gt;a</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M355.45,-89.17C373.77,-74.86 395.4,-57.96 412.7,-44.45"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="415.08,-47.03 420.81,-38.11 410.77,-41.51 415.08,-47.03"></polygon>
+<text text-anchor="middle" x="418.56" y="-58.8" font-family="Helvetica,sans-Serif" font-size="16.00">fewer</text>
+</g>
+<!-- h&#45;&gt;a -->
+<g id="edge7" class="edge">
+<title>h-&gt;a</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,2" d="M533.25,-89.17C514.78,-74.86 492.98,-57.96 475.55,-44.45"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="477.42,-41.47 467.37,-38.11 473.13,-47.01 477.42,-41.47"></polygon>
+<text text-anchor="middle" x="583.04" y="-58.8" font-family="Helvetica,sans-Serif" font-size="16.00">nothing, everywhere</text>
+</g>
+<!-- k&#45;&gt;a -->
+<g id="edge8" class="edge">
+<title>k-&gt;a</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M768.74,-89.2C735.86,-76.84 696.44,-63.27 660,-54 609.93,-41.26 552.06,-32.46 508.82,-27"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="509.07,-23.51 498.72,-25.76 508.21,-30.46 509.07,-23.51"></polygon>
+<text text-anchor="middle" x="740.56" y="-58.8" font-family="Helvetica,sans-Serif" font-size="16.00">some</text>
+</g>
+</g>
+</svg>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>The content sits <strong>on the platform</strong>, and the platform decides <strong>who sees it</strong>. There is no network path to route around; the control is between the speaker and the audience.</p>
+<aside class="notes">
+<p>• Recap of Ch. 3 in one picture: four actions the platform takes, each with a different visibility to the speaker and the audience.<br>• Removal and hash matching leave nothing to see; downranking leaves a smaller audience and no notice; recommendation is a control even when nothing is removed.<br>• Book: Ch. 3; §6.3 opens with this recap.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="who-can-act-against-platform-controls" class="slide level2">
+<h2>Who Can Act Against Platform Controls</h2>
+<div class="columns">
+<div class="column" style="width:33%;">
+<p><strong>The individual</strong></p>
+<ul>
+<li>Internal appeal of one decision</li>
+<li>Out-of-court dispute body</li>
+<li>Leave for another service</li>
+</ul>
+</div><div class="column" style="width:33%;">
+<p><strong>The collective</strong></p>
+<ul>
+<li>Researchers audit from the outside</li>
+<li>Civil society sets reporting standards (the Santa Clara Principles)</li>
+<li>Users migrate together; creators and users donate data</li>
+</ul>
+</div><div class="column" style="width:33%;">
+<p><strong>The institution</strong></p>
+<ul>
+<li>A regulator compels data access and fines (the EU Digital Services Act (DSA))</li>
+<li>A certified dispute body (Appeals Centre Europe)</li>
+<li>The platform’s own body (Meta’s Oversight Board)</li>
+<li>A court, which can also protect the platform’s discretion</li>
+</ul>
+</div></div>
+<p><strong>For each lever, ask:</strong> who pulls it, who pays for it, and <strong>who does it leave out?</strong></p>
+<aside class="notes">
+<p>• The three actors from the opening diagram, now specific to the platform.<br>• The question at the bottom carries over from the circumvention lecture: who pays for circumvention becomes who pays for the counter.<br>• Book: §6.3, “who can act.”</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lever-audit-from-the-outside" class="slide level2">
+<h2>Lever: Audit From the Outside</h2>
+<ul>
+<li><strong>Audit studies</strong> feed a black box known inputs and watch: the <strong>political-ad audit</strong> (same policy, <strong>opposite errors</strong> at Facebook and Google)</li>
+<li><strong>Personalization audits</strong>: <strong>Bobble</strong> showed what search personalization filtered out; <strong>sock-puppet</strong> studies of the YouTube recommendation path</li>
+<li>Same idea as the Open Observatory of Network Interference (<a href="https://ooni.org/"><strong>OONI</strong></a>) for networks (Ch. 5), pointed at a platform</li>
+</ul>
+<p><strong>What the lever depends on:</strong></p>
+<ul>
+<li>Platforms control the instruments: <strong>CrowdTangle</strong> shut down <strong>Aug 14, 2024</strong>; <strong>X</strong> ended free application programming interface (<strong>API</strong>) access in <strong>2023</strong></li>
+<li>Terms of service can make the audit itself a legal risk (<strong>Sandvig v. Barr</strong>, in the legal section)</li>
+</ul>
+<aside class="notes">
+<p>• Draw on the audit slides from the platform and personalization lectures; ask a student to recall the national-parks ad example.<br>• Dependency to stress: an outside audit needs data the platform can withdraw. Losing CrowdTangle and the X API ended whole research programs.<br>• Book: Ch. 3 (audits), Ch. 5 §5.3–5.4.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lever-make-the-platform-open-the-box" class="slide level2">
+<h2>Lever: Make the Platform Open the Box</h2>
+<div class="cell" data-fig-width="12.4" data-fig-height="2" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<svg width="1190" height="192" viewbox="0.00 0.00 1130.51 88.40" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 84.4)">
+<title>a40</title>
+<!-- r -->
+<g id="node1" class="node">
+<title>r</title>
+<path fill="#e8e8e8" stroke="#555555" stroke-width="1.4" d="M110.32,-68.8C110.32,-68.8 11.89,-68.8 11.89,-68.8 5.89,-68.8 -0.11,-62.8 -0.11,-56.8 -0.11,-56.8 -0.11,-23.6 -0.11,-23.6 -0.11,-17.6 5.89,-11.6 11.89,-11.6 11.89,-11.6 110.32,-11.6 110.32,-11.6 116.32,-11.6 122.32,-17.6 122.32,-23.6 122.32,-23.6 122.32,-56.8 122.32,-56.8 122.32,-62.8 116.32,-68.8 110.32,-68.8"></path>
+<text text-anchor="middle" x="61.1" y="-45.9" font-family="Helvetica,sans-Serif" font-size="19.00">Researcher</text>
+<text text-anchor="middle" x="61.1" y="-23.1" font-family="Helvetica,sans-Serif" font-size="19.00">applies</text>
+</g>
+<!-- c -->
+<g id="node2" class="node">
+<title>c</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.4" d="M418.42,-80.6C418.42,-80.6 170.14,-80.6 170.14,-80.6 164.14,-80.6 158.14,-74.6 158.14,-68.6 158.14,-68.6 158.14,-11.8 158.14,-11.8 158.14,-5.8 164.14,0.2 170.14,0.2 170.14,0.2 418.42,0.2 418.42,0.2 424.42,0.2 430.42,-5.8 430.42,-11.8 430.42,-11.8 430.42,-68.6 430.42,-68.6 430.42,-74.6 424.42,-80.6 418.42,-80.6"></path>
+<text text-anchor="middle" x="294.28" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">National regulator</text>
+<text text-anchor="middle" x="294.28" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">(Digital Services Coordinator)</text>
+<text text-anchor="middle" x="294.28" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">vets the researcher</text>
+</g>
+<!-- r&#45;&gt;c -->
+<g id="edge1" class="edge">
+<title>r-&gt;c</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M122.24,-40.2C130.41,-40.2 139.05,-40.2 147.95,-40.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="148.1,-43.7 158.1,-40.2 148.1,-36.7 148.1,-43.7"></polygon>
+</g>
+<!-- p -->
+<g id="node3" class="node">
+<title>p</title>
+<path fill="#cfe3f5" stroke="#555555" stroke-width="1.4" d="M684.22,-68.8C684.22,-68.8 478.4,-68.8 478.4,-68.8 472.4,-68.8 466.4,-62.8 466.4,-56.8 466.4,-56.8 466.4,-23.6 466.4,-23.6 466.4,-17.6 472.4,-11.6 478.4,-11.6 478.4,-11.6 684.22,-11.6 684.22,-11.6 690.22,-11.6 696.22,-17.6 696.22,-23.6 696.22,-23.6 696.22,-56.8 696.22,-56.8 696.22,-62.8 690.22,-68.8 684.22,-68.8"></path>
+<text text-anchor="middle" x="581.31" y="-45.9" font-family="Helvetica,sans-Serif" font-size="19.00">DSA Data Access Portal</text>
+<text text-anchor="middle" x="581.31" y="-23.1" font-family="Helvetica,sans-Serif" font-size="19.00">request to the platform</text>
+</g>
+<!-- c&#45;&gt;p -->
+<g id="edge2" class="edge">
+<title>c-&gt;p</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M430.7,-40.2C439.17,-40.2 447.68,-40.2 456.11,-40.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="456.33,-43.7 466.33,-40.2 456.33,-36.7 456.33,-43.7"></polygon>
+</g>
+<!-- v -->
+<g id="node4" class="node">
+<title>v</title>
+<path fill="#cfe3f5" stroke="#555555" stroke-width="1.4" d="M941.55,-68.8C941.55,-68.8 744.5,-68.8 744.5,-68.8 738.5,-68.8 732.5,-62.8 732.5,-56.8 732.5,-56.8 732.5,-23.6 732.5,-23.6 732.5,-17.6 738.5,-11.6 744.5,-11.6 744.5,-11.6 941.55,-11.6 941.55,-11.6 947.55,-11.6 953.55,-17.6 953.55,-23.6 953.55,-23.6 953.55,-56.8 953.55,-56.8 953.55,-62.8 947.55,-68.8 941.55,-68.8"></path>
+<text text-anchor="middle" x="843.02" y="-45.9" font-family="Helvetica,sans-Serif" font-size="19.00">Platform must</text>
+<text text-anchor="middle" x="843.02" y="-23.1" font-family="Helvetica,sans-Serif" font-size="19.00">provide non-public data</text>
+</g>
+<!-- p&#45;&gt;v -->
+<g id="edge3" class="edge">
+<title>p-&gt;v</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M696.22,-40.2C704.84,-40.2 713.56,-40.2 722.21,-40.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="722.34,-43.7 732.34,-40.2 722.34,-36.7 722.34,-43.7"></polygon>
+</g>
+<!-- o -->
+<g id="node5" class="node">
+<title>o</title>
+<path fill="#d9efd3" stroke="#555555" stroke-width="1.4" d="M1110.37,-68.8C1110.37,-68.8 1001.92,-68.8 1001.92,-68.8 995.92,-68.8 989.92,-62.8 989.92,-56.8 989.92,-56.8 989.92,-23.6 989.92,-23.6 989.92,-17.6 995.92,-11.6 1001.92,-11.6 1001.92,-11.6 1110.37,-11.6 1110.37,-11.6 1116.37,-11.6 1122.37,-17.6 1122.37,-23.6 1122.37,-23.6 1122.37,-56.8 1122.37,-56.8 1122.37,-62.8 1116.37,-68.8 1110.37,-68.8"></path>
+<text text-anchor="middle" x="1056.15" y="-45.9" font-family="Helvetica,sans-Serif" font-size="19.00">Study of</text>
+<text text-anchor="middle" x="1056.15" y="-23.1" font-family="Helvetica,sans-Serif" font-size="19.00">systemic risk</text>
+</g>
+<!-- v&#45;&gt;o -->
+<g id="edge4" class="edge">
+<title>v-&gt;o</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M953.6,-40.2C962.38,-40.2 971.13,-40.2 979.59,-40.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="979.76,-43.7 989.76,-40.2 979.76,-36.7 979.76,-43.7"></polygon>
+</g>
+</g>
+</svg>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<div class="columns">
+<div class="column" style="width:55%;">
+<p><a href="https://eur-lex.europa.eu/eli/reg/2022/2065/oj"><strong>DSA Article 40</strong></a>: vetted researchers can request <strong>non-public</strong> platform data through national regulators.</p>
+<ul>
+<li>Delegated act on data access in force <strong>Oct 29, 2025</strong></li>
+<li><strong>Oct 24, 2025</strong>: Commission <a href="https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktok-and-meta-breach-their-transparency-obligations-under-digital"><strong>preliminarily found TikTok and Meta in breach</strong></a> of researcher-access duties</li>
+<li><strong>May 19, 2026</strong>: Commission <a href="https://digital-strategy.ec.europa.eu/en/news/commission-holds-roundtable-data-access-vetted-researchers">roundtable</a> to launch the <strong>first</strong> vetted requests; regulators had <strong>49 applications</strong> in hand</li>
+</ul>
+</div><div class="column" style="width:45%;">
+<p><a href="https://digital-strategy.ec.europa.eu/en/news/commission-holds-roundtable-data-access-vetted-researchers"><img data-src="images/captures/dsa-roundtable.png" style="width:100.0%"></a></p>
+<div class="caption">
+<p>The Commission’s May 20, 2026 notice on the first vetted-researcher requests (click to open).</p>
+</div>
+</div></div>
+<aside class="notes">
+<p>• The policy answer to “the platform controls the instruments”: make access a legal duty.<br>• Status as of Nov 2026: requests are being processed; no public record found of the first data actually delivered. Say “the first requests are in the pipeline,” not “researchers now have the data.”<br>• Ask: would a US researcher studying a US election benefit? (Only for EU-relevant systemic risks.)<br>• Book: Ch. 5 (DSA), Ch. 3 personalization.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lever-make-the-platform-report" class="slide level2">
+<h2>Lever: Make the Platform Report</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><strong>Voluntary</strong></p>
+<ul>
+<li><a href="https://santaclaraprinciples.org/"><strong>Santa Clara Principles</strong></a> (2018; <strong>2.0</strong> Dec 8, 2021): <strong>Numbers, Notice, Appeal</strong></li>
+<li>2.0 adds: report <strong>reinstatements</strong>, <strong>government</strong> involvement, use of <strong>automation</strong></li>
+<li>Transparency reports are self-reported, self-defined, and they stop when the platform stops (X: last full report <strong>2017</strong>)</li>
+</ul>
+</div><div class="column" style="width:50%;">
+<p><strong>Mandated</strong></p>
+<ul>
+<li><strong>DSA statements of reasons</strong> for every moderation action, in a public <a href="https://transparency.dsa.ec.europa.eu/"><strong>Transparency Database</strong></a></li>
+<li><strong>9+ billion</strong> decisions in <strong>H1 2025</strong>; about <strong>99%</strong> on platforms’ <strong>own terms</strong></li>
+<li>Art. 17 reasons cover <strong>demotion</strong> and <strong>payment restrictions</strong>, not just removal</li>
+</ul>
+</div></div>
+<p><strong>Discussion:</strong> does a count of 9 billion decisions make anyone more accountable?</p>
+<aside class="notes">
+<p>• Voluntary vs mandated is the contrast. Santa Clara is civil society’s standard; the DSA borrowed its vocabulary and made it law.<br>• Correction to an earlier slide: the legal deck lists demonetization and downranking as “still missing” from the DSA. On paper, Art. 17(1)(a)–(b) requires a statement of reasons for demotion and for “suspension, termination or other restriction of monetary payments.” What is still open is whether platforms actually file them for those cases and whether anyone can check.<br>• Book: Ch. 5 §5.3 (transparency reports, DSA database).</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lever-appeal-the-decision" class="slide level2">
+<h2>Lever: Appeal the Decision</h2>
+<div class="cell" data-fig-width="12.4" data-fig-height="2.4" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<svg width="1190" height="230" viewbox="0.00 0.00 1139.21 186.40" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 182.4)">
+<title>appeal</title>
+<!-- m -->
+<g id="node1" class="node">
+<title>m</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M263.5,-117.8C263.5,-117.8 11.83,-117.8 11.83,-117.8 5.83,-117.8 -0.17,-111.8 -0.17,-105.8 -0.17,-105.8 -0.17,-72.6 -0.17,-72.6 -0.17,-66.6 5.83,-60.6 11.83,-60.6 11.83,-60.6 263.5,-60.6 263.5,-60.6 269.5,-60.6 275.5,-66.6 275.5,-72.6 275.5,-72.6 275.5,-105.8 275.5,-105.8 275.5,-111.8 269.5,-117.8 263.5,-117.8"></path>
+<text text-anchor="middle" x="137.67" y="-94.9" font-family="Helvetica,sans-Serif" font-size="19.00">1. Platform acts and sends a</text>
+<text text-anchor="middle" x="137.67" y="-72.1" font-family="Helvetica,sans-Serif" font-size="19.00">statement of reasons (Art. 17)</text>
+</g>
+<!-- i -->
+<g id="node2" class="node">
+<title>i</title>
+<path fill="#cfe3f5" stroke="#555555" stroke-width="1.4" d="M573.76,-117.8C573.76,-117.8 323.19,-117.8 323.19,-117.8 317.19,-117.8 311.19,-111.8 311.19,-105.8 311.19,-105.8 311.19,-72.6 311.19,-72.6 311.19,-66.6 317.19,-60.6 323.19,-60.6 323.19,-60.6 573.76,-60.6 573.76,-60.6 579.76,-60.6 585.76,-66.6 585.76,-72.6 585.76,-72.6 585.76,-105.8 585.76,-105.8 585.76,-111.8 579.76,-117.8 573.76,-117.8"></path>
+<text text-anchor="middle" x="448.47" y="-94.9" font-family="Helvetica,sans-Serif" font-size="19.00">2. Internal appeal (Art. 20)</text>
+<text text-anchor="middle" x="448.47" y="-72.1" font-family="Helvetica,sans-Serif" font-size="19.00">free, human review, 6 months</text>
+</g>
+<!-- m&#45;&gt;i -->
+<g id="edge1" class="edge">
+<title>m-&gt;i</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M275.46,-89.2C283.84,-89.2 292.28,-89.2 300.69,-89.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="300.93,-92.7 310.93,-89.2 300.93,-85.7 300.93,-92.7"></polygon>
+</g>
+<!-- o -->
+<g id="node3" class="node">
+<title>o</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.4" d="M887.27,-178.6C887.27,-178.6 633.4,-178.6 633.4,-178.6 627.4,-178.6 621.4,-172.6 621.4,-166.6 621.4,-166.6 621.4,-109.8 621.4,-109.8 621.4,-103.8 627.4,-97.8 633.4,-97.8 633.4,-97.8 887.27,-97.8 887.27,-97.8 893.27,-97.8 899.27,-103.8 899.27,-109.8 899.27,-109.8 899.27,-166.6 899.27,-166.6 899.27,-172.6 893.27,-178.6 887.27,-178.6"></path>
+<text text-anchor="middle" x="760.34" y="-155.3" font-family="Helvetica,sans-Serif" font-size="19.00">3a. Out-of-court body (Art. 21)</text>
+<text text-anchor="middle" x="760.34" y="-132.5" font-family="Helvetica,sans-Serif" font-size="19.00">e.g. Appeals Centre Europe</text>
+<text text-anchor="middle" x="760.34" y="-109.7" font-family="Helvetica,sans-Serif" font-size="19.00">free to the user; 90 days</text>
+</g>
+<!-- i&#45;&gt;o -->
+<g id="edge2" class="edge">
+<title>i-&gt;o</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M585.84,-110.76C594.35,-112.11 602.95,-113.47 611.52,-114.82"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="611.13,-118.31 621.55,-116.41 612.22,-111.39 611.13,-118.31"></polygon>
+</g>
+<!-- b -->
+<g id="node4" class="node">
+<title>b</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.4" d="M874.96,-80.6C874.96,-80.6 645.71,-80.6 645.71,-80.6 639.71,-80.6 633.71,-74.6 633.71,-68.6 633.71,-68.6 633.71,-11.8 633.71,-11.8 633.71,-5.8 639.71,0.2 645.71,0.2 645.71,0.2 874.96,0.2 874.96,0.2 880.96,0.2 886.96,-5.8 886.96,-11.8 886.96,-11.8 886.96,-68.6 886.96,-68.6 886.96,-74.6 880.96,-80.6 874.96,-80.6"></path>
+<text text-anchor="middle" x="760.34" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">3b. Meta's Oversight Board</text>
+<text text-anchor="middle" x="760.34" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">selects a few cases;</text>
+<text text-anchor="middle" x="760.34" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">binding on Meta</text>
+</g>
+<!-- i&#45;&gt;b -->
+<g id="edge4" class="edge">
+<title>i-&gt;b</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M585.84,-67.64C598.39,-65.65 611.11,-63.64 623.66,-61.66"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="624.35,-65.09 633.68,-60.07 623.26,-58.18 624.35,-65.09"></polygon>
+</g>
+<!-- r -->
+<g id="node5" class="node">
+<title>r</title>
+<path fill="#d9efd3" stroke="#555555" stroke-width="1.4" d="M1119.28,-178.6C1119.28,-178.6 946.98,-178.6 946.98,-178.6 940.98,-178.6 934.98,-172.6 934.98,-166.6 934.98,-166.6 934.98,-109.8 934.98,-109.8 934.98,-103.8 940.98,-97.8 946.98,-97.8 946.98,-97.8 1119.28,-97.8 1119.28,-97.8 1125.28,-97.8 1131.28,-103.8 1131.28,-109.8 1131.28,-109.8 1131.28,-166.6 1131.28,-166.6 1131.28,-172.6 1125.28,-178.6 1119.28,-178.6"></path>
+<text text-anchor="middle" x="1033.13" y="-155.3" font-family="Helvetica,sans-Serif" font-size="19.00">Platform decides</text>
+<text text-anchor="middle" x="1033.13" y="-132.5" font-family="Helvetica,sans-Serif" font-size="19.00">whether to follow</text>
+<text text-anchor="middle" x="1033.13" y="-109.7" font-family="Helvetica,sans-Serif" font-size="19.00">(Art. 21: not binding)</text>
+</g>
+<!-- o&#45;&gt;r -->
+<g id="edge3" class="edge">
+<title>o-&gt;r</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M899.11,-138.2C907.66,-138.2 916.19,-138.2 924.58,-138.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="924.72,-141.7 934.72,-138.2 924.72,-134.7 924.72,-141.7"></polygon>
+</g>
+</g>
+</svg>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<ul>
+<li><strong>How it works</strong>: the notice says what was removed, which rule, and how to appeal; the user clicks appeal in the app; a person reviews it; if the platform upholds its decision, an EU user can take the same case to a <a href="https://www.appealscentre.eu/">certified outside body</a>, which reviews it against the platform’s own rules</li>
+<li>The outside body’s decision is <strong>not binding</strong>; the platform must engage in good faith and say what it did. Meta’s <a href="https://www.oversightboard.com/"><strong>Oversight Board</strong></a> is the exception: its case decisions <strong>are binding on Meta</strong>, but it hears only a handful a year</li>
+<li>Appeal runs in both directions: a body can also order <strong>removal</strong> of content the platform left up. What appeal cannot reach: <strong>ranking</strong> and demotion, because there is no notice to appeal</li>
+</ul>
+<aside class="notes">
+<p>• Walk the picture left to right as a user would experience it. Step 1: the platform removes a post and, under DSA Art. 17, must send a statement of reasons: what, which rule or law, whether a person or a machine decided, and how to appeal. Step 2: the user appeals inside the app (Art. 20): free, available for six months, reviewed by a human, and the platform must reverse or explain. Step 3a, EU users only: if the platform upholds, the user files with a certified out-of-court body (Art. 21) such as Appeals Centre Europe: the body asks the platform for the content, reviews it against the platform’s own rules, and decides, usually within 90 days; the user pays nothing and the platform pays the body’s fee. The decision is not binding, but the platform must engage in good faith and report what it did. Step 3b: Meta’s Oversight Board is Meta’s own body; after Meta’s internal appeals, users (and Meta) can refer cases; the Board picks a small number and its case decisions bind Meta (policy recommendations do not). Correction to earlier drafts of this slide: the Board’s case decisions are binding; the Art. 21 bodies are not.<br>• The two directions: Appeals Centre Europe also overturns decisions to leave up reported content, so appeal is not only a pro-speech lever.<br>• What appeal cannot reach: demotion and ranking, because nothing is removed and no notice is sent. That is the limit the reviewer asked about.<br>• Book: Ch. 3 (Oversight Board), Ch. 4 (DSA).</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lever-leave-competition-interoperability-federation" class="slide level2">
+<h2>Lever: Leave (Competition, Interoperability, Federation)</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><a href="https://joinmastodon.org/"><img data-src="images/captures/mastodon-home.png" style="width:92.0%"></a></p>
+<div class="caption">
+<p><a href="https://joinmastodon.org/"><strong>Mastodon / ActivityPub</strong></a>: about <strong>10.5M</strong> accounts, under <strong>1M</strong> monthly active (2026)</p>
+</div>
+<p><a href="https://bsky.social/about"><img data-src="images/captures/bluesky-home.png" style="width:92.0%"></a></p>
+<div class="caption">
+<p><a href="https://bsky.social/about"><strong>Bluesky / AT Protocol</strong></a>: <strong>47M</strong> registered (Oct 2026), about <strong>10M</strong> monthly active on mobile (an estimate)</p>
+</div>
+</div><div class="column" style="width:50%;">
+<p><strong>What exit depends on</strong></p>
+<ul>
+<li><strong>Network effects</strong>: the audience stays where it is</li>
+<li>Moderation <strong>moves</strong> to server admins, labelers, and defederation decisions</li>
+<li>A federated server is still a <strong>host</strong>: it gets notices and can be <strong>blocked</strong></li>
+<li><a href="https://digital-markets-act.ec.europa.eu/"><strong>EU Digital Markets Act (DMA)</strong></a>: <strong>WhatsApp</strong> opened third-party chats (<strong>BirdyChat</strong>, <strong>Haiket</strong>, announced Nov 2025)</li>
+</ul>
+</div></div>
+<aside class="notes">
+<p>• Exit is the market answer: if one platform’s control is bad, users leave. Ask who in the room has moved platforms and whether their followers came along. The two screenshots are the front doors (click to open): Mastodon is many servers run by many operators under one protocol; Bluesky is one company’s app on an open protocol with user-chosen feeds and labelers.<br>• Federation splits moderation across many operators. Good for avoiding one chokepoint; bad if you want consistent rules or an appeal.<br>• Numbers move fast: active users matter more than registered accounts. Bluesky does not publish official monthly-active figures; the roughly 10M figure is a Similarweb estimate reported by TechCrunch.<br>• Book: Ch. 6 intro (running a Mastodon node is legal speech activity in the US/EU).</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="case-appeals-centre-europe" class="slide level2">
+<h2>Case: Appeals Centre Europe</h2>
+<div class="vignette">
+<p><a href="https://www.appealscentre.eu/"><strong>Appeals Centre Europe</strong></a> (Dublin, certified under DSA Art. 21) published its second transparency report on <strong>May 28, 2026</strong>: <strong>24,000+</strong> disputes in Apr 2025–Mar 2026; where it reviewed the content it <strong>disagreed with the platform 59%</strong> of the time; <strong>7,300+</strong> cases were decided for the user <strong>by default</strong> because the platform never sent the content.</p>
+</div>
+<div class="columns">
+<div class="column" style="width:55%;">
+<ul>
+<li><strong>Individual</strong>: a user who lost an internal appeal files a dispute</li>
+<li><strong>Institution</strong>: a certified body reviews the content against the platform’s own rules</li>
+<li><strong>Outcome</strong>: not binding; the first report found Meta implemented about <strong>half</strong> of the overturns where it responded</li>
+<li>The body also overturned decisions to <strong>leave up</strong> reported content (<strong>63%</strong> of those cases)</li>
+</ul>
+</div><div class="column" style="width:45%;">
+<p><a href="https://www.appealscentre.eu/"><img data-src="images/captures/appeals-centre.png" style="width:100.0%"></a></p>
+<div class="caption">
+<p><a href="https://www.appealscentre.eu/">Appeals Centre Europe</a>: Facebook, Instagram, TikTok, YouTube, Pinterest, Threads; free to the user (click to open).</p>
+</div>
+</div></div>
+<p><strong>Discussion:</strong> what does a 59% disagreement rate say about first-pass moderation, and what does the default count say about platform cooperation?</p>
+<aside class="notes">
+<p>• Read the vignette, then the two questions.<br>• The case walks the skeleton: the individual files, the institution decides, the outcome is advisory. The default-decision count is the measure of platform cooperation.<br>• Book: §6.3 case.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="limits-of-countering-platform-controls" class="slide level2">
+<h2>Limits of Countering Platform Controls</h2>
+<div class="columns">
+<div class="column" style="width:56%;">
+<ul>
+<li><strong>The platform owns the instruments</strong>: CrowdTangle and the X API ended whole research programs</li>
+<li><strong>The strongest levers are EU law</strong>: slow, regulator-gated, and unavailable to most of the world’s users</li>
+<li><strong>Appeal decisions are not binding</strong>, and the appeal fixes one decision at a time</li>
+<li><strong>Exit</strong> works only where the audience follows</li>
+<li><strong>Shared hash databases</strong> decide for many platforms at once. The Global Internet Forum to Counter Terrorism (<a href="https://gifct.org/"><strong>GIFCT</strong></a>): about <strong>408,000</strong> distinct items (about <strong>2.4M</strong> hashes), <strong>39</strong> member platforms (2025 report, May 21, 2026). No notice to the poster, no appeal, inclusion criteria not public. A wrong hash is wrong <strong>everywhere</strong>.</li>
+</ul>
+</div><div class="column" style="width:44%;">
+<p><a href="https://gifct.org/2026/05/21/our-impact-in-2025/"><img data-src="images/ce-gifct-impact-2025.png" style="width:92.0%"></a></p>
+<div class="caption">
+<p>GIFCT, “Our Impact in 2025,” May 21, 2026: the seventh annual transparency report. Click to open.</p>
+</div>
+</div></div>
+<aside class="notes">
+<p>• Callback to the GIFCT case study in the platform lecture (“one hash, every platform”).<br>• The hash list is the hard case for every lever: no single decision to appeal, no outside measurement (the list is secret for good reasons), transparency limited to counts.<br>• Discussion: who should be able to audit a hash list that nobody is allowed to see? Possible answers: trusted third-party auditors, sampled review by civil society, error reporting across member platforms.<br>• Book: §6.3 limits.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section></section>
+<section>
+<section id="countering-legal-controls" class="title-slide slide level1 center">
+<h1>Countering Legal Controls</h1>
+<p>The chill happens before the block (§6.4).</p>
+</section>
+<section id="legal-controls-what-they-look-like" class="slide level2">
+<h2>Legal Controls: What They Look Like</h2>
+<div class="cell" data-fig-width="12.4" data-fig-height="3" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<svg width="1190" height="288" viewbox="0.00 0.00 1392.59 119.80" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 115.8)">
+<title>dmca</title>
+<!-- N -->
+<g id="node1" class="node">
+<title>N</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M260.99,-89.4C260.99,-89.4 12,-89.4 12,-89.4 6,-89.4 0,-83.4 0,-77.4 0,-77.4 0,-44.2 0,-44.2 0,-38.2 6,-32.2 12,-32.2 12,-32.2 260.99,-32.2 260.99,-32.2 266.99,-32.2 272.99,-38.2 272.99,-44.2 272.99,-44.2 272.99,-77.4 272.99,-77.4 272.99,-83.4 266.99,-89.4 260.99,-89.4"></path>
+<text text-anchor="middle" x="136.5" y="-66.5" font-family="Helvetica,sans-Serif" font-size="19.00">Claimant sends a notice</text>
+<text text-anchor="middle" x="136.5" y="-43.7" font-family="Helvetica,sans-Serif" font-size="19.00">(web form, "good faith belief")</text>
+</g>
+<!-- R -->
+<g id="node2" class="node">
+<title>R</title>
+<path fill="#cfe3f5" stroke="#555555" stroke-width="1.4" d="M561.71,-89.4C561.71,-89.4 316.09,-89.4 316.09,-89.4 310.09,-89.4 304.09,-83.4 304.09,-77.4 304.09,-77.4 304.09,-44.2 304.09,-44.2 304.09,-38.2 310.09,-32.2 316.09,-32.2 316.09,-32.2 561.71,-32.2 561.71,-32.2 567.71,-32.2 573.71,-38.2 573.71,-44.2 573.71,-44.2 573.71,-77.4 573.71,-77.4 573.71,-83.4 567.71,-89.4 561.71,-89.4"></path>
+<text text-anchor="middle" x="438.9" y="-66.5" font-family="Helvetica,sans-Serif" font-size="19.00">Host removes "expeditiously"</text>
+<text text-anchor="middle" x="438.9" y="-43.7" font-family="Helvetica,sans-Serif" font-size="19.00">(keeps its safe harbor)</text>
+</g>
+<!-- N&#45;&gt;R -->
+<g id="edge1" class="edge">
+<title>N-&gt;R</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M273.2,-60.8C280.09,-60.8 287.03,-60.8 293.95,-60.8"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="294.06,-64.3 304.06,-60.8 294.06,-57.3 294.06,-64.3"></polygon>
+</g>
+<!-- P -->
+<g id="node3" class="node">
+<title>P</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.4" d="M860.74,-89.4C860.74,-89.4 616.83,-89.4 616.83,-89.4 610.83,-89.4 604.83,-83.4 604.83,-77.4 604.83,-77.4 604.83,-44.2 604.83,-44.2 604.83,-38.2 610.83,-32.2 616.83,-32.2 616.83,-32.2 860.74,-32.2 860.74,-32.2 866.74,-32.2 872.74,-38.2 872.74,-44.2 872.74,-44.2 872.74,-77.4 872.74,-77.4 872.74,-83.4 866.74,-89.4 860.74,-89.4"></path>
+<text text-anchor="middle" x="738.79" y="-66.5" font-family="Helvetica,sans-Serif" font-size="19.00">Poster files a counter-notice</text>
+<text text-anchor="middle" x="738.79" y="-43.7" font-family="Helvetica,sans-Serif" font-size="19.00">(sworn; consents to be sued)</text>
+</g>
+<!-- R&#45;&gt;P -->
+<g id="edge2" class="edge">
+<title>R-&gt;P</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M574.03,-60.8C580.88,-60.8 587.77,-60.8 594.64,-60.8"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="594.69,-64.3 604.69,-60.8 594.69,-57.3 594.69,-64.3"></polygon>
+</g>
+<!-- W -->
+<g id="node4" class="node">
+<title>W</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.4" d="M1115.21,-89.4C1115.21,-89.4 915.95,-89.4 915.95,-89.4 909.95,-89.4 903.95,-83.4 903.95,-77.4 903.95,-77.4 903.95,-44.2 903.95,-44.2 903.95,-38.2 909.95,-32.2 915.95,-32.2 915.95,-32.2 1115.21,-32.2 1115.21,-32.2 1121.21,-32.2 1127.21,-38.2 1127.21,-44.2 1127.21,-44.2 1127.21,-77.4 1127.21,-77.4 1127.21,-83.4 1121.21,-89.4 1115.21,-89.4"></path>
+<text text-anchor="middle" x="1015.58" y="-66.5" font-family="Helvetica,sans-Serif" font-size="19.00">10 to 14 business days:</text>
+<text text-anchor="middle" x="1015.58" y="-43.7" font-family="Helvetica,sans-Serif" font-size="19.00">content stays down</text>
+</g>
+<!-- P&#45;&gt;W -->
+<g id="edge3" class="edge">
+<title>P-&gt;W</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M872.76,-60.8C879.75,-60.8 886.76,-60.8 893.71,-60.8"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="893.85,-64.3 903.85,-60.8 893.85,-57.3 893.85,-64.3"></polygon>
+</g>
+<!-- U -->
+<g id="node5" class="node">
+<title>U</title>
+<path fill="#d9efd3" stroke="#555555" stroke-width="1.4" d="M1348.35,-111.8C1348.35,-111.8 1271.16,-111.8 1271.16,-111.8 1265.16,-111.8 1259.16,-105.8 1259.16,-99.8 1259.16,-99.8 1259.16,-87.8 1259.16,-87.8 1259.16,-81.8 1265.16,-75.8 1271.16,-75.8 1271.16,-75.8 1348.35,-75.8 1348.35,-75.8 1354.35,-75.8 1360.35,-81.8 1360.35,-87.8 1360.35,-87.8 1360.35,-99.8 1360.35,-99.8 1360.35,-105.8 1354.35,-111.8 1348.35,-111.8"></path>
+<text text-anchor="middle" x="1309.76" y="-88.1" font-family="Helvetica,sans-Serif" font-size="19.00">Restored</text>
+</g>
+<!-- W&#45;&gt;U -->
+<g id="edge4" class="edge">
+<title>W-&gt;U</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M1127.46,-73.32C1168.74,-77.99 1214.02,-83.1 1249,-87.05"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="1248.72,-90.54 1259.05,-88.19 1249.5,-83.58 1248.72,-90.54"></polygon>
+<text text-anchor="middle" x="1181.16" y="-87.3" font-family="Helvetica,sans-Serif" font-size="15.00">no lawsuit</text>
+</g>
+<!-- S -->
+<g id="node6" class="node">
+<title>S</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M1372.42,-57.4C1372.42,-57.4 1247.1,-57.4 1247.1,-57.4 1241.1,-57.4 1235.1,-51.4 1235.1,-45.4 1235.1,-45.4 1235.1,-12.2 1235.1,-12.2 1235.1,-6.2 1241.1,-0.2 1247.1,-0.2 1247.1,-0.2 1372.42,-0.2 1372.42,-0.2 1378.42,-0.2 1384.42,-6.2 1384.42,-12.2 1384.42,-12.2 1384.42,-45.4 1384.42,-45.4 1384.42,-51.4 1378.42,-57.4 1372.42,-57.4"></path>
+<text text-anchor="middle" x="1309.76" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">Claimant sues;</text>
+<text text-anchor="middle" x="1309.76" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">stays down</text>
+</g>
+<!-- W&#45;&gt;S -->
+<g id="edge5" class="edge">
+<title>W-&gt;S</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M1127.46,-48.66C1159.8,-45.11 1194.59,-41.3 1224.97,-37.98"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="1225.53,-41.44 1235.09,-36.87 1224.76,-34.48 1225.53,-41.44"></polygon>
+<text text-anchor="middle" x="1181.16" y="-51.3" font-family="Helvetica,sans-Serif" font-size="15.00">lawsuit filed</text>
+</g>
+</g>
+</svg>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p><strong>The chill is an asymmetry.</strong> The claimant’s cost is a form; the poster’s cost is a sworn statement, a waiting period, and the risk of a federal suit. Most posters never counter-notice; most notices are never checked.</p>
+<ul>
+<li>The same shape appears in <strong>anti-circumvention law</strong> (Digital Millennium Copyright Act (<strong>DMCA</strong>) §1201), the <strong>Computer Fraud and Abuse Act (CFAA)</strong>, and the <strong>strategic lawsuit against public participation (SLAPP)</strong>: the threat does the work before any court rules</li>
+</ul>
+<aside class="notes">
+<p>• Callback to the notice-and-takedown slide from the legal lecture and the responses that asked what safeguards a complaint should require.<br>• Ask: if you posted a critical review and got a takedown, would you swear under penalty of perjury and consent to jurisdiction to get it back?<br>• Book: Ch. 4 (copyright, DMCA, CFAA, SLAPP); §6.4 opens with this recap.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="who-can-act-against-legal-controls" class="slide level2">
+<h2>Who Can Act Against Legal Controls</h2>
+<div class="columns">
+<div class="column" style="width:33%;">
+<p><strong>The individual</strong></p>
+<ul>
+<li>File a counter-notice or dispute a claim</li>
+<li>Assert <strong>fair use</strong></li>
+<li>Keep a copy elsewhere</li>
+</ul>
+</div><div class="column" style="width:33%;">
+<p><strong>The collective</strong></p>
+<ul>
+<li>A legal-defense organization (EFF) answers a notice or files suit</li>
+<li>Researchers collect the demands (Lumen) and measure the chill</li>
+<li>A <strong>host</strong> willing to push back (GitHub on youtube-dl)</li>
+</ul>
+</div><div class="column" style="width:33%;">
+<p><strong>The institution</strong></p>
+<ul>
+<li>A court (<strong>Lenz</strong>, <strong>Sandvig v. Barr</strong>, <strong>Moody</strong>)</li>
+<li>The Copyright Office, through triennial <strong>§1201 exemptions</strong></li>
+<li>A legislature, through <strong>safe harbors</strong> and <strong>anti-SLAPP</strong> statutes, or in the other direction (FOSTA-SESTA)</li>
+</ul>
+</div></div>
+<p><strong>For each lever, ask:</strong> who pulls it, who pays for it, and <strong>who does it leave out?</strong></p>
+<aside class="notes">
+<p>• Same three actors. The institutional column cuts both ways here: legislatures wrote the safe harbor and the anti-SLAPP statutes, and also FOSTA-SESTA.<br>• The collective column is where most successful contests have come from; the individual column is where most of the chill lands.<br>• Book: §6.4, “who can act.”</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lever-make-legal-demands-visible" class="slide level2">
+<h2>Lever: Make Legal Demands Visible</h2>
+<div class="cell" data-fig-width="12.4" data-fig-height="2.6" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<svg width="1190" height="250" viewbox="0.00 0.00 1136.81 88.40" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 84.4)">
+<title>lumen</title>
+<!-- s -->
+<g id="node1" class="node">
+<title>s</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.4" d="M170.45,-80.6C170.45,-80.6 12.18,-80.6 12.18,-80.6 6.18,-80.6 0.18,-74.6 0.18,-68.6 0.18,-68.6 0.18,-11.8 0.18,-11.8 0.18,-5.8 6.18,0.2 12.18,0.2 12.18,0.2 170.45,0.2 170.45,0.2 176.45,0.2 182.45,-5.8 182.45,-11.8 182.45,-11.8 182.45,-68.6 182.45,-68.6 182.45,-74.6 176.45,-80.6 170.45,-80.6"></path>
+<text text-anchor="middle" x="91.32" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">Sender</text>
+<text text-anchor="middle" x="91.32" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">rights holder, court,</text>
+<text text-anchor="middle" x="91.32" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">government</text>
+</g>
+<!-- n -->
+<g id="node2" class="node">
+<title>n</title>
+<path fill="#cfe3f5" stroke="#555555" stroke-width="1.4" d="M391.61,-80.6C391.61,-80.6 226.64,-80.6 226.64,-80.6 220.64,-80.6 214.64,-74.6 214.64,-68.6 214.64,-68.6 214.64,-11.8 214.64,-11.8 214.64,-5.8 220.64,0.2 226.64,0.2 226.64,0.2 391.61,0.2 391.61,0.2 397.61,0.2 403.61,-5.8 403.61,-11.8 403.61,-11.8 403.61,-68.6 403.61,-68.6 403.61,-74.6 397.61,-80.6 391.61,-80.6"></path>
+<text text-anchor="middle" x="309.13" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">Legal notice</text>
+<text text-anchor="middle" x="309.13" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">DMCA, court order,</text>
+<text text-anchor="middle" x="309.13" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">government request</text>
+</g>
+<!-- s&#45;&gt;n -->
+<g id="edge1" class="edge">
+<title>s-&gt;n</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M182.59,-40.2C189.65,-40.2 196.82,-40.2 203.96,-40.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="204.39,-43.7 214.39,-40.2 204.39,-36.7 204.39,-43.7"></polygon>
+</g>
+<!-- pl -->
+<g id="node3" class="node">
+<title>pl</title>
+<path fill="#cfe3f5" stroke="#555555" stroke-width="1.4" d="M603.89,-80.6C603.89,-80.6 447.86,-80.6 447.86,-80.6 441.86,-80.6 435.86,-74.6 435.86,-68.6 435.86,-68.6 435.86,-11.8 435.86,-11.8 435.86,-5.8 441.86,0.2 447.86,0.2 447.86,0.2 603.89,0.2 603.89,0.2 609.89,0.2 615.89,-5.8 615.89,-11.8 615.89,-11.8 615.89,-68.6 615.89,-68.6 615.89,-74.6 609.89,-80.6 603.89,-80.6"></path>
+<text text-anchor="middle" x="525.88" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">Platform</text>
+<text text-anchor="middle" x="525.88" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">acts, then forwards</text>
+<text text-anchor="middle" x="525.88" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">a copy</text>
+</g>
+<!-- n&#45;&gt;pl -->
+<g id="edge2" class="edge">
+<title>n-&gt;pl</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M403.69,-40.2C410.92,-40.2 418.22,-40.2 425.48,-40.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="425.69,-43.7 435.69,-40.2 425.69,-36.7 425.69,-43.7"></polygon>
+</g>
+<!-- lu -->
+<g id="node4" class="node">
+<title>lu</title>
+<path fill="#cfe3f5" stroke="#555555" stroke-width="1.4" d="M868.53,-80.6C868.53,-80.6 660,-80.6 660,-80.6 654,-80.6 648,-74.6 648,-68.6 648,-68.6 648,-11.8 648,-11.8 648,-5.8 654,0.2 660,0.2 660,0.2 868.53,0.2 868.53,0.2 874.53,0.2 880.53,-5.8 880.53,-11.8 880.53,-11.8 880.53,-68.6 880.53,-68.6 880.53,-74.6 874.53,-80.6 868.53,-80.6"></path>
+<text text-anchor="middle" x="764.27" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">Lumen</text>
+<text text-anchor="middle" x="764.27" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">Berkman Klein;</text>
+<text text-anchor="middle" x="764.27" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">tens of millions of notices</text>
+</g>
+<!-- pl&#45;&gt;lu -->
+<g id="edge3" class="edge">
+<title>pl-&gt;lu</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M615.91,-40.2C623.11,-40.2 630.46,-40.2 637.85,-40.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="637.94,-43.7 647.94,-40.2 637.94,-36.7 637.94,-43.7"></polygon>
+</g>
+<!-- r -->
+<g id="node5" class="node">
+<title>r</title>
+<path fill="#d9efd3" stroke="#555555" stroke-width="1.4" d="M1117.02,-80.6C1117.02,-80.6 924.2,-80.6 924.2,-80.6 918.2,-80.6 912.2,-74.6 912.2,-68.6 912.2,-68.6 912.2,-11.8 912.2,-11.8 912.2,-5.8 918.2,0.2 924.2,0.2 924.2,0.2 1117.02,0.2 1117.02,0.2 1123.02,0.2 1129.02,-5.8 1129.02,-11.8 1129.02,-11.8 1129.02,-68.6 1129.02,-68.6 1129.02,-74.6 1123.02,-80.6 1117.02,-80.6"></path>
+<text text-anchor="middle" x="1020.61" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">Researchers</text>
+<text text-anchor="middle" x="1020.61" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">who, from where, what,</text>
+<text text-anchor="middle" x="1020.61" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">and is it legitimate</text>
+</g>
+<!-- lu&#45;&gt;r -->
+<g id="edge4" class="edge">
+<title>lu-&gt;r</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M880.53,-40.2C887.6,-40.2 894.71,-40.2 901.78,-40.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="902.11,-43.7 912.11,-40.2 902.11,-36.7 902.11,-43.7"></polygon>
+</g>
+</g>
+</svg>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<ul>
+<li><a href="https://lumendatabase.org/"><strong>Lumen</strong></a> (Berkman Klein, formerly Chilling Effects): tens of millions of takedown notices, billions of URLs, open to researchers</li>
+<li>Reveals <strong>abusive notices</strong>: critics buried by fake copyright claims</li>
+<li>Laws as <strong>natural experiments</strong>: FOSTA-SESTA (2018), General Data Protection Regulation (GDPR) geo-blocking, Germany’s Network Enforcement Act (NetzDG)</li>
+</ul>
+<aside class="notes">
+<p>• Lumen is the legal-control equivalent of OONI: someone has to collect the demands before anyone can study them.<br>• The hardest thing to measure is the speech that never happened; the researcher survey on the next slides is one of the few attempts.<br>• Book: Ch. 5 §5.4 (Lumen, natural experiments).</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lever-carve-out-exceptions" class="slide level2">
+<h2>Lever: Carve Out Exceptions</h2>
+<ul>
+<li><strong>Fair use</strong>: criticism and review require quoting; <strong>Lenz v. Universal</strong> (9th Cir. 2015) requires a rights holder to consider fair use before sending a notice</li>
+<li><strong>Safe harbors</strong> (DMCA §512, Communications Decency Act §230): the host is not liable for the user’s speech, so the speech can be hosted at all</li>
+<li><strong>Anti-SLAPP statutes</strong> (many US states; British Columbia’s Protection of Public Participation Act): early dismissal and fee recovery; coverage is patchy</li>
+<li><strong>§1201 triennial exemptions</strong>: the <strong>Oct 2024</strong> (ninth) rulemaking <strong>renewed</strong> the good-faith <strong>security research</strong> exemption and <strong>denied</strong> a new one for AI-bias research</li>
+<li><strong>CFAA</strong>: <strong>Sandvig v. Barr</strong> (2020), audits that break terms of service are not crimes; <strong>Van Buren</strong> (2021) narrows “exceeds authorized access”</li>
+</ul>
+<aside class="notes">
+<p>• This is how auditing (the platform section) depends on law: researchers need legal room before they can measure.<br>• Exemptions expire every three years and must be re-argued. Ask: who shows up to argue them?<br>• The AI-bias denial: the Copyright Office said the barrier was contracts and policy, not a technical protection measure, so §1201 was the wrong tool.<br>• Lenz is hard to enforce in practice; the fair-use consideration is the sender’s own.<br>• Book: Ch. 4 (§1201, CFAA, SLAPP, fair use).</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lever-contest-a-takedown-youtube-dl" class="slide level2">
+<h2>Lever: Contest a Takedown (youtube-dl)</h2>
+<div class="cell" data-fig-width="12.4" data-fig-height="2.4" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<svg width="1190" height="230" viewbox="0.00 0.00 1116.72 88.40" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 84.4)">
+<title>ytdl</title>
+<!-- a -->
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M176.61,-80.6C176.61,-80.6 12.13,-80.6 12.13,-80.6 6.13,-80.6 0.13,-74.6 0.13,-68.6 0.13,-68.6 0.13,-11.8 0.13,-11.8 0.13,-5.8 6.13,0.2 12.13,0.2 12.13,0.2 176.61,0.2 176.61,0.2 182.61,0.2 188.61,-5.8 188.61,-11.8 188.61,-11.8 188.61,-68.6 188.61,-68.6 188.61,-74.6 182.61,-80.6 176.61,-80.6"></path>
+<text text-anchor="middle" x="94.37" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">Oct 2020</text>
+<text text-anchor="middle" x="94.37" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">RIAA sends GitHub</text>
+<text text-anchor="middle" x="94.37" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">a §1201 notice</text>
+</g>
+<!-- b -->
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M339.23,-68.8C339.23,-68.8 232.91,-68.8 232.91,-68.8 226.91,-68.8 220.91,-62.8 220.91,-56.8 220.91,-56.8 220.91,-23.6 220.91,-23.6 220.91,-17.6 226.91,-11.6 232.91,-11.6 232.91,-11.6 339.23,-11.6 339.23,-11.6 345.23,-11.6 351.23,-17.6 351.23,-23.6 351.23,-23.6 351.23,-56.8 351.23,-56.8 351.23,-62.8 345.23,-68.8 339.23,-68.8"></path>
+<text text-anchor="middle" x="286.07" y="-45.9" font-family="Helvetica,sans-Serif" font-size="19.00">Repository</text>
+<text text-anchor="middle" x="286.07" y="-23.1" font-family="Helvetica,sans-Serif" font-size="19.00">comes down</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="edge1" class="edge">
+<title>a-&gt;b</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M188.83,-40.2C196.12,-40.2 203.42,-40.2 210.56,-40.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="210.88,-43.7 220.88,-40.2 210.88,-36.7 210.88,-43.7"></polygon>
+</g>
+<!-- c -->
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.4" d="M631.76,-80.6C631.76,-80.6 395.61,-80.6 395.61,-80.6 389.61,-80.6 383.61,-74.6 383.61,-68.6 383.61,-68.6 383.61,-11.8 383.61,-11.8 383.61,-5.8 389.61,0.2 395.61,0.2 395.61,0.2 631.76,0.2 631.76,0.2 637.76,0.2 643.76,-5.8 643.76,-11.8 643.76,-11.8 643.76,-68.6 643.76,-68.6 643.76,-74.6 637.76,-80.6 631.76,-80.6"></path>
+<text text-anchor="middle" x="513.69" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">EFF answers for</text>
+<text text-anchor="middle" x="513.69" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">the developers:</text>
+<text text-anchor="middle" x="513.69" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">the tool circumvents nothing</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="edge2" class="edge">
+<title>b-&gt;c</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M351.42,-40.2C358.48,-40.2 365.86,-40.2 373.4,-40.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="373.41,-43.7 383.41,-40.2 373.41,-36.7 373.41,-43.7"></polygon>
+</g>
+<!-- d -->
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#d9efd3" stroke="#555555" stroke-width="1.4" d="M915.07,-80.6C915.07,-80.6 687.94,-80.6 687.94,-80.6 681.94,-80.6 675.94,-74.6 675.94,-68.6 675.94,-68.6 675.94,-11.8 675.94,-11.8 675.94,-5.8 681.94,0.2 687.94,0.2 687.94,0.2 915.07,0.2 915.07,0.2 921.07,0.2 927.07,-5.8 927.07,-11.8 927.07,-11.8 927.07,-68.6 927.07,-68.6 927.07,-74.6 921.07,-80.6 915.07,-80.6"></path>
+<text text-anchor="middle" x="801.5" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">Nov 16, 2020</text>
+<text text-anchor="middle" x="801.5" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">GitHub reinstates the repo,</text>
+<text text-anchor="middle" x="801.5" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">revises its §1201 review</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="edge3" class="edge">
+<title>c-&gt;d</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M643.8,-40.2C651.04,-40.2 658.32,-40.2 665.58,-40.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="665.82,-43.7 675.82,-40.2 665.82,-36.7 665.82,-43.7"></polygon>
+</g>
+<!-- e -->
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#d9efd3" stroke="#555555" stroke-width="1.4" d="M1096.57,-68.8C1096.57,-68.8 971.19,-68.8 971.19,-68.8 965.19,-68.8 959.19,-62.8 959.19,-56.8 959.19,-56.8 959.19,-23.6 959.19,-23.6 959.19,-17.6 965.19,-11.6 971.19,-11.6 971.19,-11.6 1096.57,-11.6 1096.57,-11.6 1102.57,-11.6 1108.57,-17.6 1108.57,-23.6 1108.57,-23.6 1108.57,-56.8 1108.57,-56.8 1108.57,-62.8 1102.57,-68.8 1096.57,-68.8"></path>
+<text text-anchor="middle" x="1033.88" y="-45.9" font-family="Helvetica,sans-Serif" font-size="19.00">$1M developer</text>
+<text text-anchor="middle" x="1033.88" y="-23.1" font-family="Helvetica,sans-Serif" font-size="19.00">defense fund</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="edge4" class="edge">
+<title>d-&gt;e</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M927.13,-40.2C934.47,-40.2 941.75,-40.2 948.87,-40.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="949.15,-43.7 959.15,-40.2 949.15,-36.7 949.15,-43.7"></polygon>
+</g>
+</g>
+</svg>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<ul>
+<li>The Recording Industry Association of America (<strong>RIAA</strong>) used the anti-circumvention provision, not an ordinary takedown</li>
+<li><strong>What made it work:</strong> a famous project, lawyers on call, a host willing to push back</li>
+<li><strong>Who does not get that:</strong> a creator with one video and a Content ID claim, which sits outside the DMCA counter-notice process</li>
+</ul>
+<aside class="notes">
+<p>• The class guessed wrong on who sent this notice (most did not guess the RIAA). Use that.<br>• Counter-notice plus advocacy can win, but it needs resources the median poster lacks.<br>• Content ID sits outside the DMCA counter-notice process (book Ch. 4).</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lever-litigation-and-advocacy-cut-both-ways" class="slide level2">
+<h2>Lever: Litigation and Advocacy Cut Both Ways</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Case / campaign</th>
+<th>Year</th>
+<th>Which way it pushed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Stop SESTA</strong> (EFF and others)</td>
+<td>2018</td>
+<td>Lost; FOSTA-SESTA passed, Craigslist closed personals</td>
+</tr>
+<tr class="even">
+<td><strong>Moody v. NetChoice</strong></td>
+<td>2024</td>
+<td>Platforms’ curation is <strong>protected expression</strong>; Florida and Texas must-carry laws sent back</td>
+</tr>
+<tr class="odd">
+<td><strong>Murthy v. Missouri</strong></td>
+<td>2024</td>
+<td>Jawboning claims dismissed on <strong>standing</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Australia under-16 ban</strong></td>
+<td>Dec 10, 2025</td>
+<td>Regulation that <strong>removes</strong> access for a class of speakers</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Discussion:</strong> a law that forbids a platform from moderating, is that a counter to platform control, or another control?</p>
+<aside class="notes">
+<p>• Litigation is a lever, not a direction. The same courts that protect platform discretion (Moody) also block users from forcing platforms to carry them.<br>• Use the discussion question to separate “more speech” from “less platform power”; they are not the same goal.<br>• Book: Ch. 4 (US cases, liability spectrum).</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lever-archiving-keep-a-copy" class="slide level2">
+<h2>Lever: Archiving (Keep a Copy)</h2>
+<ul>
+<li><strong>Wayback Machine</strong> and the <a href="https://eotarchive.org/"><strong>End of Term Web Archive</strong></a>: the 2024/25 crawl captured federal sites before and after <strong>Jan 20, 2025</strong>; pages and whole agency sites (e.g., the US Agency for International Development, <strong>USAID</strong>) disappeared that spring</li>
+<li>The crawl finished in 2026 at <strong>petabyte</strong> scale, open for bulk download</li>
+</ul>
+<p><strong>But the archive is a legal target too:</strong></p>
+<ul>
+<li><strong>Hachette v. Internet Archive</strong>: 2d Cir. ruled <strong>against</strong> controlled digital lending (<strong>Sept 4, 2024</strong>); no cert petition</li>
+<li><strong>UMG v. Internet Archive</strong> (Great 78): <strong>$621M</strong> claimed; settled <strong>Sept 15, 2025</strong></li>
+</ul>
+<aside class="notes">
+<p>• Archiving counters removal by a government or a platform after the fact. It does nothing for downranking or the chill.<br>• The irony to draw out: one non-profit holds much of the record, and copyright suits threatened its existence.<br>• Ask: who should archive platform content that platforms delete, and who decides what is kept?</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="case-security-research-under-1201" class="slide level2">
+<h2>Case: Security Research Under §1201</h2>
+<div class="cell" data-fig-width="12.4" data-fig-height="2.4" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<svg width="1190" height="230" viewbox="0.00 0.00 1339.56 111.20" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 107.2)">
+<title>felten</title>
+<!-- a -->
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#e8e8e8" stroke="#555555" stroke-width="1.4" d="M260.23,-103.3C260.23,-103.3 11.92,-103.3 11.92,-103.3 5.92,-103.3 -0.08,-97.3 -0.08,-91.3 -0.08,-91.3 -0.08,-11.9 -0.08,-11.9 -0.08,-5.9 5.92,0.1 11.92,0.1 11.92,0.1 260.23,0.1 260.23,0.1 266.23,0.1 272.23,-5.9 272.23,-11.9 272.23,-11.9 272.23,-91.3 272.23,-91.3 272.23,-97.3 266.23,-103.3 260.23,-103.3"></path>
+<text text-anchor="middle" x="136.08" y="-80.1" font-family="Helvetica,sans-Serif" font-size="19.00">2001</text>
+<text text-anchor="middle" x="136.08" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">Felten's team breaks the</text>
+<text text-anchor="middle" x="136.08" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">Secure Digital Music Initiative</text>
+<text text-anchor="middle" x="136.08" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">(SDMI) watermarks</text>
+</g>
+<!-- b -->
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M455.77,-92C455.77,-92 315.94,-92 315.94,-92 309.94,-92 303.94,-86 303.94,-80 303.94,-80 303.94,-23.2 303.94,-23.2 303.94,-17.2 309.94,-11.2 315.94,-11.2 315.94,-11.2 455.77,-11.2 455.77,-11.2 461.77,-11.2 467.77,-17.2 467.77,-23.2 467.77,-23.2 467.77,-80 467.77,-80 467.77,-86 461.77,-92 455.77,-92"></path>
+<text text-anchor="middle" x="385.86" y="-68.7" font-family="Helvetica,sans-Serif" font-size="19.00">RIAA threatens</text>
+<text text-anchor="middle" x="385.86" y="-45.9" font-family="Helvetica,sans-Serif" font-size="19.00">a §1201 suit;</text>
+<text text-anchor="middle" x="385.86" y="-23.1" font-family="Helvetica,sans-Serif" font-size="19.00">paper withdrawn</text>
+</g>
+<!-- a&#45;&gt;b -->
+<g id="edge1" class="edge">
+<title>a-&gt;b</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M272.2,-51.6C279.51,-51.6 286.76,-51.6 293.86,-51.6"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="294.13,-55.1 304.13,-51.6 294.13,-48.1 294.13,-55.1"></polygon>
+</g>
+<!-- c -->
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.4" d="M701.69,-80.2C701.69,-80.2 511.52,-80.2 511.52,-80.2 505.52,-80.2 499.52,-74.2 499.52,-68.2 499.52,-68.2 499.52,-35 499.52,-35 499.52,-29 505.52,-23 511.52,-23 511.52,-23 701.69,-23 701.69,-23 707.69,-23 713.69,-29 713.69,-35 713.69,-35 713.69,-68.2 713.69,-68.2 713.69,-74.2 707.69,-80.2 701.69,-80.2"></path>
+<text text-anchor="middle" x="606.6" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">EFF and public outcry;</text>
+<text text-anchor="middle" x="606.6" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">RIAA backs down</text>
+</g>
+<!-- b&#45;&gt;c -->
+<g id="edge2" class="edge">
+<title>b-&gt;c</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M467.69,-51.6C474.8,-51.6 482.08,-51.6 489.41,-51.6"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="489.41,-55.1 499.41,-51.6 489.41,-48.1 489.41,-55.1"></polygon>
+</g>
+<!-- d -->
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.4" d="M1048.9,-92C1048.9,-92 757.89,-92 757.89,-92 751.89,-92 745.89,-86 745.89,-80 745.89,-80 745.89,-23.2 745.89,-23.2 745.89,-17.2 751.89,-11.2 757.89,-11.2 757.89,-11.2 1048.9,-11.2 1048.9,-11.2 1054.9,-11.2 1060.9,-17.2 1060.9,-23.2 1060.9,-23.2 1060.9,-80 1060.9,-80 1060.9,-86 1054.9,-92 1048.9,-92"></path>
+<text text-anchor="middle" x="903.4" y="-68.7" font-family="Helvetica,sans-Serif" font-size="19.00">Every three years:</text>
+<text text-anchor="middle" x="903.4" y="-45.9" font-family="Helvetica,sans-Serif" font-size="19.00">security-research exemption</text>
+<text text-anchor="middle" x="903.4" y="-23.1" font-family="Helvetica,sans-Serif" font-size="19.00">argued before the Copyright Office</text>
+</g>
+<!-- c&#45;&gt;d -->
+<g id="edge3" class="edge">
+<title>c-&gt;d</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M714.03,-51.6C721.17,-51.6 728.46,-51.6 735.8,-51.6"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="735.86,-55.1 745.86,-51.6 735.86,-48.1 735.86,-55.1"></polygon>
+</g>
+<!-- e -->
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#d9efd3" stroke="#555555" stroke-width="1.4" d="M1319.76,-92C1319.76,-92 1104.94,-92 1104.94,-92 1098.94,-92 1092.94,-86 1092.94,-80 1092.94,-80 1092.94,-23.2 1092.94,-23.2 1092.94,-17.2 1098.94,-11.2 1104.94,-11.2 1104.94,-11.2 1319.76,-11.2 1319.76,-11.2 1325.76,-11.2 1331.76,-17.2 1331.76,-23.2 1331.76,-23.2 1331.76,-80 1331.76,-80 1331.76,-86 1325.76,-92 1319.76,-92"></path>
+<text text-anchor="middle" x="1212.35" y="-68.7" font-family="Helvetica,sans-Serif" font-size="19.00">Oct 2024</text>
+<text text-anchor="middle" x="1212.35" y="-45.9" font-family="Helvetica,sans-Serif" font-size="19.00">exemption renewed;</text>
+<text text-anchor="middle" x="1212.35" y="-23.1" font-family="Helvetica,sans-Serif" font-size="19.00">AI-bias exemption denied</text>
+</g>
+<!-- d&#45;&gt;e -->
+<g id="edge4" class="edge">
+<title>d-&gt;e</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M1061.02,-51.6C1068.36,-51.6 1075.68,-51.6 1082.93,-51.6"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="1083.12,-55.1 1093.11,-51.6 1083.11,-48.1 1083.12,-55.1"></polygon>
+</g>
+</g>
+</svg>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<ul>
+<li><strong>Individual</strong>: a researcher with a paper and a threat letter</li>
+<li><strong>Collective</strong>: EFF and the research community</li>
+<li><strong>Institution</strong>: the Copyright Office, which grants exemptions that <strong>expire</strong> and must be re-argued</li>
+<li><strong>Residual chill</strong>: about <strong>40%</strong> of security researchers still avoid some research for legal reasons</li>
+</ul>
+<aside class="notes">
+<p>• The worked case for the legal section: it runs from one threatened paper to a standing carve-out, and it shows the carve-out’s cost (re-argue every three years; the next rulemaking is due in 2027).<br>• The survey figure is the measure of what the exemption does not fix.<br>• Book: Ch. 4 (Felten and SDMI, §1201); §6.4 case.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="limits-of-countering-legal-controls" class="slide level2">
+<h2>Limits of Countering Legal Controls</h2>
+<ul>
+<li><strong>The chill on speech never posted cannot be counted.</strong> Lumen counts notices; the researcher survey counts avoided projects; nothing counts the review not written</li>
+<li><strong>Visibility is partial</strong>: Lumen covers only hosts that share their notices</li>
+<li><strong>Contesting costs more than complaining</strong>: a sworn statement, two weeks offline, consent to be sued; youtube-dl needed fame, lawyers, and a willing host</li>
+<li><strong>Content ID</strong> claims sit outside the DMCA process; most are monetized, not removed, and under 1% are disputed</li>
+<li><strong>Exceptions expire</strong> (§1201, every three years) or depend on the sender’s own judgment (fair use under Lenz)</li>
+<li><strong>Litigation cuts both ways</strong>, and the <strong>archive is itself a defendant</strong></li>
+</ul>
+<aside class="notes">
+<p>• Each limit maps to a lever on the previous slides.<br>• The first bullet is the deepest: every legal counter acts on a demand that was made, and the control works largely through demands that never had to be made.<br>• Book: §6.4 limits.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section></section>
+<section>
+<section id="countering-economic-controls" class="title-slide slide level1 center">
+<h1>Countering Economic Controls</h1>
+<p>Price as a filter: nothing is blocked, and the counter is a rule about the price (§6.5).</p>
+</section>
+<section id="economic-controls-what-they-look-like" class="slide level2">
+<h2>Economic Controls: What They Look Like</h2>
+<div class="cell" data-fig-width="12.4" data-fig-height="3.4" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<svg width="1190" height="326" viewbox="0.00 0.00 623.88 292.40" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 288.4)">
+<title>ec</title>
+<!-- z -->
+<g id="node1" class="node">
+<title>z</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.4" d="M254.37,-80.6C254.37,-80.6 67.44,-80.6 67.44,-80.6 61.44,-80.6 55.44,-74.6 55.44,-68.6 55.44,-68.6 55.44,-11.8 55.44,-11.8 55.44,-5.8 61.44,0.2 67.44,0.2 67.44,0.2 254.37,0.2 254.37,0.2 260.37,0.2 266.37,-5.8 266.37,-11.8 266.37,-11.8 266.37,-68.6 266.37,-68.6 266.37,-74.6 260.37,-80.6 254.37,-80.6"></path>
+<text text-anchor="middle" x="160.9" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">Zero rating</text>
+<text text-anchor="middle" x="160.9" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">free inside the bundle,</text>
+<text text-anchor="middle" x="160.9" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">metered outside</text>
+</g>
+<!-- zr -->
+<g id="node4" class="node">
+<title>zr</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M603.93,-80.6C603.93,-80.6 376.76,-80.6 376.76,-80.6 370.76,-80.6 364.76,-74.6 364.76,-68.6 364.76,-68.6 364.76,-11.8 364.76,-11.8 364.76,-5.8 370.76,0.2 376.76,0.2 376.76,0.2 603.93,0.2 603.93,0.2 609.93,0.2 615.93,-5.8 615.93,-11.8 615.93,-11.8 615.93,-68.6 615.93,-68.6 615.93,-74.6 609.93,-80.6 603.93,-80.6"></path>
+<text text-anchor="middle" x="490.34" y="-57.3" font-family="Helvetica,sans-Serif" font-size="19.00">Taxes the reader:</text>
+<text text-anchor="middle" x="490.34" y="-34.5" font-family="Helvetica,sans-Serif" font-size="19.00">consumption bends toward</text>
+<text text-anchor="middle" x="490.34" y="-11.7" font-family="Helvetica,sans-Serif" font-size="19.00">the blessed set</text>
+</g>
+<!-- z&#45;&gt;zr -->
+<g id="edge1" class="edge">
+<title>z-&gt;zr</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M266.41,-40.2C294.37,-40.2 324.99,-40.2 354.34,-40.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="354.66,-43.7 364.66,-40.2 354.66,-36.7 354.66,-43.7"></polygon>
+</g>
+<!-- d -->
+<g id="node2" class="node">
+<title>d</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.4" d="M240.33,-182.6C240.33,-182.6 81.47,-182.6 81.47,-182.6 75.47,-182.6 69.47,-176.6 69.47,-170.6 69.47,-170.6 69.47,-113.8 69.47,-113.8 69.47,-107.8 75.47,-101.8 81.47,-101.8 81.47,-101.8 240.33,-101.8 240.33,-101.8 246.33,-101.8 252.33,-107.8 252.33,-113.8 252.33,-113.8 252.33,-170.6 252.33,-170.6 252.33,-176.6 246.33,-182.6 240.33,-182.6"></path>
+<text text-anchor="middle" x="160.9" y="-159.3" font-family="Helvetica,sans-Serif" font-size="19.00">Demonetization</text>
+<text text-anchor="middle" x="160.9" y="-136.5" font-family="Helvetica,sans-Serif" font-size="19.00">the video stays up,</text>
+<text text-anchor="middle" x="160.9" y="-113.7" font-family="Helvetica,sans-Serif" font-size="19.00">the revenue goes</text>
+</g>
+<!-- dr -->
+<g id="node5" class="node">
+<title>dr</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M602.77,-182.6C602.77,-182.6 377.91,-182.6 377.91,-182.6 371.91,-182.6 365.91,-176.6 365.91,-170.6 365.91,-170.6 365.91,-113.8 365.91,-113.8 365.91,-107.8 371.91,-101.8 377.91,-101.8 377.91,-101.8 602.77,-101.8 602.77,-101.8 608.77,-101.8 614.77,-107.8 614.77,-113.8 614.77,-113.8 614.77,-170.6 614.77,-170.6 614.77,-176.6 608.77,-182.6 602.77,-182.6"></path>
+<text text-anchor="middle" x="490.34" y="-159.3" font-family="Helvetica,sans-Serif" font-size="19.00">Taxes the speaker:</text>
+<text text-anchor="middle" x="490.34" y="-136.5" font-family="Helvetica,sans-Serif" font-size="19.00">creators learn which topics</text>
+<text text-anchor="middle" x="490.34" y="-113.7" font-family="Helvetica,sans-Serif" font-size="19.00">lose the money</text>
+</g>
+<!-- d&#45;&gt;dr -->
+<g id="edge2" class="edge">
+<title>d-&gt;dr</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M252.24,-142.2C284.2,-142.2 320.87,-142.2 355.66,-142.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="355.9,-145.7 365.9,-142.2 355.9,-138.7 355.9,-145.7"></polygon>
+</g>
+<!-- c -->
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#f2d9a8" stroke="#555555" stroke-width="1.4" d="M309.7,-284.6C309.7,-284.6 12.1,-284.6 12.1,-284.6 6.1,-284.6 0.1,-278.6 0.1,-272.6 0.1,-272.6 0.1,-215.8 0.1,-215.8 0.1,-209.8 6.1,-203.8 12.1,-203.8 12.1,-203.8 309.7,-203.8 309.7,-203.8 315.7,-203.8 321.7,-209.8 321.7,-215.8 321.7,-215.8 321.7,-272.6 321.7,-272.6 321.7,-278.6 315.7,-284.6 309.7,-284.6"></path>
+<text text-anchor="middle" x="160.9" y="-261.3" font-family="Helvetica,sans-Serif" font-size="19.00">Payment and infrastructure cutoffs</text>
+<text text-anchor="middle" x="160.9" y="-238.5" font-family="Helvetica,sans-Serif" font-size="19.00">card network, processor, app store,</text>
+<text text-anchor="middle" x="160.9" y="-215.7" font-family="Helvetica,sans-Serif" font-size="19.00">registrar, host, CDN</text>
+</g>
+<!-- cr -->
+<g id="node6" class="node">
+<title>cr</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M564.18,-284.6C564.18,-284.6 416.51,-284.6 416.51,-284.6 410.51,-284.6 404.51,-278.6 404.51,-272.6 404.51,-272.6 404.51,-215.8 404.51,-215.8 404.51,-209.8 410.51,-203.8 416.51,-203.8 416.51,-203.8 564.18,-203.8 564.18,-203.8 570.18,-203.8 576.18,-209.8 576.18,-215.8 576.18,-215.8 576.18,-272.6 576.18,-272.6 576.18,-278.6 570.18,-284.6 564.18,-284.6"></path>
+<text text-anchor="middle" x="490.34" y="-261.3" font-family="Helvetica,sans-Serif" font-size="19.00">Removes the rail:</text>
+<text text-anchor="middle" x="490.34" y="-238.5" font-family="Helvetica,sans-Serif" font-size="19.00">legal content with</text>
+<text text-anchor="middle" x="490.34" y="-215.7" font-family="Helvetica,sans-Serif" font-size="19.00">no checkout</text>
+</g>
+<!-- c&#45;&gt;cr -->
+<g id="edge3" class="edge">
+<title>c-&gt;cr</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M321.79,-244.2C346.56,-244.2 371.46,-244.2 394.2,-244.2"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="394.49,-247.7 404.49,-244.2 394.49,-240.7 394.49,-247.7"></polygon>
+</g>
+</g>
+</svg>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<p>The control is a <strong>price difference</strong> most people will not pay to escape. None of it is a block, and in the US none of it is state action, so none of it is reviewable as censorship. (CDN: content delivery network.)</p>
+<aside class="notes">
+<p>• Recap of the economic half of Ch. 4 in one picture: the reader’s side, the speaker’s side, and the rails underneath.<br>• The sentence at the bottom is why this section’s levers are the thinnest: the law has few places to put the evidence.<br>• Book: Ch. 4 §4.4; §6.5 opens with this recap.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="who-can-act-against-economic-controls" class="slide level2">
+<h2>Who Can Act Against Economic Controls</h2>
+<div class="columns">
+<div class="column" style="width:33%;">
+<p><strong>The individual</strong></p>
+<ul>
+<li>Appeal a demonetization decision</li>
+<li>Diversify income: direct support, subscriptions, several platforms</li>
+<li>Move to another processor or host</li>
+</ul>
+</div><div class="column" style="width:33%;">
+<p><strong>The collective</strong></p>
+<ul>
+<li>Creators test which titles and topics trigger demonetization</li>
+<li>Creators sue together (<strong>Divino Group v. Google</strong>)</li>
+<li>Collective action also runs the other way: the <strong>Collective Shout</strong> letter to the card networks imposed a control</li>
+</ul>
+</div><div class="column" style="width:33%;">
+<p><strong>The institution</strong></p>
+<ul>
+<li>A telecom regulator bans differential pricing (India’s Telecom Regulatory Authority, <strong>TRAI</strong>)</li>
+<li>A court applies the net-neutrality rules (Court of Justice of the EU, <strong>CJEU</strong>)</li>
+<li>The DSA requires reasons for payment restrictions; the DMA imposes gatekeeper duties</li>
+</ul>
+</div></div>
+<p><strong>For each lever, ask:</strong> who pulls it, who pays for it, and <strong>who does it leave out?</strong></p>
+<aside class="notes">
+<p>• Same three actors. Point out the middle column’s second-to-last bullet: a collective imposed the July 2025 payment-rail control, and the same kind of actor is what pushes back.<br>• Book: §6.5, “who can act.”</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lever-regulate-the-price-zero-rating" class="slide level2">
+<h2>Lever: Regulate the Price (Zero Rating)</h2>
+<div class="cell" data-fig-width="12.4" data-fig-height="2.3" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<svg width="1190" height="221" viewbox="0.00 0.00 1009.25 113.20" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 109.2)">
+<title>zr</title>
+<!-- i -->
+<g id="node1" class="node">
+<title>i</title>
+<path fill="#d9efd3" stroke="#555555" stroke-width="1.4" d="M263.34,-94C263.34,-94 11.89,-94 11.89,-94 5.89,-94 -0.11,-88 -0.11,-82 -0.11,-82 -0.11,-23.2 -0.11,-23.2 -0.11,-17.2 5.89,-11.2 11.89,-11.2 11.89,-11.2 263.34,-11.2 263.34,-11.2 269.34,-11.2 275.34,-17.2 275.34,-23.2 275.34,-23.2 275.34,-82 275.34,-82 275.34,-88 269.34,-94 263.34,-94"></path>
+<text text-anchor="middle" x="137.61" y="-69.7" font-family="Helvetica,sans-Serif" font-size="19.00">India, Feb 2016</text>
+<text text-anchor="middle" x="137.61" y="-46.9" font-family="Helvetica,sans-Serif" font-size="19.00">TRAI bans differential pricing;</text>
+<text text-anchor="middle" x="137.61" y="-24.1" font-family="Helvetica,sans-Serif" font-size="19.00">Free Basics ends</text>
+</g>
+<!-- e -->
+<g id="node2" class="node">
+<title>e</title>
+<path fill="#d9efd3" stroke="#555555" stroke-width="1.4" d="M654.58,-105.3C654.58,-105.3 323.44,-105.3 323.44,-105.3 317.44,-105.3 311.44,-99.3 311.44,-93.3 311.44,-93.3 311.44,-11.9 311.44,-11.9 311.44,-5.9 317.44,0.1 323.44,0.1 323.44,0.1 654.58,0.1 654.58,0.1 660.58,0.1 666.58,-5.9 666.58,-11.9 666.58,-11.9 666.58,-93.3 666.58,-93.3 666.58,-99.3 660.58,-105.3 654.58,-105.3"></path>
+<text text-anchor="middle" x="489.01" y="-81.1" font-family="Helvetica,sans-Serif" font-size="19.00">EU: CJEU</text>
+<text text-anchor="middle" x="489.01" y="-58.3" font-family="Helvetica,sans-Serif" font-size="19.00">Telenor (Sept 15, 2020); Vodafone and</text>
+<text text-anchor="middle" x="489.01" y="-35.5" font-family="Helvetica,sans-Serif" font-size="19.00">Telekom Deutschland (Sept 2, 2021);</text>
+<text text-anchor="middle" x="489.01" y="-12.7" font-family="Helvetica,sans-Serif" font-size="19.00">Telekom România (July 10, 2025)</text>
+</g>
+<!-- i&#45;&gt;e -->
+<!-- u -->
+<g id="node3" class="node">
+<title>u</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M989.48,-94C989.48,-94 714.57,-94 714.57,-94 708.57,-94 702.57,-88 702.57,-82 702.57,-82 702.57,-23.2 702.57,-23.2 702.57,-17.2 708.57,-11.2 714.57,-11.2 714.57,-11.2 989.48,-11.2 989.48,-11.2 995.48,-11.2 1001.48,-17.2 1001.48,-23.2 1001.48,-23.2 1001.48,-82 1001.48,-82 1001.48,-88 995.48,-94 989.48,-94"></path>
+<text text-anchor="middle" x="852.02" y="-69.7" font-family="Helvetica,sans-Serif" font-size="19.00">US</text>
+<text text-anchor="middle" x="852.02" y="-46.9" font-family="Helvetica,sans-Serif" font-size="19.00">no federal net-neutrality rule</text>
+<text text-anchor="middle" x="852.02" y="-24.1" font-family="Helvetica,sans-Serif" font-size="19.00">after the Sixth Circuit (Jan 2025)</text>
+</g>
+<!-- e&#45;&gt;u -->
+</g>
+</svg>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<ul>
+<li><strong>Measurement lever</strong>: usage before and after a promotion (<strong>Cell C / WhatsApp</strong>: cellular usage roughly tripled; <strong>MTN / Twitter</strong>: usage stayed higher after the window) and asking users why</li>
+<li><strong>The counterfactual</strong>: in high-cost markets, zero rating may be the only access; India banned it anyway</li>
+</ul>
+<aside class="notes">
+<p>• Callback to the paid-prioritization lecture and the MySpeedTest studies in Kenya and South Africa.<br>• Careful with the EU claim: commentators read the 2021 rulings as making zero rating incompatible with the Regulation; the 2025 ruling reaffirmed that an offer with an extra restriction violates it without saying every zero-rating offer is banned.<br>• Ask: is a ban the right counter, or a requirement that zero rating be open to any service in a class?<br>• Book: Ch. 4 §4.4; §6.5.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lever-notice-appeal-diversify-demonetization" class="slide level2">
+<h2>Lever: Notice, Appeal, Diversify (Demonetization)</h2>
+<ul>
+<li><strong>Notice</strong>: YouTube’s yellow icon; DSA Art. 17 now requires <strong>reasons</strong> for payment restrictions (EU)</li>
+<li><strong>Appeal</strong>: human review of “limited ads”; slow, and the money from the first days of a video is gone</li>
+<li><strong>Audit</strong>: creators and researchers test which words and topics trigger demonetization (the LGBTQ titling experiments; Jiang et al., CSCW 2022, found systematic differences by category and creator)</li>
+<li><strong>Diversify</strong>: direct support, subscriptions, multiple platforms</li>
+</ul>
+<p><strong>What the lever depends on:</strong> there is no right to monetization, only, in the EU, a right to an explanation.</p>
+<aside class="notes">
+<p>• Book Ch. 4, “Demonetization and Infrastructure Censorship”: demonetization removes the economic basis for speech without removing the speech.<br>• The levers here are weaker than for removal: there is no right to monetization, only to an explanation (and only in the EU).<br>• Ask: is demonetization censorship if the video stays up?</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lever-alternative-rails-and-self-hosting-cutoffs" class="slide level2">
+<h2>Lever: Alternative Rails and Self-Hosting (Cutoffs)</h2>
+<div class="cell" data-fig-width="12.4" data-fig-height="3.2" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<svg width="1190" height="307" viewbox="0.00 0.00 1031.40 169.20" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 165.2)">
+<title>rails</title>
+<!-- cn -->
+<g id="node1" class="node">
+<title>cn</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M408.2,-55.3C408.2,-55.3 305.11,-55.3 305.11,-55.3 299.11,-55.3 293.11,-49.3 293.11,-43.3 293.11,-43.3 293.11,-11.9 293.11,-11.9 293.11,-5.9 299.11,0.1 305.11,0.1 305.11,0.1 408.2,0.1 408.2,0.1 414.2,0.1 420.2,-5.9 420.2,-11.9 420.2,-11.9 420.2,-43.3 420.2,-43.3 420.2,-49.3 414.2,-55.3 408.2,-55.3"></path>
+<text text-anchor="middle" x="356.65" y="-33" font-family="Helvetica,sans-Serif" font-size="18.00">Card network</text>
+<text text-anchor="middle" x="356.65" y="-11.4" font-family="Helvetica,sans-Serif" font-size="18.00">or campaign</text>
+</g>
+<!-- pr -->
+<g id="node2" class="node">
+<title>pr</title>
+<path fill="#cfe3f5" stroke="#555555" stroke-width="1.4" d="M664.31,-90.3C664.31,-90.3 551.16,-90.3 551.16,-90.3 545.16,-90.3 539.16,-84.3 539.16,-78.3 539.16,-78.3 539.16,-46.9 539.16,-46.9 539.16,-40.9 545.16,-34.9 551.16,-34.9 551.16,-34.9 664.31,-34.9 664.31,-34.9 670.31,-34.9 676.31,-40.9 676.31,-46.9 676.31,-46.9 676.31,-78.3 676.31,-78.3 676.31,-84.3 670.31,-90.3 664.31,-90.3"></path>
+<text text-anchor="middle" x="607.73" y="-68" font-family="Helvetica,sans-Serif" font-size="18.00">Processor,</text>
+<text text-anchor="middle" x="607.73" y="-46.4" font-family="Helvetica,sans-Serif" font-size="18.00">acquiring bank</text>
+</g>
+<!-- cn&#45;&gt;pr -->
+<g id="edge1" class="edge">
+<title>cn-&gt;pr</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M420.19,-36.39C453.11,-41.01 493.79,-46.73 528.75,-51.64"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="528.54,-55.15 538.93,-53.07 529.51,-48.21 528.54,-55.15"></polygon>
+</g>
+<!-- st -->
+<g id="node3" class="node">
+<title>st</title>
+<path fill="#cfe3f5" stroke="#555555" stroke-width="1.4" d="M852.35,-115.6C852.35,-115.6 753.25,-115.6 753.25,-115.6 747.25,-115.6 741.25,-109.6 741.25,-103.6 741.25,-103.6 741.25,-91.6 741.25,-91.6 741.25,-85.6 747.25,-79.6 753.25,-79.6 753.25,-79.6 852.35,-79.6 852.35,-79.6 858.35,-79.6 864.35,-85.6 864.35,-91.6 864.35,-91.6 864.35,-103.6 864.35,-103.6 864.35,-109.6 858.35,-115.6 852.35,-115.6"></path>
+<text text-anchor="middle" x="802.8" y="-92.2" font-family="Helvetica,sans-Serif" font-size="18.00">Store or host</text>
+</g>
+<!-- pr&#45;&gt;st -->
+<g id="edge2" class="edge">
+<title>pr-&gt;st</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M676.53,-74.89C694.15,-78.08 713.18,-81.53 730.95,-84.76"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="730.78,-88.28 741.25,-86.62 732.03,-81.4 730.78,-88.28"></polygon>
+</g>
+<!-- cr -->
+<g id="node4" class="node">
+<title>cr</title>
+<path fill="#f8d7c4" stroke="#555555" stroke-width="1.4" d="M1011.44,-135.9C1011.44,-135.9 908.29,-135.9 908.29,-135.9 902.29,-135.9 896.29,-129.9 896.29,-123.9 896.29,-123.9 896.29,-71.3 896.29,-71.3 896.29,-65.3 902.29,-59.3 908.29,-59.3 908.29,-59.3 1011.44,-59.3 1011.44,-59.3 1017.44,-59.3 1023.44,-65.3 1023.44,-71.3 1023.44,-71.3 1023.44,-123.9 1023.44,-123.9 1023.44,-129.9 1017.44,-135.9 1011.44,-135.9"></path>
+<text text-anchor="middle" x="959.86" y="-113.8" font-family="Helvetica,sans-Serif" font-size="18.00">Creator:</text>
+<text text-anchor="middle" x="959.86" y="-92.2" font-family="Helvetica,sans-Serif" font-size="18.00">legal content,</text>
+<text text-anchor="middle" x="959.86" y="-70.6" font-family="Helvetica,sans-Serif" font-size="18.00">no checkout</text>
+</g>
+<!-- st&#45;&gt;cr -->
+<g id="edge3" class="edge">
+<title>st-&gt;cr</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" d="M864.64,-97.6C871.59,-97.6 878.74,-97.6 885.83,-97.6"></path>
+<polygon fill="#555555" stroke="#555555" stroke-width="1.5" points="886.16,-101.1 896.16,-97.6 886.16,-94.1 886.16,-101.1"></polygon>
+</g>
+<!-- l1 -->
+<g id="node5" class="node">
+<title>l1</title>
+<path fill="#d9efd3" stroke="#555555" stroke-width="1.4" d="M462.24,-126.3C462.24,-126.3 251.07,-126.3 251.07,-126.3 245.07,-126.3 239.07,-120.3 239.07,-114.3 239.07,-114.3 239.07,-82.9 239.07,-82.9 239.07,-76.9 245.07,-70.9 251.07,-70.9 251.07,-70.9 462.24,-70.9 462.24,-70.9 468.24,-70.9 474.24,-76.9 474.24,-82.9 474.24,-82.9 474.24,-114.3 474.24,-114.3 474.24,-120.3 468.24,-126.3 462.24,-126.3"></path>
+<text text-anchor="middle" x="356.65" y="-104" font-family="Helvetica,sans-Serif" font-size="18.00">Published infrastructure</text>
+<text text-anchor="middle" x="356.65" y="-82.4" font-family="Helvetica,sans-Serif" font-size="18.00">policies (which rules apply)</text>
+</g>
+<!-- l1&#45;&gt;pr -->
+<g id="edge4" class="edge">
+<title>l1-&gt;pr</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,2" d="M474.54,-81.71C496.66,-78.51 519.1,-75.27 539.06,-72.38"></path>
+</g>
+<!-- l2 -->
+<g id="node6" class="node">
+<title>l2</title>
+<path fill="#d9efd3" stroke="#555555" stroke-width="1.4" d="M697.31,-161.3C697.31,-161.3 518.16,-161.3 518.16,-161.3 512.16,-161.3 506.16,-155.3 506.16,-149.3 506.16,-149.3 506.16,-117.9 506.16,-117.9 506.16,-111.9 512.16,-105.9 518.16,-105.9 518.16,-105.9 697.31,-105.9 697.31,-105.9 703.31,-105.9 709.31,-111.9 709.31,-117.9 709.31,-117.9 709.31,-149.3 709.31,-149.3 709.31,-155.3 703.31,-161.3 697.31,-161.3"></path>
+<text text-anchor="middle" x="607.73" y="-139" font-family="Helvetica,sans-Serif" font-size="18.00">Alternative processors;</text>
+<text text-anchor="middle" x="607.73" y="-117.4" font-family="Helvetica,sans-Serif" font-size="18.00">self-hosting</text>
+</g>
+<!-- l2&#45;&gt;st -->
+<g id="edge5" class="edge">
+<title>l2-&gt;st</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,2" d="M709.51,-114.81C720.3,-112.8 731.01,-110.8 741.12,-108.91"></path>
+</g>
+<!-- l3 -->
+<g id="node7" class="node">
+<title>l3</title>
+<path fill="#d9efd3" stroke="#555555" stroke-width="1.4" d="M195.17,-55.3C195.17,-55.3 11.94,-55.3 11.94,-55.3 5.94,-55.3 -0.06,-49.3 -0.06,-43.3 -0.06,-43.3 -0.06,-11.9 -0.06,-11.9 -0.06,-5.9 5.94,0.1 11.94,0.1 11.94,0.1 195.17,0.1 195.17,0.1 201.17,0.1 207.17,-5.9 207.17,-11.9 207.17,-11.9 207.17,-43.3 207.17,-43.3 207.17,-49.3 201.17,-55.3 195.17,-55.3"></path>
+<text text-anchor="middle" x="103.56" y="-33" font-family="Helvetica,sans-Serif" font-size="18.00">Advocacy; regulation of</text>
+<text text-anchor="middle" x="103.56" y="-11.4" font-family="Helvetica,sans-Serif" font-size="18.00">critical services</text>
+</g>
+<!-- l3&#45;&gt;cn -->
+<g id="edge6" class="edge">
+<title>l3-&gt;cn</title>
+<path fill="none" stroke="#555555" stroke-width="1.5" stroke-dasharray="5,2" d="M207.41,-27.6C236.39,-27.6 267.05,-27.6 292.91,-27.6"></path>
+</g>
+</g>
+</svg>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<ul>
+<li>One decision at a payment network propagates to every store that uses it; each layer down the stack is harder to route around and less accountable</li>
+<li><strong>Cloudflare</strong> dropped <strong>Kiwi Farms</strong> (<strong>Sept 3, 2022</strong>); the <strong>Daily Stormer</strong> (2017) lost registrar, host, and CDN in sequence</li>
+<li>The counters: published policies, a second processor, hosting one’s own, and the question whether a card network or a DDoS-protection provider (distributed denial of service) should carry common-carrier duties</li>
+</ul>
+<aside class="notes">
+<p>• These controls stack: one decision at a payment network propagates to every store that uses it.<br>• The dashed lines are where each counter attaches: policy at the processor, alternatives at the store, regulation at the network.<br>• Ask: should a card network be held to common-carrier duties? Should a DDoS-protection provider?<br>• Book: Ch. 4, payment-processor restrictions and domain/hosting censorship.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="lever-competition-law-as-a-counter" class="slide level2">
+<h2>Lever: Competition Law as a Counter</h2>
+<ul>
+<li><strong>Gatekeeper duties</strong>: the EU <strong>DMA</strong> required <strong>WhatsApp</strong> to open third-party chats (BirdyChat, Haiket, Nov 2025); interoperability lowers the cost of leaving</li>
+<li><strong>Net-neutrality rules as a price rule</strong>: the EU Regulation (2015/2120) as applied by the CJEU; India’s TRAI order; the US has no federal rule after <strong>Jan 2025</strong></li>
+<li><strong>Critical-service regulation</strong>: the open proposal is to treat payment networks and infrastructure providers the way carriers are treated, with duties to serve and to give reasons</li>
+<li><strong>What the lever depends on</strong>: a legislature or regulator willing to act, and a court that upholds it (Moody protects a platform’s curation; Divino Group found no law for a creator’s evidence)</li>
+</ul>
+<aside class="notes">
+<p>• The economic column’s institutional lever. Competition law does not say what a platform may carry; it changes the cost of leaving and the number of rails.<br>• The DMA interoperability case is the one concrete delivered example; the rest are proposals or price rules.<br>• Ask: a few companies control each rail; is more competition the counter, or a duty to serve?<br>• Book: §6.5.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="case-payment-rails-curate-a-game-store" class="slide level2">
+<h2>Case: Payment Rails Curate a Game Store</h2>
+<div class="columns">
+<div class="column" style="width:55%;">
+<ul>
+<li><strong>July 2025</strong>: the Australian group <strong>Collective Shout</strong> writes to <strong>Visa, Mastercard, and PayPal</strong></li>
+<li><strong>Steam</strong> (Jul 16) adds a rule: content is removable if it breaks <strong>payment-processor</strong> rules; <strong>itch.io</strong> (Jul 24) de-indexes its adult catalog, over <strong>7,000</strong> listings; press estimates put <strong>20,000+</strong> titles across both stores</li>
+<li><strong>Aug 2025</strong>: Mastercard says it placed no restriction; <strong>Valve</strong> says the demand came through its processors citing “risk to the Mastercard brand”</li>
+<li><strong>Who acted</strong>: a collective imposed the control; creators and press contested it; no institution had a rule to apply</li>
+<li>Nothing was illegal. Nothing was blocked. The checkout was.</li>
+</ul>
+</div><div class="column" style="width:45%;">
+<div class="capture">
+<p><a href="https://techcrunch.com/2025/08/03/mastercard-denies-pressuring-game-platforms-valve-tells-a-different-story"><img data-src="images/captures/techcrunch-mastercard-valve.png" style="width:100.0%"></a></p>
+<p>TechCrunch, Aug 3, 2025: Mastercard’s denial and Valve’s account. Captured Nov 10, 2026; click to open.</p>
+</div>
+</div></div>
+<aside class="notes">
+<p>• The cleanest recent example of the payment rail as censor: a private lobbying letter, a chain of intermediaries in which each says the pressure came from the next one up, legal content, and no appeal.<br>• The case hit LGBTQ and small creators who were not the campaign’s stated target, a point from the book’s section on uneven effects.<br>• Ask the room where in the chain the decision was actually made, and which actor on the “who can act” slide could have reversed it.<br>• Book: Ch. 4 §4.4; §6.5 case.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="limits-of-countering-economic-controls" class="slide level2">
+<h2>Limits of Countering Economic Controls</h2>
+<ul>
+<li><strong>Nobody owes a creator an advertiser.</strong> There is no right to monetization; the EU right is to an explanation</li>
+<li><strong>The evidence has no legal home</strong>: <strong>Divino Group v. Google</strong> was dismissed with prejudice (July 2023); YouTube is a private actor and the First Amendment does not apply</li>
+<li><strong>Not state action, so not reviewable</strong>: a card network or a CDN can terminate without reasons</li>
+<li><strong>Few rails</strong>: a handful of companies control each layer; when they align there is no alternative processor to switch to</li>
+<li><strong>Hard to see</strong>: the unmade video leaves no trace; platforms publish removal counts, not demonetization counts</li>
+<li><strong>The counterfactual</strong>: where data is expensive, a ban on zero rating can mean no access at all</li>
+<li><strong>Jurisdiction</strong>: the price rules that exist are Indian and European; the US has none</li>
+</ul>
+<aside class="notes">
+<p>• The thinnest column of the matrix, and this slide says why.<br>• Pair the first two bullets: the law has no place to put even good evidence of biased demonetization.<br>• Book: §6.5 limits.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section></section>
+<section>
+<section id="putting-it-together" class="title-slide slide level1 center">
+<h1>Putting It Together</h1>
+
+</section>
+<section id="which-lever-for-which-control" class="slide level2">
+<h2>Which Lever for Which Control</h2>
+<table class="caption-top" style="width:100%;">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Control</th>
+<th>Audit / measure</th>
+<th>Data access, transparency</th>
+<th>Appeal</th>
+<th>Exit</th>
+<th>Archive</th>
+<th>Law and advocacy</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Technical</strong></td>
+<td>OONI</td>
+<td>—</td>
+<td>—</td>
+<td>VPNs, Tor (route around)</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td><strong>Platform</strong></td>
+<td>Ad and personalization audits</td>
+<td>DSA Art. 40; Santa Clara; DSA database</td>
+<td>Oversight Board, Appeals Centre Europe</td>
+<td>Mastodon, Bluesky, DMA</td>
+<td>Wayback</td>
+<td>Moody, Australia ban</td>
+</tr>
+<tr class="odd">
+<td><strong>Legal</strong></td>
+<td>Lumen, natural experiments</td>
+<td>Lumen, transparency reports</td>
+<td>Counter-notice; youtube-dl</td>
+<td>—</td>
+<td>A target itself</td>
+<td>§1201 exemptions, anti-SLAPP, Lenz</td>
+</tr>
+<tr class="even">
+<td><strong>Economic</strong></td>
+<td>Usage before and after zero rating; titling experiments</td>
+<td>DSA Art. 17 (payments)</td>
+<td>“Limited ads” review</td>
+<td>Other processors; self-hosting</td>
+<td>—</td>
+<td>TRAI, CJEU, DMA</td>
+</tr>
+</tbody>
+</table>
+<aside class="notes">
+<p>• Have the class fill in a blank version before revealing, or ask which cell is weakest.<br>• Pattern: the technical row has one counter and it works; the platform row is full and mostly European; the economic row is thin.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="discussion" class="slide level2 larger">
+<h2>Discussion</h2>
+<ol type="1">
+<li>Most of the levers on the table are <strong>EU law</strong>. What can a user in the <strong>US</strong>, or in <strong>India</strong>, actually use?</li>
+<li>Every lever but exit leaves the platform <strong>in charge</strong>. Is that a problem?</li>
+<li>Which of these levers would a <strong>state censor</strong> happily support, and why?</li>
+<li>Pick one control from the course. Which lever would you pull first?</li>
+</ol>
+<aside class="notes">
+<p>• Q3 is the sharp one: transparency mandates and “systemic risk” duties can be used to pressure platforms toward more removal. Tie back to state pressure running through platforms (platform lecture).<br>• Close by asking for one concrete proposal per breakout group.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="takeaways" class="slide level2 larger">
+<h2>Takeaways</h2>
+<ul>
+<li>Controls in the platform, the law, or the price <strong>cannot be tunneled around</strong>; they have to be <strong>seen, contested, or changed</strong></li>
+<li>Every section has the same three actors: the <strong>individual</strong> can appeal, the <strong>collective</strong> can measure and defend, the <strong>institution</strong> can change the rule</li>
+<li><strong>Visibility levers</strong> come first; <strong>appeal</strong> fixes one decision at a time; <strong>exit</strong> works only where the audience follows</li>
+<li><strong>Law cuts both ways</strong>; most new counters are <strong>European</strong>, and <strong>economic</strong> controls have the fewest</li>
+</ul>
+<p><em>Read along: censorship-book §6.3–6.5, then Ch. 7 (The Future of Information Control).</em></p>
+<aside class="notes">
+<p>• Bridge to the conclusion: who governs the levers themselves?</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+
+</section></section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+<p>Internet Censorship &amp; Online Speech · University of Chicago</p>
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="slides_files/libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="slides_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="slides_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="slides_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="slides_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="slides_files/libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="slides_files/libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="slides_files/libs/revealjs/plugin/search/search.js"></script>
+  <script src="slides_files/libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="slides_files/libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: false,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'fade',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1280,
+
+        height: 720,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copied!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copied!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+                // target, if specified
+                link.setAttribute("target", "_blank");
+                if (link.getAttribute("rel") === null) {
+                  link.setAttribute("rel", "noopener");
+                }
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>
