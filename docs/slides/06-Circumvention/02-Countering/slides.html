@@ -1232,12 +1232,12 @@ Nick Feamster · University of Chicago
 </section>
 <section id="lever-contest-a-takedown-youtube-dl" class="slide level2">
 <h2>Lever: Contest a Takedown (youtube-dl)</h2>
-<div class="cell" data-fig-width="12.4" data-fig-height="2.4" data-layout-align="default">
+<div class="cell" data-fig-width="12.4" data-fig-height="2" data-layout-align="default">
 <div class="cell-output-display">
 <div>
 <p></p><figure class=""><p></p>
 <div>
-<svg width="1190" height="230" viewbox="0.00 0.00 1116.72 88.40" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
+<svg width="1190" height="192" viewbox="0.00 0.00 1116.72 88.40" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 84.4)">
 <title>ytdl</title>
 <!-- a -->
@@ -1310,10 +1310,10 @@ Nick Feamster · University of Chicago
 </div>
 </div>
 <ul>
-<li><a href="https://github.com/ytdl-org/youtube-dl"><strong>youtube-dl</strong></a> is a free command-line program that downloads videos from YouTube and other sites; journalists, archivists, and researchers use it to save evidence</li>
-<li><strong>Oct 23, 2020:</strong> the Recording Industry Association of America (<strong>RIAA</strong>) told GitHub the code <strong>circumvents YouTube’s “rolling cipher”</strong> (DMCA §1201, the anti-circumvention rule) and pointed at test cases naming copyrighted songs; GitHub took the repository down, and thousands of copies appeared</li>
-<li><strong>Nov 16, 2020:</strong> after the Electronic Frontier Foundation (EFF) wrote for the developers that the cipher is no real lock and the tool copies nothing, GitHub <strong>reinstated</strong> it, added a legal and technical review before any §1201 takedown, and set up a <strong>$1M developer defense fund</strong></li>
-<li><strong>What made it work:</strong> a famous project, lawyers on call, a host willing to push back. <strong>Who does not get that:</strong> a creator with one video and a Content ID claim, which sits outside the DMCA counter-notice process</li>
+<li><a href="https://github.com/ytdl-org/youtube-dl"><strong>youtube-dl</strong></a>: a free command-line program that downloads videos from YouTube and other sites; journalists, archivists, and researchers use it to save evidence</li>
+<li><strong>Oct 23, 2020:</strong> the Recording Industry Association of America (<strong>RIAA</strong>) told GitHub the code <strong>circumvents YouTube’s “rolling cipher”</strong> (DMCA §1201) and cited tests naming copyrighted songs; GitHub took it down; thousands of copies appeared</li>
+<li><strong>Nov 16, 2020:</strong> after the Electronic Frontier Foundation (EFF) answered for the developers (the cipher is no real lock; the tool copies nothing), GitHub <strong>reinstated</strong> it, added review before any §1201 takedown, and funded a <strong>$1M developer defense fund</strong></li>
+<li><strong>What made it work:</strong> a famous project, lawyers on call, a host willing to push back. <strong>Who does not get that:</strong> one creator with one video and a Content ID claim, which sits outside the DMCA counter-notice process</li>
 </ul>
 <aside class="notes">
 <p>• Tell it as a story. youtube-dl is a small open-source program, a few thousand lines of Python, that fetches the video file behind a YouTube page; reporters use it to keep a copy of a video before it disappears, archivists to preserve, researchers to build datasets. In October 2020 the RIAA, the record labels’ trade group, sent GitHub a notice. It was not a normal copyright takedown (youtube-dl contains no music); it invoked §1201, the DMCA’s rule against circumventing a technological protection measure, claiming the program defeats YouTube’s “rolling cipher,” a small piece of JavaScript that scrambles the video URL, and it cited the project’s test suite, which referenced a few copyrighted songs. GitHub complied and removed the repository; within a day the code was mirrored thousands of times, including into GitHub’s own DMCA repository as a protest. The EFF wrote to GitHub on the developers’ behalf: the cipher is not an effective access control (any browser runs it), the tool makes no copies itself, and the tests were replaced. GitHub reinstated the project on November 16, changed its process so a §1201 claim gets technical and legal review before anything comes down, and put a million dollars into a fund to defend developers against bad takedowns. The class guessed wrong on who sent this notice (most did not guess the RIAA). Use that.<br>• Counter-notice plus advocacy can win, but it needs resources the median poster lacks.<br>• Content ID sits outside the DMCA counter-notice process (book Ch. 4).</p>
@@ -1773,12 +1773,48 @@ Nick Feamster · University of Chicago
 </section>
 <section id="lever-notice-appeal-diversify-demonetization" class="slide level2">
 <h2>Lever: Notice, Appeal, Diversify (Demonetization)</h2>
-<ul>
-<li><strong>Notice</strong>: YouTube’s yellow icon; DSA Art. 17 now requires <strong>reasons</strong> for payment restrictions (EU)</li>
-<li><strong>Appeal</strong>: human review of “limited ads”; slow, and the money from the first days of a video is gone</li>
-<li><strong>Audit</strong>: creators and researchers test which words and topics trigger demonetization (the LGBTQ titling experiments; Jiang et al., CSCW 2022, found systematic differences by category and creator)</li>
-<li><strong>Diversify</strong>: direct support, subscriptions, multiple platforms</li>
-</ul>
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lever</th>
+<th>What it is</th>
+<th>Example</th>
+<th>What it depends on</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Notice</strong></td>
+<td>The creator is told the video earns less or nothing, and why</td>
+<td>YouTube’s yellow icon; in the EU, DSA Art. 17 requires <strong>reasons</strong> for payment restrictions</td>
+<td>A platform willing to say which rule applied</td>
+</tr>
+<tr class="even">
+<td><strong>Appeal</strong></td>
+<td>A person re-reviews the “limited ads” decision</td>
+<td>YouTube’s monetization appeal</td>
+<td>Speed: the money from a video’s first days is gone before the review ends</td>
+</tr>
+<tr class="odd">
+<td><strong>Audit</strong></td>
+<td>Creators and researchers test which words and topics trigger demonetization</td>
+<td>The LGBTQ titling experiments; Jiang et al.&nbsp;(CSCW 2022) found systematic differences by category and creator</td>
+<td>Enough creators comparing notes, and somewhere to put the evidence (Divino Group found no court for it)</td>
+</tr>
+<tr class="even">
+<td><strong>Diversify</strong></td>
+<td>Earn from more than one source</td>
+<td>Direct support, subscriptions, several platforms</td>
+<td>Audience size; it is a tax on the creator</td>
+</tr>
+</tbody>
+</table>
 <p><strong>What the lever depends on:</strong> there is no right to monetization, only, in the EU, a right to an explanation.</p>
 <aside class="notes">
 <p>• Book Ch. 4, “Demonetization and Infrastructure Censorship”: demonetization removes the economic basis for speech without removing the speech.<br>• The levers here are weaker than for removal: there is no right to monetization, only to an explanation (and only in the EU).<br>• Ask: is demonetization censorship if the video stays up?</p>
@@ -1886,11 +1922,11 @@ Nick Feamster · University of Chicago
 <div class="columns">
 <div class="column" style="width:55%;">
 <ul>
-<li><strong>July 2025</strong>: the Australian group <strong>Collective Shout</strong> writes to <strong>Visa, Mastercard, and PayPal</strong></li>
-<li><strong>Steam</strong> (Jul 16) adds a rule: content is removable if it breaks <strong>payment-processor</strong> rules; <strong>itch.io</strong> (Jul 24) de-indexes its adult catalog, over <strong>7,000</strong> listings; press estimates put <strong>20,000+</strong> titles across both stores</li>
+<li><strong>What started it (Apr 2025)</strong>: <em>No Mercy</em>, a game built around rape and incest, went on sale on Steam; press and ministers in the UK, Australia, and Canada objected; Valve pulled it</li>
+<li><strong>July 2025</strong>: the Australian advocacy group <strong>Collective Shout</strong> turns that into a campaign: an open letter to <strong>Visa, Mastercard, PayPal</strong>, and the processors, listing hundreds of adult games and demanding they stop serving Steam and itch.io</li>
+<li><strong>Steam</strong> (Jul 16) adds a rule: content is removable if it breaks <strong>payment-processor</strong> rules; <strong>itch.io</strong> (Jul 24) de-indexes its whole adult catalog, over <strong>7,000</strong> listings; <strong>20,000+</strong> titles across both stores, most nothing like the trigger</li>
 <li><strong>Aug 2025</strong>: Mastercard says it placed no restriction; <strong>Valve</strong> says the demand came through its processors citing “risk to the Mastercard brand”</li>
-<li><strong>Who acted</strong>: a collective imposed the control; creators and press contested it; no institution had a rule to apply</li>
-<li>Nothing was illegal. Nothing was blocked. The checkout was.</li>
+<li><strong>Who acted</strong>: a collective, through the payment chain; no institution had a rule to apply. Nothing was illegal or blocked; the way to pay was gone</li>
 </ul>
 </div><div class="column" style="width:45%;">
 <div class="capture">
@@ -1899,7 +1935,7 @@ Nick Feamster · University of Chicago
 </div>
 </div></div>
 <aside class="notes">
-<p>• The cleanest recent example of the payment rail as censor: a private lobbying letter, a chain of intermediaries in which each says the pressure came from the next one up, legal content, and no appeal.<br>• The case hit LGBTQ and small creators who were not the campaign’s stated target, a point from the book’s section on uneven effects.<br>• Ask the room where in the chain the decision was actually made, and which actor on the “who can act” slide could have reversed it.<br>• Book: Ch. 4 §4.4; §6.5 case.</p>
+<p>• The setup, in order: one extreme game draws government and press attention and is removed on its own (April 2025); an advocacy group then uses that attention to go after the stores’ payment processing for a far wider class of adult content; the card networks and processors never state a rule; the stores change their own rules to stay in good standing; thousands of unrelated titles disappear; the card network denies acting and the store says the pressure came from above. Each link pointing at the next is the lesson.<br>• The cleanest recent example of the payment rail as censor: a private lobbying letter, a chain of intermediaries in which each says the pressure came from the next one up, legal content, and no appeal.<br>• The case hit LGBTQ and small creators who were not the campaign’s stated target, a point from the book’s section on uneven effects.<br>• Ask the room where in the chain the decision was actually made, and which actor on the “who can act” slide could have reversed it.<br>• Book: Ch. 4 §4.4; §6.5 case.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
