@@ -75,7 +75,11 @@ Your final project deliverable should be:
     collected, processed, and analyzed the data to a level that a reader
     should understand what you did, and so forth.  
 -   **A brief video summarizing your project and main findings.** This
-    can be (and should be!) short!  Examples from past years are available in
+    is the highlight video your team posted for the in-class showing on
+    Thursday, December 3. **It is a one-time deliverable: you do not need to
+    make a new video for the final paper.** If you want to update it with
+    your final results, you may (replace the link in your repository's
+    README), but it is optional and is not graded differently. The video can be (and should be!) short!  Examples from past years are available in
     [this YouTube playlist](https://www.youtube.com/playlist?list=PLpherdrLyny8jJX-r0hK9u0e3ocKCdBMZ).  I intend to use these to (1) Put them into a
     playlist and host a watch party (if/when there is interest); (2)
     showcase the class; (3) show them as examples in future years.
@@ -124,15 +128,16 @@ office hours) receives feedback, not points.
 | **Results / Evaluation** | 15 | The evaluation matches what the proposal promised, or the paper explains the change. Results are specific: figures and tables with labelled axes, captions, and the actual numbers pasted in. Each claim in the text points to a figure, table, or number. Null or negative results are reported as such. |
 | **Ethics and limitations** | 8 | Ethical implications specific to *your* data or system (consent, risk to users in censored regions, bias), plus concrete limitations of the method and data and what would be needed to strengthen the claim. |
 | **Clarity, formatting, team roles** | 7 | ACM format via the paper skeleton or the Overleaf template; roughly 4–6 pages (longer only if it needs to be); abstract; numbered sections; author list; a short statement of who did what. |
-| **Video** | 10 | A short video (a few minutes; link or file in the repo) that states the question, the method, and the main finding, and is understandable without reading the paper. |
+| **Video** | 10 | The Dec 3 highlight video (a few minutes; link or file in the repo) that states the question, the method, and the main finding (or the findings so far), and is understandable without reading the paper. One-time: no new video is required with the final paper. |
 | **Reflection & AI-verification** | 10 | A "Reflection" section or appendix that reports (a) at least one thing you tried that did not work and what you did instead, (b) what surprised you in **your own** data or system, and (c) if you used an LLM, at least one claim you checked against your data, a primary source, or a running system, and what you found. Include an AI-usage appendix (prompts, how you verified the output) if you used one. Generic prose that could describe any project earns little. |
 | **Extra credit: submission-ready artifact** | +10 | Either a public dataset or code release with a README that explains how to reproduce the paper's figures, or a writeup that is ready to submit to a named workshop (its format, its page limit, complete). |
 
 ### Requirements that gate the score
 
-- **Deadlines.** The proposal and the final paper and video are due on the
-  dates posted on the course site; the syllabus late policy (96-hour grace
-  balance for the term) applies.
+- **Deadlines.** The highlight video was due for the in-class showing on
+  Thursday, December 3. The final paper is due **Friday, December 11**. The
+  proposal and other dates are posted on the course site; the syllabus late
+  policy (96-hour grace balance for the term) applies.
 - **Evidence in the text.** Cite figures, tables, and numbers so a grader can
   find your evidence in the paper. A correct, specific two-sentence answer
   beats a page of vague prose.
